@@ -1,17 +1,17 @@
 # 窗口系统
-#### [openWin](https://github.com/gcht/iuapmobile/wiki/summer.openWin)
+#### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
 
-#### [closeWin](https://github.com/gcht/iuapmobile/wiki/summer.closeWin)
+#### [closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 
 #### closeToWin
 
-#### [setWinAttr](https://github.com/gcht/iuapmobile/wiki/summer.setWinAttr)
+#### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
 
-#### [openFrame](http://git.yonyou.com/iuap_mobile/summerCore/wikis/summer/summer_openFrame)
+#### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
 
-#### [closeFrame](http://git.yonyou.com/iuap_mobile/summerCore/wikis/summer/summer_closeFrame)
+#### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
 
-#### [setFrameAttr](http://git.yonyou.com/iuap_mobile/summerCore/wikis/summer/summer_setFrameAttr)
+#### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
 
 bringFrameToFront
 sendFrameToBack
