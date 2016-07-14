@@ -14,7 +14,7 @@
             x: 0,
             y: y,
             w: width,
-            h: height2**//注意不能使用height**
+            h: height2***//注意不能使用height***
         }
     });
 
