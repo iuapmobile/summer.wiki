@@ -1,2 +1,2 @@
-### [summer培训地址-20160620](http://pan.baidu.com/s/1dEIVSsh)
+### [summer培训地址如下-20160620期](http://pan.baidu.com/s/1dEIVSsh)
 http://pan.baidu.com/s/1dEIVSsh
