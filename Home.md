@@ -5,3 +5,6 @@ Welcome to the iuapmobile wiki!
 
 
 # [开发指南](https://github.com/iuapmobile/summer/wiki/developeGuide)
+
+# [培训视频](https://github.com/iuapmobile/summer/wiki/trainingVideo)
+
