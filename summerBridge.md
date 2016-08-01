@@ -1,8 +1,8 @@
 # [summerBridge](https://github.com/iuapmobiduixingle/summer/wiki/trainingVideo)
 
-## summerBridge.callSync(serviceName, args)
+##     summerBridge.callSync(serviceName, args)
 ### 同步桥对象定义及调用：
-summerBridge.callSync(serviceName, args)   
+    summerBridge.callSync(serviceName, args)   
 
 其中：   
 	summerBridge为native声明js对象   
