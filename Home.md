@@ -8,3 +8,4 @@ Welcome to the iuapmobile wiki!
 
 # [培训视频](https://github.com/iuapmobile/summer/wiki/trainingVideo)
 
+# [规范定义](https://github.com/iuapmobile/summer/wiki/trainingVideo)
