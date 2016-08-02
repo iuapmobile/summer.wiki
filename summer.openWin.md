@@ -48,6 +48,30 @@ openWin({params})
 类型：字符串  
 默认值：auto  
 描述：（可选项）当键盘弹出时，输入框被盖住时，当前页面的调整方式，详见键盘弹出页面调整方式常量；只iOS有效，Android请在 config.xml 里面配置。  
+    
+#### fullScreen：
+类型：布尔型  
+默认值：false  
+描述：（可选项）打开的window是否全屏显示。如果没有该参数，则默认不全屏。
+    
+#### statusBarAppearance：
+类型：布尔型  
+默认值：true  
+描述：（可选项）打开的window是否显示手机的状态条。如果没有该参数，则默认显示状态条。
+    
+#### statusBarStyle：
+类型：字符串型  
+默认值：无
+描述：（可选项）设置打开window的状态条的样式，取值为"light" 或 "dark"。如果没有该参数，则取系统默认值。
+    
+#### screenOrientation：
+类型：字符串型    
+默认值： 无
+描述：（可选项）设置打开window以横屏或竖屏显示，取值为"landscape"（横屏） 或 "portrait"（竖屏）。如果没有该参数，则取系统默认值。
+
+
+
+
 
 
 
