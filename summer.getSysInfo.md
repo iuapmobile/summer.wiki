@@ -5,7 +5,8 @@
     summer.getSysInfo(json, function(ret){
          $summer.alert(ret)
     })  
-其中json的键包含了原生端返回的数据，原生端根据键，取到相应的数据在回调方法中返回，json的格式如下：  
+其中json的键包含了原生端返回的数据，原生端根据键，取到相应的数据在回调方法中返回，json的格式如下：   
+      
     json = {
         systemType : "android", //"ios"|"android"
         systemVersion : 7, // ios--> 7    android-->21
