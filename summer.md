@@ -5,6 +5,8 @@
 
 #### closeToWin
 
+#### getSysInfo(https://github.com/iuapmobile/summer/wiki/summer.getSysInfo)
+
 #### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
 
 #### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
