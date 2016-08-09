@@ -17,12 +17,4 @@
         pageParam : "", //字符串或json格式         例如:{param0:123,param1:"abc"},//前一页面传递的参数						
         screenWidth : "", //屏幕宽dp
         screenHeight : "", //屏幕高dp
-        						
-        winId : "", //当前win的id
-        winWidth : "", //window宽dp
-        winHeight : "", //window高dp
-						
-        frameId : "", //当前frame的id
-        frameWidth : "", //frame宽dp
-        frameHeight : "", //frame高dp
     }
