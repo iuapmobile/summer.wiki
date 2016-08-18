@@ -3,10 +3,10 @@
 
 #### 示例代码：
     var info = summer.getSysInfo(json);
-    if(json.systemType == "android"){
+    if(info.systemType == "android"){
     
 
-    }else if(json.systemType == "ios"){
+    }else if(info.systemType == "ios"){
     
     }
 其中json的键包含了原生端返回的数据，原生端根据键，取到相应的数据在回调方法中返回，json的格式如下：   
