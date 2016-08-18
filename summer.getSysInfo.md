@@ -2,9 +2,13 @@
 该方法可以获取当前设备及系统的一些基本信息
 
 #### 示例代码：
-    summer.getSysInfo(json, function(ret){
-         $summer.alert(ret)
-    })  
+    var info = summer.getSysInfo(json);
+    if(json.systemType == "android"){
+    
+
+    }else if(json.systemType == "ios"){
+    
+    }
 其中json的键包含了原生端返回的数据，原生端根据键，取到相应的数据在回调方法中返回，json的格式如下：   
       
     json = {
@@ -22,12 +26,11 @@
         screenWidth : "", //屏幕宽dp
         screenHeight : "", //屏幕高dp
 
+        winId : "", //当前window的id     
+        winWidth : "", //当前window的width     
+        winHeight : "", //当前window的height      
 				
-	winId : "", //当前window的id     
-	winWidth : "", //当前window的width     
-	winHeight : "", //当前window的height      
-				
-	frameId : "", //当前frame的id    
-	frameWidth : "", //当前frame的id       
-	frameHeight : "", //当前frame的id     
+        frameId : "", //当前frame的id    
+        frameWidth : "", //当前frame的id       
+        frameHeight : "", //当前frame的id     
     }
