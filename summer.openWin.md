@@ -66,7 +66,7 @@ openWin({params})
     
 #### screenOrientation：
 类型：字符串型    
-默认值： 无
+默认值： portrait
 描述：（可选项）设置打开window以横屏或竖屏显示，取值为"landscape"（横屏） 或 "portrait"（竖屏）。如果没有该参数，则取系统默认值。
 
 
