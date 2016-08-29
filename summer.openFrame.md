@@ -58,7 +58,8 @@ openFrame({params})
 类型：JSON 对象
 默认值：如果没有该参数时则新打开的frame充满整个父页面    
 描述：（可选项）frame 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。  
-内部字段:    
+内部字段:
+        
     {    
         x:0,             //左上角x坐标    
         y:0,             //左上角y坐标    
@@ -70,6 +71,12 @@ openFrame({params})
         marginRight:0    //相对父 window 右外边距的距离    
     }    
     
+    {    
+        top:20,    
+        buttom:20,    
+        left:10,    
+        right:10    
+    }    
 #### showProgress：
 类型：布尔  
 默认值：false  
