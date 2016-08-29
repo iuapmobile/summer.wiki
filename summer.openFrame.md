@@ -58,43 +58,45 @@ openFrame({params})
 类型：JSON 对象
 默认值：如果没有该参数时则新打开的frame充满整个父页面    
 描述：（可选项）frame 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。  
-内部字段:
-    #### 用法1   
+内部字段:    
+    
+    #### 用法1：frame为固定大小    
     {    
-        x:0,             //左上角x坐标    
-        y:0,             //左上角y坐标    
-        w:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度    
-        h:480            //高度，若传'auto'，页面从y位置开始自动充满父页面高度    
-        marginLeft:0,    //相对父 window 左外边距的距离    
-        marginTop:0,    //相对父 window 上外边距的距离    
-        marginBottom:0,    //相对父 window 下外边距的距离    
-        marginRight:0    //相对父 window 右外边距的距离    
+        left:0,             //左上角x坐标，左边距离父win的距离    
+        top:0,             //左上角y坐标，上边距离父win的距离            
+        width:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度    
+        height:480            //高度，若传'auto'，页面从y位置开始自动充满父页面高度       
     }    
     
-    #### 用法2
+    #### 用法2：frame为宽高为auto，或width、height未指定   
+    {    
+        left:0,                 //左上角x坐标，左边距离父win的距离    
+        top:44,                  //左上角y坐标，上边距离父win的距离            
+        width:'auto',           //宽度，若传'auto'，页面从left位置开始自动充满父页面宽度    
+        height:'auto'           //高度，若传'auto'，页面从top位置开始自动充满父页面高度       
+    }    
+    或
+    {    
+        left:0,                 //左上角x坐标，左边距离父win的距离    
+        top:44,                  //左上角y坐标，上边距离父win的距离                   
+    }   
+    
+    
+    #### 用法2：frame为弹性大小，外边距（父win）为固定大小    
     {    
         top:20,    
         buttom:20,    
         left:10,    
         right:10    
     }    
-
-    #### 用法3：使用上、下、左、右进行定位frame    
-    {    
-        top:20,    
-        buttom:20,    
-        left:10,    
-        right:10    
-    }    
-
-
-使用上、下、左、右进行定位frame    
-    {    
-        top:20,    
-        buttom:20,    
-        left:10,    
-        right:10    
-    }    
+    
+    #### 特别说明：top、buttom、left、right和width、height同时设置时，以top、buttom、left、right为准
+        最高优先级   top、bottom、left、right          
+        第二优先级   top、left、width、height       
+                    top、right、width、height    
+                    bottom、left、width、height    
+                    bottom、right、width、height    
+       
 #### showProgress：
 类型：布尔  
 默认值：false  
