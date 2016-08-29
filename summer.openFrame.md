@@ -59,16 +59,16 @@ openFrame({params})
 默认值：充满整个父页面
 描述：（可选项）frame 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。  
 内部字段：  
-         {
-            x:0,             //左上角x坐标
-            y:0,             //左上角y坐标
-            w:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度
-            h:480            //高度，若传'auto'，页面从y位置开始自动充满父页面高度
-            marginLeft:0,    //相对父 window 左外边距的距离
-            marginTop:0,    //相对父 window 上外边距的距离
-            marginBottom:0,    //相对父 window 下外边距的距离
-            marginRight:0    //相对父 window 右外边距的距离
-        }
+        ` {`
+            `x:0,             //左上角x坐标    `
+            `y:0,             //左上角y坐标`
+            `w:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度`
+            `h:480            //高度，若传'auto'，页面从y位置开始自动充满父页面高度`
+            `marginLeft:0,    //相对父 window 左外边距的距离`
+            `marginTop:0,    //相对父 window 上外边距的距离`
+            `marginBottom:0,    //相对父 window 下外边距的距离`
+            `marginRight:0    //相对父 window 右外边距的距离`
+        `}`
 
 #### showProgress：
 类型：布尔  
@@ -111,23 +111,23 @@ openFrame({params})
 ### 示例代码
 
     summer.openFrame({
-        id: 'page2',
-        url: './page2.html',
-        rect: {
-            x: 0,
-            y: 0,
-            w: 320,
-            h: 480
-        },
-        pageParam: {
-            name: 'test'
-        },
-        bounces: true,
-        bgColor: '#e3e3e3',
-        vScrollBarEnabled: true,
-        hScrollBarEnabled: true
-    });
-
+        id: 'page2',    
+        url: './page2.html',    
+        rect: {    
+            x: 0,    
+            y: 0,    
+            w: 320,    
+            h: 480    
+        },    
+        pageParam: {    
+            name: 'test'    
+        },    
+        bounces: true,    
+        bgColor: '#e3e3e3',    
+        vScrollBarEnabled: true,    
+        hScrollBarEnabled: true    
+    });    
+ 
 ### 补充说明
 无
 
