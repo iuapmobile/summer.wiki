@@ -54,12 +54,12 @@ openFrame({params})
 默认值：false  
 描述：（可选项）页面是否可以缩放  
 
-#### rect：
+#### rect or position：
 类型：JSON 对象
 默认值：如果没有该参数时则新打开的frame充满整个父页面    
 描述：（可选项）frame 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。  
 内部字段:
-        
+    #### 用法1   
     {    
         x:0,             //左上角x坐标    
         y:0,             //左上角y坐标    
@@ -71,6 +71,24 @@ openFrame({params})
         marginRight:0    //相对父 window 右外边距的距离    
     }    
     
+    #### 用法2
+    {    
+        top:20,    
+        buttom:20,    
+        left:10,    
+        right:10    
+    }    
+
+    #### 用法3：使用上、下、左、右进行定位frame    
+    {    
+        top:20,    
+        buttom:20,    
+        left:10,    
+        right:10    
+    }    
+
+
+使用上、下、左、右进行定位frame    
     {    
         top:20,    
         buttom:20,    
