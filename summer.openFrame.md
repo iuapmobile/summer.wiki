@@ -66,9 +66,9 @@ openFrame({params})
             `h:480            //高度，若传'auto'，页面从y位置开始自动充满父页面高度`
             `marginLeft:0,    //相对父 window 左外边距的距离`
             `marginTop:0,    //相对父 window 上外边距的距离`
-            `marginBottom:0,    //相对父 window 下外边距的距离`
-            `marginRight:0    //相对父 window 右外边距的距离`
-        `}`
+            `marginBottom:0,    //相对父 window 下外边距的距离`    
+            `marginRight:0    //相对父 window 右外边距的距离`    
+        `}`    
 
 #### showProgress：
 类型：布尔  
