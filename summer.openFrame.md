@@ -68,7 +68,7 @@ openFrame({params})
         marginTop:0,    //相对父 window 上外边距的距离    
         marginBottom:0,    //相对父 window 下外边距的距离    
         marginRight:0    //相对父 window 右外边距的距离    
-        }    
+    }    
     
 #### showProgress：
 类型：布尔  
