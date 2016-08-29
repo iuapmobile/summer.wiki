@@ -7,7 +7,5 @@ Welcome to the iuapmobile wiki!
 
 # [培训视频](https://github.com/iuapmobile/summer/wiki/trainingVideo)
 
-# <font color="#0099ff" size=7 face="黑体">[规范定义](https://github.com/iuapmobile/summer/wiki/Specification)</font>
-# <font color="#0099ff" size=7 face="黑体">从零入门</font>
-<font color=#0099ff size=7 face="黑体">从零入门</font>    
-<font color=#FF8C00 size=7>从零入门</font>
+# [规范定义](https://github.com/iuapmobile/summer/wiki/Specification)
+# [test](https://github.com/iuapmobile/summer/wiki/test)
