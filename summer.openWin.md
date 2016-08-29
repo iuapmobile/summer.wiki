@@ -1,6 +1,6 @@
 打开window
 
-<font color=#FF8C00 size=7>若 window 已存在</font>，则会把该 window 显示到最前面，如果 url 和之前的 url 有变化，或者 reload 为 true 时，页面会刷新，但是该 window 里面已经打开的 frame 等不会移除
+<font color=#FF8C00 size=7>若 window 已存在</font>，则会把该 window 显示到最前面，``如果 url 和之前的 url 有变化``，或者 reload 为 true 时，页面会刷新，但是该 window 里面已经打开的 frame 等不会移除
 
 若当前正在进行 openWin、closeWin 等带动画过渡的 window 操作，调用此方法会失效
 
