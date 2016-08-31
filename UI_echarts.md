@@ -4,9 +4,7 @@
 ###具体使用方法
  				 
 在绘图前我们需要为 ECharts 准备一个具备高宽的 DOM 容器。如下
-    <body>
-    <div id="main" style="width: 600px;height:400px;"></div>
-    </body>
+ 
     var y = $summer.offset($summer.byId('header')).h;
     var width=$summer.offset(document.getElementsByTagName("body")[0]).w;  
     var height = $summer.offset($summer.byId('main')).h
