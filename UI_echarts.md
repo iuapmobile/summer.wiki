@@ -34,8 +34,9 @@
         <title>ECharts</title>
         <!-- 引入 echarts.js -->
         <script src="echarts.min.js"></script>
-   </head>
+    </head>
     <body>
+     </script>
         <!-- 为ECharts准备一个具备大小（宽高）的Dom -->
         <div id="main" style="width: 600px;height:400px;"></div>
         <script type="text/javascript">
@@ -47,5 +48,7 @@
         // 使用刚指定的配置项和数据显示图表。
         myChart.setOption(option);
     </script>
-</body>
-</html>
+   </body>
+   </html>
+
+5.其中option
