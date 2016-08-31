@@ -5,5 +5,5 @@
  				 
 在绘图前我们需要为 ECharts 准备一个具备高宽的 DOM 容器。如下：
 <body>
-    <div id="main" style="width: 600px;height:400px;"></div>
+<div id="main" style="width: 600px;height:400px;"></div>
 </body>
