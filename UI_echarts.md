@@ -1,22 +1,20 @@
 #ios全屏显示
-    var y = $summer.offset($summer.byId('header')).h;
-    var width=$summer.offset(document.getElementsByTagName("body")[0]).w;
-    
-    var height = $summer.offset($summer.byId('main')).h
-    $summer.fixIos7Bar($summer.byId('header'));
-    var height2 = $summer.offset($summer.byId('main')).h
-    //alert("height="+height+"        height2="+height2);
-    summer.openFrame({
-        name: 'main',
-        url: 'html/main.html',
-        bounces: true,
-        rect: {
-            x: 0,
-            y: y,
-            w: width,
-            h: height2***//注意不能使用height***
-        }
-    });
+    <div class="login" >				 
+						<p class="title tc  mb10 fb ">WISE</p> 
+						<p class="user username f14">&nbsp;</p>	             		 
+                             <div class="pr">
+                             	<input type="text" class="form-control um-no-brs username" placeholder="用户名">
+                             	<span class="um-input-clear wise wise-clear um-circle  f16"></span>
+                             	 
+                             </div>				                        
+		                 <p class="user f14   userpassword">&nbsp;</p>
+		                 <div class="pr">
+		                 	<input type="password" class="form-control um-no-brs userpassword" placeholder="密码">
+		             		<span class="um-input-clear wise wise-eyeoff um-circle eye"></span>
+		                 </div>		             	
+	                    <button class="um-btn mt40" onclick="login()">登  录</button>
+	                    <p class="tr   f14 mt15"><a href="#">忘记密码？</a></p>   					              
+				</div>				 
 
 解释：  
 1、首先通过配置文件设置app以全屏显示  
