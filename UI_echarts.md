@@ -6,7 +6,7 @@
 <html>
  <header>
  <meta charset="utf-8">
-  <!-- 引入 ECharts 文件 -->
+ 
 <script src="echarts.min.js"></script>
  </header>
 </html>`
