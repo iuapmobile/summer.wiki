@@ -7,9 +7,8 @@
     <body>
     <div id="main" style="width: 600px;height:400px;"></div>
     </body>
-var y = $summer.offset($summer.byId('header')).h;
-    var width=$summer.offset(document.getElementsByTagName("body")[0]).w;
-    
+    var y = $summer.offset($summer.byId('header')).h;
+    var width=$summer.offset(document.getElementsByTagName("body")[0]).w;  
     var height = $summer.offset($summer.byId('main')).h
     $summer.fixIos7Bar($summer.byId('header'));
     var height2 = $summer.offset($summer.byId('main')).h
