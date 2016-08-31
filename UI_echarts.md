@@ -5,7 +5,7 @@
 
 ###具体使用方法
 
-1.从官网http://echarts.baidu.com/download.html下载界面选择你需要的版本下载,还可以根据自己的项目需要自定义选择下载，具体详情见官网，本次在iuap mobile平台上绑定的是精简版本，仅包含基础图表。
+1.从官网   http://echarts.baidu.com/download.html  下载界面选择你需要的版本下载,还可以根据自己的项目需要自定义选择下载，具体详情见官网，本次在iuap mobile平台上绑定的是精简版本，仅包含基础图表。
 
 2.引入Echart，只需要像普通的 JavaScript 库一样用 script 标签引入
 
