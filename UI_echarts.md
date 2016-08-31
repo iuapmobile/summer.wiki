@@ -6,7 +6,6 @@
 <html>
  <header>
  <meta charset="utf-8">
- 
 <script src="echarts.min.js"></script>
  </header>
 </html>`
