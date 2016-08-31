@@ -13,7 +13,7 @@
                      </header>
                      </html>`
 3.在绘图前我们需要为 ECharts 准备一个具备高宽的 DOM 容器。
-                    ` <body>
+                    `<body>
                           <!-- 为 ECharts 准备一个具备大小（宽高）的 DOM -->
                           <div id="main" style="width: 600px;height:400px;"></div>
                     </body>`
