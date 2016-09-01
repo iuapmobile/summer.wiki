@@ -53,12 +53,12 @@
 5.其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表做详细说明
 
     var option={
-	title:{
+	title:{                             //图表名字，可以定义位置，内容
 		text:"2016年8月相关数据统计",
 		x:"center",
 		y:10
 	},
-	legend:{
+	legend:{                         //图例组件展现了不同系列的标记(symbol)，颜色和名字。可以通过点击图例控制哪些系列不显示。
 		data: ["新增用户", "活跃用户", "新增vip用户", "活跃vip用户"],
 		x:'center',
 		y:'450',
@@ -77,21 +77,21 @@
 	    	type: 'category',
 	    	boundaryGap: true, //两边留出空白策略
 		axisLine: {        //坐标线
-			lineStyle: {
+			lineStyle: {        
 				color: '#464646',
 				width: 2
 			}
 		}, 
-		axisLabel: { //x、y坐标轴数据显示风格设置
+		axisLabel: {     //x、y坐标轴数据显示风格设置
 			interval: 'auto',
-			rotate:  -45,
-			clickable: true,
+			rotate:  -45,    //x轴文字旋转角度
+			clickable: true, 
 		        textStyle: {
 		    	    color: '#767676',
 		    	    fontSize: 16
 		        }
 		},
-		axisTick: { 
+		axisTick: {           //坐标刻度设置
 			interval: 'auto',
 			onGap: false
 		},
@@ -102,7 +102,7 @@
 				type: 'dashed'
 			}
 		},
-	    	data: ['8-1', '8-2', '8-3', '8-4', '8-5', '8-6', '8-7']
+	    	data: ['8-1', '8-2', '8-3', '8-4', '8-5', '8-6', '8-7']   //x轴刻度数据
 	    }],
 	    yAxis: [{                             //y坐标轴设置
 	    	type: 'value',
@@ -138,7 +138,7 @@
 			x2: 40,
 			y2: 100
 	    },
-	   series: [{
+	   series: [{                    //配置4条折线数据
 		    name: '新增用户',type: 'line',symbol: 'emptyCircle',symbolSize: 4,
 		    itemStyle: {
 			normal: {
