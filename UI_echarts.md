@@ -50,7 +50,7 @@
     </body>
     </html>
 
-5.其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表做详细说明
+5.其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表里面的option做详细说明
 
     var option={
 	title:{                             //图表名字，可以定义位置，内容
