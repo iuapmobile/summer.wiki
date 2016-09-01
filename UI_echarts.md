@@ -36,10 +36,9 @@
         <script src="echarts.min.js"></script>
     </head>
     <body>
-     </script>
         <!-- 为ECharts准备一个具备大小（宽高）的Dom -->
         <div id="main" style="width: 600px;height:400px;"></div>
-        <script type="text/javascript">
+    <script type="text/javascript">
         // 基于准备好的dom，初始化echarts实例
         var myChart = echarts.init(document.getElementById('main'));
         // 指定图表的配置项和数据
