@@ -1,7 +1,6 @@
 # 摸态框的介绍及使用方法
 ## 介绍
-##### 摸态框封装到ui.js框架中，它们是UM对象的方法，包括alert(警告框)，confirm(确认对话框)，prompt(输入对话框)，login(登录框)，toast（提示框），
-##### showLoadingBar(加载提示)，hideLoadingBar(隐藏提示);摸态框的有效使用能够高效的编写代码。
+##### 摸态框封装到ui.js框架中，它们是UM对象的方法，包括alert(警告框)，confirm(确认对话框)，prompt(输入对话框)，login(登录框)，toast（提示框）， showLoadingBar(加载提示)，hideLoadingBar(隐藏提示);摸态框的有效使用能够高效的编写代码。
 
   UM.type(option);
 
@@ -27,7 +26,7 @@ type 值为介绍中的不同方法类型；
 + **cancle**:  function 点击取消按钮执行的回调函数；
 + **ok**:      function 点击确定按钮执行的回调函数；  
 
-###### option为必填值，可以为字符串，也可以是个json对象。当为字符串的时候，默认字符串为摸态框的title属性值；为json对象的时候，需要 ###### 根据不同的摸态框传如不同的值。在使用中不再介绍option为字符串格式。
+option为必填值，可以为字符串，也可以是个json对象。当为字符串的时候，默认字符串为摸态框的title属性值；为json对象的时候，需要根据不同的摸态框传如不同的值。在使用中不再介绍option为字符串格式。
 ## 使用方法：
 ### 1.警告框
 ##### 使用方法：
