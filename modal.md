@@ -1,15 +1,11 @@
 # 摸态框的介绍及使用方法
 ## 介绍
-##### 摸态框封装到um框架中，它们是UM对象的一些方法，包括alert(警告框)，confirm(确认对话框)，prompt(输入对话框)，login(登录框)，toast（提示框），
-##### showLoadingBar(加载提示),hideLoadingBar(隐藏提示);
-
+##### 摸态框封装到um框架中，它们是UM对象的一些方法，包括alert(警告框)，confirm(确认对话框)，prompt(输入对话框)，login(登录框)，toast（提示框）， showLoadingBar(加载提示),hideLoadingBar(隐藏提示);
   UM.type(option);
-
 ### param
 #### type
 type 值为介绍中的不同方法类型；
-#### option
-    框架中option默认为一个json对象其值设置为：
+#### option   
     defaults: {
                 title: window.location.host || "",
                 text: "",
@@ -19,6 +15,7 @@ type 值为介绍中的不同方法类型；
                 cancle: function() {},
                 ok: function(data) {}
             }
+ 框架中option默认为一个json对象其值设置为：
 + **title**:   string 摸态框的标题；
 + **text**:    string 摸态框的内；
 + **btnText**:  array 按钮名称，**成对出现**；
