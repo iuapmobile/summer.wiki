@@ -1,5 +1,5 @@
 # 活动页
-##### 平台专门定制了移动端页面常用的活动页，包括活动页和活动页。
+##### 平台专门定制了移动端页面常用的活动页，包括活动页和分享页。
 #### 1.活动页
 活动页封装到了框架中UM对象上，可以直接调用UM.actionsheet(option)方法，实现活动页的调用。
 ###### param
@@ -72,3 +72,10 @@
 ##### 通过点击特定的a标签来显示出分享页面
      <a href="#" class="popBtn btn mt30" data-target="share">分享</a>
 分享页的html结构必须要设置id=‘share’值，a标签中data-target='share'是必须有的属性，只有设置这个属性值，才能关联到id='share'的分享页。
+##### 执行的js代码：
+    $('.um-grid-row').on('click', '.item', function () {
+        var text = $(this).find('div').text();
+        alert(text);
+        UM.share.close();
+    })
+###### UM.share.close()可用来实现隐藏分享页。
