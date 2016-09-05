@@ -1,10 +1,10 @@
 ## 窗口系统
-### ---------- win
-*  #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
-*  ####[closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
-*  #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
-*  #### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
-###           -frame
+#### ---------- win
+#### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
+####[closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
+#### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
+#### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
+#### ---------- frame
 #### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
 #### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
 #### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
