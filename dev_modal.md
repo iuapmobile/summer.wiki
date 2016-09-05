@@ -1,4 +1,4 @@
-# 摸态框的介绍及使用方法
+# 模态框的介绍及使用方法
 ## 介绍
 ##### 摸态框封装到ui.js框架中，它们是UM对象的方法，包括alert(警告框)，confirm(确认对话框)，prompt(输入对话框)，login(登录框)，toast（提示框）,showLoadingBar(加载提示)，hideLoadingBar(隐藏提示);其API形式为UM.xxx(option),具体如下：
 * UM.alert(option);
