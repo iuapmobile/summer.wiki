@@ -13,7 +13,7 @@ closeFrameGroup({params})
     
 示例代码    
     
-    api.closeFrameGroup({
+    summer.closeFrameGroup({
         id: 'group1'
     });
 
