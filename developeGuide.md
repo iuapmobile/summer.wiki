@@ -1,7 +1,7 @@
 ###[如何让app全屏显示](https://github.com/iuapmobile/summer/wiki/dev_fullscreen)
 
 
-###[echarts使用](https://github.com/iuapmobile/summer/wiki/UI_echarts)
+###[echarts使用](https://github.com/iuapmobile/summer/wiki/dev_echarts)
 
 
 ###[多种模态框使用](https://github.com/iuapmobile/summer/wiki/dev_modal)
