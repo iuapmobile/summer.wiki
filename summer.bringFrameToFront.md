@@ -15,6 +15,7 @@ bringFrameToFront({params})
 * 默认值：无
 * 描述：（可选项）frame 名字，不传时调整 from 对应 frame 到最前面，否则调整 from 对应 frame 到此 frame 前面示例代码
     
+### 示例代码
     api.bringFrameToFront({    
         from: 'page1',    
         to: 'page2'    
