@@ -1,4 +1,4 @@
 ### [summerBridge定义](https://github.com/iuapmobile/summer/wiki/summerBridge)
 
 
-### [app升级定义](https://github.com/iuapmobile/summer/wiki/summerBridge)
+### [app升级定义](https://github.com/iuapmobile/summer/wiki/Spec_App%E5%8D%87%E7%BA%A7%E8%A7%84%E8%8C%83%E5%AE%9A%E4%B9%89)
