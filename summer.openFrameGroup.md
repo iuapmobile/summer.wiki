@@ -25,7 +25,8 @@ openFrameGroup({params}, callback(ret, err))
 * 类型：JSON 对象
 * 默认值：充满整个父页面
 * 描述：（可选项）frameGroup 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。    
-#### 内部字段：      
+    
+#### 内部字段：       
     
     {        
         left:0,             //左上角x坐标    
@@ -55,7 +56,7 @@ openFrameGroup({params}, callback(ret, err))
 * 默认值：无
 * 描述：frame 数组  
       
-### 内部字段    
+#### 内部字段    
     [{    
         id:'',                  //frame id，字符串类型，不能为空字符串    
         url:'',                  //页面地址，字符串类型    
