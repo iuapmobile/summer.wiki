@@ -79,9 +79,7 @@ openFrameGroup({params}, callback(ret, err))
         id:'',         //当前 frame id    
         index:0          //当前 frame 索引    
     }
-示例代码
-    #### ccc
-     
+#### 示例代码
     api.openFrameGroup({     
         name: 'group1',    
         background: '#fff',    
