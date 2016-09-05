@@ -33,7 +33,7 @@ setFrameGroupAttr({params})
         height:240            //高度，若传'auto'，frame组从y位置开始自动充满父页面高度     
     }     
     
-示例代码    
+### 示例代码    
     
     summer.setFrameGroupAttr({    
         name: 'group1',    
