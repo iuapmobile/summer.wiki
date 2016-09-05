@@ -19,13 +19,15 @@
 
 #### [bringFrameToFront](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
 #### [sendFrameToBack](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
+
 #### setFrameClient
 #### animation
+
 #### [openFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.openFrameGroup)
 #### [closeFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.closeFrameGroup)
 #### [setFrameGroupAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameGroupAttr)
+#### [setFrameGroupIndex](https://github.com/iuapmobile/summer/wiki/summer.setFrameGroupIndex)
 
-#### setFrameGroupIndex
 openPopoverWin
 closePopoverWin
 openSlidLayout
