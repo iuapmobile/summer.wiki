@@ -16,38 +16,38 @@
 for循环适用于demo开发，不适合大型程序；
 ### 2.artTemplate 模板引擎
 artTemplate是新一代javascript模板引擎,它采用预编译方式让性能有了质的飞跃，并且充分利用javascript引擎特性，使得其性能无论在前端还是后端都有极其出色的表现。更多介绍请参考[artTemplate官网](http://www.jq22.com/jquery-info1097)
-###### 使用方法：
+##### 使用方法：
 ###### 在你的HTML页面里使用<script>标签引用artTemplate模板引擎。
     <script type="text/javascript" src="js/artTemplate.js"></script>
 ###### 创建一个script标签标签的属性为'type=text/html'，并加上属性id，示例代码：
-    <script id="list" type="text/html">
-    			<div class="um-listview-wrap" id="listview">
-    				<ul class="um-list um-no-active">
-    					{{each list as value i}}
-    					<li class="um-listview-row">
-    						<a href="#" class="um-list-item um-swipe-action um-no-icon">
-    							<div class="um-swipe-btns">
-    								<span class="um-swipe-btn um-delete">删除</span>
-    							</div>
-    							<div class="um-list-item-media msg-info">
-    								<img alt="" src="{{value.img}}" width=50>
-    								<span class="um-badge">{{value.msgNum}}</span>
-    							</div>
-    							<div class="um-list-item-inner">
-    								<div class="um-list-item-body">
-    									<h4 class="um-media-heading fb f16 um-text-overflow">{{value.sender}}</h4>
-    									<p class="um-gray f14 um-text-overflow">{{value.lastMsg}}</p>
-    								</div>
-    								<div class="pr10">
-    									<span class="um-gray f12">{{value.lastTime}}</span>
-    								</div>
-    							</div>
-    						</a>
-    					</li>
-    					{{/each}}
-    				</ul>
-    			</div>
-    		</script>
+   <script id="list" type="text/html">
+    	<div class="um-listview-wrap" id="listview">
+    		<ul class="um-list um-no-active">
+    			{{each list as value i}}
+    			<li class="um-listview-row">
+    				<a href="#" class="um-list-item um-swipe-action um-no-icon">
+    					<div class="um-swipe-btns">
+    						<span class="um-swipe-btn um-delete">删除</span>
+    					</div>
+    					<div class="um-list-item-media msg-info">
+    						<img alt="" src="{{value.img}}" width=50>
+    						<span class="um-badge">{{value.msgNum}}</span>
+    					</div>
+    					<div class="um-list-item-inner">
+    						<div class="um-list-item-body">
+    							<h4 class="um-media-heading fb f16 um-text-overflow">{{value.sender}}</h4>
+    							<p class="um-gray f14 um-text-overflow">{{value.lastMsg}}</p>
+    						</div>
+    						<div class="pr10">
+    							<span class="um-gray f12">{{value.lastTime}}</span>
+    						</div>
+    					</div>
+    				</a>
+    			</li>
+    			{{/each}}
+    		</ul>
+    	</div>
+    </script>
 ###### 创建完模板后在业务代码中将模板渲染到页面中，示例代码：
      var data={list:jsonArray};
      var html = template('list', data);
