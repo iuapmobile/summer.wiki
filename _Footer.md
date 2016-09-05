@@ -1,1 +1,1 @@
-。
+多种方式创建动态列表[github地址]（https://github.com/iuapmobile/summerTest/tree/master/SPA/dynamicUI）
