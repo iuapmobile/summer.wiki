@@ -1,1 +1,1 @@
-模态框demo[github地址]（https://github.com/iuapmobile/summerTest/tree/master/SPA/modal）
+测试demo[github地址]（https://github.com/iuapmobile/summerTest/tree/master/SPA）
