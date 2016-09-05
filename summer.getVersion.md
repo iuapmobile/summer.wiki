@@ -1,5 +1,4 @@
-### 描述
-若获取版本
+该方法若获取版本
 
 ### 语法
 summer.getVersion(json)
