@@ -1,5 +1,9 @@
 分为app升级与app内升级
 ## app升级
+提供两个方法    
+方法1：当前app版本获取    
+方法2：app升级    
+    
 ### app版本获取
 js端通过cordova桥进行整个app的升级，调用方式如下：    
  return cordova.require('summer-plugin-core.XUpgrade').getAppVersion(json, successFn, errFn);    
