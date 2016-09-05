@@ -1,9 +1,22 @@
 升级app
 
 ### 语法
-summer.upgrade
+    summer.upgradeApp(json, successFn, errorFn);    
+    例如    
+    summer.upgradeApp({
+        url:""
+    },function(){
+    
+    },function(){
+    
+    })
 
-### 参数   
+### 参数 
+json是该方法所需要的参数，核心参数为url    
+successFn是成功回调    
+errorFn是失败回调    
+
+其中json参数的内部字段含义如下     
 #### url：
 类型：字符串  
 默认值：无  
