@@ -6,12 +6,12 @@ openFrameGroup({params}, callback(ret, err))
 
 #### params
 
-##### name：
+##### id：
 * 类型：字符串
 * 默认值：无
-* 描述：frame 组名字 
+* 描述：frame 组id 
 
-#####background：
+##### background：
 * 类型：字符串
 * 默认值：无
 * 描述：（可选项）frame 组背景，颜色（#fff,#ffffff,rgba(r,g,b,a)）或图片（支持文件路径协议和相对路径）
@@ -83,10 +83,13 @@ openFrameGroup({params}, callback(ret, err))
         index:0        //当前 frame 索引    
     }    
     
+    
+    
+    
 ### 示例代码   
      
     summer.openFrameGroup({     
-        name: 'group1',    
+        id: 'group1',    
         background: '#fff',    
         scrollEnabled: false,    
         position: {    
