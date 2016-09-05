@@ -53,15 +53,16 @@ openFrameGroup({params}, callback(ret, err))
 #### frames：
 * 类型：数组
 * 默认值：无
-* 描述：frame 数组    
+* 描述：frame 数组  
+      
 ### 内部字段    
     [{    
         id:'',                  //frame id，字符串类型，不能为空字符串    
         url:'',                  //页面地址，字符串类型    
         pageParam:{},           //（可选项）页面参数，页面中可以通过api.pageParam获取，JSON对象
         bounces:true,               //（可选项）是否弹动，布尔型，默认值：若在 config.xml 里面配置了pageBounce，则默认值为配置的值，否则为false    
-        bgColor:'#fff',               //（可选项）背景色，支持图片和颜色    
-        scrollToTop:true            //（可选项）当点击状态栏，页面是否滚动到顶部。若当前屏幕上不止一个页面的scrollToTop属性为true，则所有的都不会起作用。默认值：true。只iOS有效    
+        bgColor:'#fff',           //（可选项）背景色，支持图片和颜色    
+        scrollToTop:true         //（可选项）当点击状态栏，页面是否滚动到顶部。若当前屏幕上不止一个页面的scrollToTop属性为true，则所有的都不会起作用。默认值：true。只iOS有效    
         vScrollBarEnabled:true,    //（可选项）是否显示垂直滚动条，布尔型，默认值：true     
         hScrollBarEnabled:false,   //（可选项）是否显示水平滚动条，布尔型，默认值：false    
         scaleEnabled:true,         //（可选项）页面是否可以缩放，布尔型，默认值：false    
