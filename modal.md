@@ -9,6 +9,7 @@
 * UM.toast(option);
 * UM.showLoadingBar(option);
 * UM.hideLoadingBar(option);
+
 ### param
 #### option
 ######  框架中option默认为一个json对象其值设置为：
