@@ -67,8 +67,8 @@ imageCache
 
 
 # 数据存储
-readFile
-writeFile
+### readFile
+### writeFile
 
 setPrefs
 getPrefs
@@ -82,7 +82,12 @@ loadSecureValue
 
 
 # 消息事件
-addEventListenerremoveEventListenersendEventaccessNativenotificationcancelNotification
+###addEventListener
+###removeEventListener
+###sendEvent
+###accessNative
+###notification
+###cancelNotification
 
 
 # 设备访问
