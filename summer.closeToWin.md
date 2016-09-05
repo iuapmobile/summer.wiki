@@ -13,13 +13,13 @@ closeToWin({params})
 * 类型：JSON 对象
 * 默认值：无
 * 描述：（可选项）动画参数，不传时使用默认动画，type：动画类型，subType：动画子类型。
-内部字段：    
+内部字段：        
     {
         type:"none",                //动画类型（详见动画类型常量）    
         subType:"from_right",       //动画子类型（详见动画子类型常量）    
         duration:300                //动画过渡时间，默认300毫秒    
-    }
-
+    }    
+    
 ### 示例代码
     api.closeToWin({
         name: 'root'
