@@ -1,5 +1,5 @@
-# 窗口系统
-## ---------- win
+## 窗口系统
+### ---------- win
 #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
 #### [closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
@@ -45,7 +45,7 @@ removeLaunchView
 parseTapmode
 
 
-# 应用管理
+## 应用管理
 installApp
 uninstallApp
 
@@ -58,7 +58,7 @@ openWidget
 closeWidget
 
 
-# 网络通信
+## 网络通信
 ajax
 cancelAjax
 
@@ -68,7 +68,7 @@ cancelDownload
 imageCache
 
 
-# 数据存储
+## 数据存储
 ### readFile
 ### writeFile
 
@@ -83,7 +83,7 @@ getFreeDiskSpace
 loadSecureValue
 
 
-# 消息事件
+## 消息事件
 ###addEventListener
 ###removeEventListener
 ###sendEvent
@@ -92,11 +92,11 @@ loadSecureValue
 ###cancelNotification
 
 
-# 设备访问
+## 设备访问
 startLocationstopLocationgetLocationstartSensorstopSensorcallsmsmailopenContactssetFullScreensetStatusBarStylesetScreenOrientationsetKeepScreenOntoLaunchersetScreenSecuresetAppIconBadgegetPhoneNumber
 
 
-#  UI组件
+##  UI组件
 alert
 confirm
 prompt
@@ -109,13 +109,13 @@ openPicker
 showFloatBox
 
 
-# 多媒体
+## 多媒体
 getPicturesaveMediaToAlbumstartRecordstopRecordstartPlaystopPlayopenVideo
 
 
-# WebApp历史
+## WebApp历史
 historyBackhistoryForward
 
 
-# 其它
+## 其它
 pageUppageDownopenWin
