@@ -58,58 +58,56 @@ openFrameGroup({params}, callback(ret, err))
     [{    
         id:'',                  //frame id，字符串类型，不能为空字符串    
         url:'',                  //页面地址，字符串类型    
-    pageParam:{},           //（可选项）页面参数，页面中可以通过api.pageParam获取，JSON对象
-    bounces:true,               //（可选项）是否弹动，布尔型，默认值：若在 config.xml 里面配置了pageBounce，则默认值为配置的值，否则为false
-    bgColor:'#fff',               //（可选项）背景色，支持图片和颜色，格式为#fff、#ffffff、rgba(r,g,b,a)等，图片路径支持fs://、widget://等APICloud自定义文件路径协议，同时支持相对路径
-    scrollToTop:true            //（可选项）当点击状态栏，页面是否滚动到顶部。若当前屏幕上不止一个页面的scrollToTop属性为true，则所有的都不会起作用。默认值：true。只iOS有效
-    vScrollBarEnabled:true,    //（可选项）是否显示垂直滚动条，布尔型，默认值：true
-    hScrollBarEnabled:false,   //（可选项）是否显示水平滚动条，布尔型，默认值：false
-    scaleEnabled:true,         //（可选项）页面是否可以缩放，布尔型，默认值：false
-    allowEdit:false,           //（可选项）是否允许长按页面时弹出选择菜单
-    softInputMode:'auto'       //（可选项）当键盘弹出时，输入框被盖住时，当前页面的调整方式，参考键盘弹出页面调整方式常量，只iOS有效
-}]
-callback(ret, err)
+        pageParam:{},           //（可选项）页面参数，页面中可以通过api.pageParam获取，JSON对象
+        bounces:true,               //（可选项）是否弹动，布尔型，默认值：若在 config.xml 里面配置了pageBounce，则默认值为配置的值，否则为false
+        bgColor:'#fff',               //（可选项）背景色，支持图片和颜色，格式为#fff、#ffffff、rgba(r,g,b,a)等，图片路径支持fs://、widget://等APICloud自定义文件路径协议，同时支持相对路径
+        scrollToTop:true            //（可选项）当点击状态栏，页面是否滚动到顶部。若当前屏幕上不止一个页面的scrollToTop属性为true，则所有的都不会起作用。默认值：true。只iOS有效
+        vScrollBarEnabled:true,    //（可选项）是否显示垂直滚动条，布尔型，默认值：true
+        hScrollBarEnabled:false,   //（可选项）是否显示水平滚动条，布尔型，默认值：false
+        scaleEnabled:true,         //（可选项）页面是否可以缩放，布尔型，默认值：false
+        allowEdit:false,           //（可选项）是否允许长按页面时弹出选择菜单
+        softInputMode:'auto'       //（可选项）当键盘弹出时，输入框被盖住时，当前页面的调整方式，参考键盘弹出页面调整方式常量，只iOS有效
+    }]    
 
-ret：
+#### callback(ret, err)
+##### ret：
 
-类型：JSON 对象
-描述：当前显示在屏幕上的 frame 变化时会回调
+* 类型：JSON 对象
+* 描述：当前显示在屏幕上的 frame 变化时会回调
 内部字段：
-{
-    name:'',         //当前 frame 名称
-    index:0          //当前 frame 索引
-}
+    {
+        id:'',         //当前 frame id    
+        index:0          //当前 frame 索引    
+    }
 示例代码
-
-api.openFrameGroup({
-    name: 'group1',
-    background: '#fff',
-    scrollEnabled: false,
-    rect: {
-        x: 0,
-        y: 0,
-        w: 'auto',
-        h: 'auto'
-    },
-    index: 0,
-    frames: [{
-        name: 'frame1',
-        url: 'frame1.html',
-        bgColor: '#fff'
-    }, {
-        name: 'frame2',
-        url: 'frame2.html',
-        bgColor: '#fff'
-    }]
-}, function(ret, err) {
-    var index = ret.index;
-});
-补充说明
-
+    
+    api.openFrameGroup({     
+        name: 'group1',    
+        background: '#fff',    
+        scrollEnabled: false,    
+        position: {    
+            top: 0,    
+            left: 0,    
+            width: 'auto',    
+            height: 'auto'    
+        },    
+        index: 0,    
+        frames: [{    
+            id: 'frame1',    
+            url: 'frame1.html',    
+            bgColor: '#fff'    
+        }, {    
+            id: 'frame2',    
+            url: 'frame2.html',    
+            bgColor: '#fff'    
+        }]
+    }, function(ret, err) {    
+        var index = ret.index;    
+    });     
+    
+### 补充说明
 无
 
-可用性
-
-iOS系统，Android系统
-
-可提供的1.0.0及更高版本
+### 可用性
+iOS系统，Android系统    
+可提供的1.0.0及更高版本    
