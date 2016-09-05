@@ -25,19 +25,20 @@ openFrameGroup({params}, callback(ret, err))
 * 类型：JSON 对象
 * 默认值：充满整个父页面
 * 描述：（可选项）frameGroup 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。
-* 内部字段：    
+* 内部字段：  
+      
     {    
-        x:0,             //左上角x坐标    
-        y:0,             //左上角y坐标    
-        w:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度    
-        h:480，          //高度，若传'auto'，页面从y位置开始自动充满父页面高度    
+        left:0,             //左上角x坐标    
+        top:0,             //左上角y坐标    
+        width:320,           //宽度，若传'auto'，页面从x位置开始自动充满父页面宽度    
+        height:480，          //高度，若传'auto'，页面从y位置开始自动充满父页面高度    
         
         marginLeft:0,    //相对父window左外边距的距离    
         marginTop:0,    //相对父window上外边距的距离     
         marginBottom:0,    //相对父window下外边距的距离   
         marginRight:0    //相对父window右外边距的距离    
     }   
- 
+     
 #### index：
 * 类型：数字
 * 默认值：0
