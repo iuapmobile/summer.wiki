@@ -1,4 +1,5 @@
-分为app升级与app内升级    
+app升级分为2大类：    
+app升级与app内升级    
 ## 一、app升级
 提供2个方法    
 方法1：当前app版本获取----geApptVersion()    
