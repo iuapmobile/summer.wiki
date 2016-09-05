@@ -54,7 +54,8 @@ openFrameGroup({params}, callback(ret, err))
 * 类型：数组
 * 默认值：无
 * 描述：frame 数组
-内部字段：
+#### 内部字段：
+    
     [{    
         id:'',                  //frame id，字符串类型，不能为空字符串    
         url:'',                  //页面地址，字符串类型    
@@ -71,16 +72,18 @@ openFrameGroup({params}, callback(ret, err))
 
 #### callback(ret, err)
 ##### ret：
-
 * 类型：JSON 对象
 * 描述：当前显示在屏幕上的 frame 变化时会回调
 #### 内部字段：
+    
     {    
         id:'',         //当前 frame id    
         index:0          //当前 frame 索引    
     }    
-### 示例代码    
-    api.openFrameGroup({     
+
+### 示例代码   
+     
+    summer.openFrameGroup({     
         name: 'group1',    
         background: '#fff',    
         scrollEnabled: false,    
