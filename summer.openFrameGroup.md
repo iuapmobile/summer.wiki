@@ -21,7 +21,7 @@ openFrameGroup({params}, callback(ret, err))
 * 默认值：true
 * 描述：（可选项）frame 组是否能够左右滚动
 
-#### rect：
+#### position：
 * 类型：JSON 对象
 * 默认值：充满整个父页面
 * 描述：（可选项）frameGroup 的位置和大小，设置 margin 后，在不同手机上面会保持与父页面的各方向边距一致，而中间区域会自动扩充。
