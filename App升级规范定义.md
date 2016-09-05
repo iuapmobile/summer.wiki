@@ -1,5 +1,5 @@
 分为app升级与app内升级
-## app升级
+## 一、app升级
 提供两个方法    
 方法1：当前app版本获取    
 方法2：app升级    
@@ -22,7 +22,7 @@ js端通过cordova桥调用，调用方式如下：
 
 ### [参数及用法参见](https://github.com/iuapmobile/summer/wiki/summer.upgradeApp)
 
-## app内升级
+## 二、app内升级
 ### app版本获取
 js端通过cordova桥进行整个app的升级，调用方式如下：    
  return cordova.require('summer-plugin-core.XUpgrade').getVersion(json, successFn, errFn); 
