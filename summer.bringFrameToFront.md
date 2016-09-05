@@ -21,7 +21,8 @@ bringFrameToFront({params})
         from: 'page1',        
     });    
 
-    //将id为page1的window调整设置到id为page2的window的前面，如果page2为调整前显示页，则调整后page1的window则显示出来    
+    //将id为page1的window调整设置到id为page2的window的前面，    
+    //如果page2为调整前显示页，则调整后page1的window则显示出来    
     api.bringFrameToFront({    
         from: 'page1',    
         to: 'page2'    
