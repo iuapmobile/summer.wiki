@@ -24,13 +24,13 @@ setFrameGroupAttr({params})
 * 默认值：无
 * 描述：（可选项）frame 组区域
 内部字段：     
-       
-    {    
-        left:0,             //左上角x坐标     
-        top:0,             //左上角y坐标    
-        width:320,           //宽度，若传'auto'，frame组从x位置开始自动充满父页面宽度     
-        height:240            //高度，若传'auto'，frame组从y位置开始自动充满父页面高度    
-    }
+     
+     {      
+        left:0,             //左上角x坐标      
+        top:0,             //左上角y坐标     
+        width:320,           //宽度，若传'auto'，frame组从x位置开始自动充满父页面宽度       
+        height:240            //高度，若传'auto'，frame组从y位置开始自动充满父页面高度     
+    }     
     
 示例代码    
     
