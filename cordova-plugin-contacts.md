@@ -1,7 +1,7 @@
 ## 联系人
 summer框架中的联系可以使用cordova插件(cordova-plugin-contacts)，主要功能包含：    
-1、   
-2、    
+1、查寻联系人
+2、保存联系人 
 3、    
 4、    
 
