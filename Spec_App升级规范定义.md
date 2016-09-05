@@ -41,7 +41,11 @@ js端通过cordova桥进行整个app的升级，调用方式如下：
 
 实现一个完整的APP升级方案步骤如下：    
 第一步 检查服务器端版本信息    
+    jquery.post请求url，返回版本信息，从而获取最新的版本号lastestVersionCode          
+  
 第二步 获取当前App版本信息    
-第三步 比较二者版本信息，进行升级    
+    调用summer.getAppVersion().versionCode    
+第三步 比较二者版本信息，进行升级  
+    当前版本号来和第一步中的lastestVersionCode进行比较，满足条件后，调用summer.upgradeApp()进行升级            
 
 ## 四、应用内升级方案
