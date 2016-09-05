@@ -21,7 +21,7 @@ errorFn是失败回调
 类型：字符串  
 默认值：无  
 描述：页面地址，可以为本地文件路径，支持相对路径和绝对路径，也可以为远程地址即http(s)互联网网址路径
-### 示例代码  
+##### 示例代码  
     summer.upgradeApp({
         url:"http://pkg3.fir.im/1b61a5dffe0c634371036f81e353f214453bc838.apk?attname=loan_mobile.apk_1.apk"
     },function(ret){
@@ -39,6 +39,15 @@ errorFn是失败回调
     {
         msg:"服务器地址链接超时",//下载失败的原因
     }
+
+### 示例代码
+    summer.upgradeApp({
+        url:"http://pkg3.fir.im/1b61a5dffe0c634371036f81e353f214453bc838.apk?attname=loan_mobile.apk_1.apk"
+    },function(ret){
+        
+    },function(ret){
+        
+    })
 ### 补充说明  
 
 该方法支持    
