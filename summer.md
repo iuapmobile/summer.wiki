@@ -15,6 +15,11 @@
 
 #### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
 
+#### setRefreshHeaderInfo
+#### setCustomRefreshHeaderInfo
+#### refreshHeaderLoading
+#### refreshHeaderLoadDone
+
 #### [bringFrameToFront](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
 #### sendFrameToBack
 #### setFrameClient
@@ -95,7 +100,16 @@ startLocationstopLocationgetLocationstartSensorstopSensorcallsmsmailopenContacts
 
 
 #  UI组件
-alertconfirmpromptactionSheetshowProgresshideProgresstoastopenPickersetRefreshHeaderInfosetCustomRefreshHeaderInforefreshHeaderLoadingrefreshHeaderLoadDoneshowFloatBox
+alert
+confirm
+prompt
+actionSheet
+showProgress
+hideProgress
+toast
+openPicker
+
+showFloatBox
 
 
 # 多媒体
