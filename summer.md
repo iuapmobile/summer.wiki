@@ -15,15 +15,15 @@
 
 #### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
 
-bringFrameToFront
-sendFrameToBack
-setFrameClient
-animation
-openFrameGroup
-closeFrameGroup
-setFrameGroupAttr
+#### [bringFrameToFront](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
+#### sendFrameToBack
+#### setFrameClient
+#### animation
+#### [openFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.openFrameGroup)
+#### [closeFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.closeFrameGroup)
+#### [setFrameGroupAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameGroupAttr)
 
-setFrameGroupIndex
+#### setFrameGroupIndex
 openPopoverWin
 closePopoverWin
 openSlidLayout
@@ -37,7 +37,7 @@ openDrawerLayout
 openDrawerPane
 closeDrawerPane
 
-execScript
+#### [execScript](https://github.com/iuapmobile/summer/wiki/summer.execScript)
 
 removeLaunchView
 parseTapmode
