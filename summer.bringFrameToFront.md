@@ -16,11 +16,12 @@ bringFrameToFront({params})
 * 描述：（可选项）frame 名字，不传时调整 from 对应 frame 到最前面，否则调整 from 对应 frame 到此 frame 前面示例代码
     
 ### 示例代码
+    //将id为page1的window调整设置到最前面显示出来    
     api.bringFrameToFront({    
-        from: 'page1',    
-        to: 'page2'    
+        from: 'page1',        
     });    
 
+    //将id为page1的window调整设置到id为page2的window的前面，如果page2为调整前显示页，则调整后page1的window则显示出来    
     api.bringFrameToFront({    
         from: 'page1',    
         to: 'page2'    
