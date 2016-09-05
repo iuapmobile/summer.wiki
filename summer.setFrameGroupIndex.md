@@ -1,5 +1,4 @@
-设置 frame 组当前可见 frame
-
+设置 frame 组内指定索引号的Frame为当前组的可见frame    
 ### 语法
 setFrameGroupIndex({params})
 
