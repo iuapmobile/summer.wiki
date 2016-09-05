@@ -1,4 +1,4 @@
-### summer.getVersion
+### 描述
 若获取版本
 
 ### 语法
