@@ -6,7 +6,7 @@
     
 ### 1、getAppVersion()----app版本获取
 js端通过cordova桥调用，调用方式如下：    
-    var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});    
+        var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});            
 返回值为一个json，其中包含
     {
         versionCode : "3",
