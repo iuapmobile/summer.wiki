@@ -53,7 +53,7 @@ openFrameGroup({params}, callback(ret, err))
 * 类型：数组
 * 默认值：无
 * 描述：frame 数组    
-#### 内部字段：    
+### 内部字段    
     [{    
         id:'',                  //frame id，字符串类型，不能为空字符串    
         url:'',                  //页面地址，字符串类型    
