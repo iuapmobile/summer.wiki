@@ -22,7 +22,7 @@ setFrameGroupAttr({params})
 #### position：
 * 类型：JSON 对象
 * 默认值：无
-* 描述：（可选项）frame 组区域
+* 描述：（可选项）frame 组区域    
 内部字段：     
      
      {      
