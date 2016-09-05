@@ -4,18 +4,22 @@
 setFrameGroupIndex({params})
 
 #### params
+    
 #### id：
 * 类型：字符串
 * 默认值：无
 * 描述：frame 组id
+    
 #### index：
 * 类型：数字
 * 默认值：无
 * 描述：frame 索引
+    
 #### scroll：
 * 类型：布尔
 * 默认值：false
 * 描述：（可选项）是否平滑滚动至目标窗口，即是否带有动画
+    
 #### reload：
 * 类型：布尔
 * 默认值：false
