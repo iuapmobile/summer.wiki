@@ -5,21 +5,24 @@
 方法2：app升级-----------upgradeApp()
     
 ### 1、getAppVersion()----app版本获取
-js端通过cordova桥调用，调用方式如下：    
-        var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});            
-返回值为一个json，其中包含
-    {
-        versionCode : "3",
-        versionName : "1.0.3"
-    }    
-可以通过键值访问：        
-json.versionCode    
-json.versionName    
+    js端通过cordova桥调用，调用方式如下：  
+      
+            var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});   
+             
+    返回值为一个json，其中包含
+        {
+            versionCode : "3",
+            versionName : "1.0.3"
+        }    
+    可以通过键值访问：        
+    json.versionCode    
+    json.versionName    
 
 ### 2、upgradeApp()-----app升级
-js端通过cordova桥调用，调用方式如下：    
+    js端通过cordova桥调用，调用方式如下：    
+    
     cordova.require('summer-plugin-core.XUpgrade').upgradeApp(json, successFn, errFn);
-
+    
 ### [参数及用法参见](https://github.com/iuapmobile/summer/wiki/summer.upgradeApp)
 
 ## 二、app内升级
