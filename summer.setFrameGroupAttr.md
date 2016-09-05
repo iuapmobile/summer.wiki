@@ -1,0 +1,48 @@
+设置 frame 组属性
+
+### 语法
+setFrameGroupAttr({params})
+
+### params
+#### id：
+* 类型：字符串
+* 默认值：无
+* 描述：frame 组的id
+
+#### hidden：
+* 类型：布尔
+* 默认值：无
+* 描述：（可选项）frame 组是否隐藏
+
+#### scrollEnabled：
+* 类型：布尔
+* 默认值：无
+* 描述：（可选项）frame 组是否能够左右滚动
+
+#### position：
+* 类型：JSON 对象
+* 默认值：无
+* 描述：（可选项）frame 组区域
+内部字段：     
+       
+    {    
+        left:0,             //左上角x坐标     
+        top:0,             //左上角y坐标    
+        width:320,           //宽度，若传'auto'，frame组从x位置开始自动充满父页面宽度     
+        height:240            //高度，若传'auto'，frame组从y位置开始自动充满父页面高度    
+    }
+    
+示例代码    
+    
+    summer.setFrameGroupAttr({    
+        name: 'group1',    
+        hidden: true    
+    });    
+    
+
+### 补充说明
+无
+
+### 可用性
+iOS系统，Android系统    
+可提供的1.0.0及更高版本
