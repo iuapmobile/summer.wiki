@@ -75,13 +75,14 @@ openFrameGroup({params}, callback(ret, err))
 ##### ret：
 * 类型：JSON 对象
 * 描述：当前显示在屏幕上的 frame 变化时会回调
+    
 #### 内部字段：
     
     {    
         id:'',         //当前 frame id    
-        index:0          //当前 frame 索引    
+        index:0        //当前 frame 索引    
     }    
-
+    
 ### 示例代码   
      
     summer.openFrameGroup({     
