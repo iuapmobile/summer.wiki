@@ -28,10 +28,14 @@
 ## 二、app内升级
 ### 1、版本获取-----getVersion()
 js端通过cordova桥进行整个app的升级，调用方式如下：    
- return cordova.require('summer-plugin-core.XUpgrade').getVersion(json, successFn, errFn); 
+        
+    return cordova.require('summer-plugin-core.XUpgrade').getVersion(json, successFn, errFn); 
+    
 ### 2、app内升级-----upgrade()
-应用内升级，即仅仅升级www部分
- return cordova.require('summer-plugin-core.XUpgrade').upgrade(json, successFn, errFn);
+应用内升级，即仅仅升级www部分    
+
+    return cordova.require('summer-plugin-core.XUpgrade').upgrade(json, successFn, errFn);    
+    
 
 
 ## 三、应用升级方案
