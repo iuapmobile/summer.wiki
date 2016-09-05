@@ -3,7 +3,7 @@
 
 #### [closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 
-#### closeToWin
+#### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
 
 #### [getSysInfo](https://github.com/iuapmobile/summer/wiki/summer.getSysInfo)
 
