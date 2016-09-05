@@ -19,8 +19,7 @@ errorFn是失败回调
 其中json参数的内部字段含义如下     
 #### url：
 类型：字符串  
-默认值：无  
-描述：页面地址，可以为本地文件路径，支持相对路径和绝对路径，也可以为远程地址即http(s)互联网网址路径
+要下载的app的服务器端地址      
 ##### 示例代码  
     summer.upgradeApp({
         url:"http://pkg3.fir.im/1b61a5dffe0c634371036f81e353f214453bc838.apk?attname=loan_mobile.apk_1.apk"
