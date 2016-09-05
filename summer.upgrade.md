@@ -1,6 +1,4 @@
-打开升级
-
-<font color=#FF8C00>若 window 已存在</font>，则会把该 window 显示到最前面，``如果 url 和之前的 url 有变化``，或者 reload 为 
+升级app
 
 ### 语法
 summer.upgrade
