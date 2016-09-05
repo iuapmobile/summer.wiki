@@ -1,19 +1,16 @@
 # 窗口系统
+## ----------frame
 #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
-
 #### [closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
-
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
+#### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
+### ----------win
+#### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
+#### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
+#### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
 
 #### [getSysInfo](https://github.com/iuapmobile/summer/wiki/summer.getSysInfo)
-
-#### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
-
-#### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
-
-#### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
-
-#### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
+#### [execScript](https://github.com/iuapmobile/summer/wiki/summer.execScript)
 
 #### setRefreshHeaderInfo
 #### setCustomRefreshHeaderInfo
@@ -42,7 +39,7 @@ openDrawerLayout
 openDrawerPane
 closeDrawerPane
 
-#### [execScript](https://github.com/iuapmobile/summer/wiki/summer.execScript)
+
 
 removeLaunchView
 parseTapmode
