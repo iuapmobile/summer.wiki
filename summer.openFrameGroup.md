@@ -80,7 +80,7 @@ openFrameGroup({params}, callback(ret, err))
         index:0          //当前 frame 索引    
     }
 示例代码
-    ####
+    #### ccc
      
     api.openFrameGroup({     
         name: 'group1',    
