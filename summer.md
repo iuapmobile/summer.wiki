@@ -18,7 +18,7 @@
 #### refreshHeaderLoadDone
 
 #### [bringFrameToFront](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
-#### sendFrameToBack
+#### [sendFrameToBack](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
 #### setFrameClient
 #### animation
 #### [openFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.openFrameGroup)
