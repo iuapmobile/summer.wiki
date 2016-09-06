@@ -36,9 +36,9 @@ UM.page对象提供了两个页面跳转的方法changePage()和back();
         isReverse: 0,
         transition: "um"
     }
-+ **href** 必填项，值为要跳转类名um-page页面的id，此值必须在id前加上 **#**；
-+ **data-reverse** 选填项，页面动画是否反向，1为反向，0为正常，默认为0;
-+ **data-transition** 选填项，设置页面的动画类型，包含8种动画类型，默认为'um'。
++ **target** 必填项，值为要跳转类名um-page页面的id，此值必须在id前加上 **#**；
++ **isReverse** 选填项，页面动画是否反向，1为反向，0为正常，默认为0;
++ **transition** 选填项，设置页面的动画类型，包含8种动画类型，默认为'um'。
 
 在js代码中调用该方法可以实现在任意界面之间的跳转。
 #### UM.page.back();
