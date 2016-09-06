@@ -28,7 +28,7 @@
     </div>
 ###### 注意：每个包含um-page类的div标签为一个显示界面，每个界面必须有对应的id值；
 ### 2.UM.page方法跳转
-UM.page对象提供了两个页面条状的方法changePage()和back();
+UM.page对象提供了两个页面跳转的方法changePage()和back();
 #### UM.page.changePage(option)
 ##### option
     {
