@@ -55,7 +55,8 @@
     </body>
     </html>
 
-5.其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表里面的option做详细说明
+####5.配置图表数据
+   其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表里面的option做详细说明
 
     var option={
 	title:{                             //图表名字，可以定义位置，内容
@@ -184,9 +185,10 @@
 			},
 			data: [10, 30, 38, 120, 310,380,680]
 		}]
-	}; 
-
-6.配置完成后图表就能渲染出来了，除此以外，Echart还可以绑定事件和行为，具体可参考官网：    http://echarts.baidu.com/tutorial.html#ECharts%20%E4%B8%AD%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%92%8C%E8%A1%8C%E4%B8%BA    下面以图表的每一个配置数据绑定一个点击事件为例，如下：
+	};
+ 
+####6.绑定事件
+   配置完成后图表就能渲染出来了，除此以外，Echart还可以绑定事件和行为，具体可参考官网：    http://echarts.baidu.com/tutorial.html#ECharts%20%E4%B8%AD%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%92%8C%E8%A1%8C%E4%B8%BA    下面以图表的每一个配置数据绑定一个点击事件为例，如下：
 
     myChart.on('click', function (params) {
     // 控制台打印数据的名称
