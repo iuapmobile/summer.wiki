@@ -1,6 +1,6 @@
 # SPA页面交互
 ### 同一个html页面不同界面之间跳转有三种方法：
-##### 1.a标签跳转
+### 1.a标签跳转
 ###### 利用a标签的href属性进行跳转：
      <a href="#page1" data-reverse='true' data-transition='pop'></a>
 + **href** 必填项，值为要跳转类名um-page页面的id，此值必须在id前加上 **#**；
