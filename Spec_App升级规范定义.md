@@ -6,7 +6,7 @@ app升级与app内升级
 方法2：app升级-----------upgradeApp()
     
 ### 1、getAppVersion()----app版本获取
-    js端通过summerBridge进行同步调用，调用方式如下：  
+    js端通过summerBridge进行**同步调用**，调用方式如下：  
       
             var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});   
              
@@ -20,7 +20,7 @@ app升级与app内升级
     json.versionName    
 
 ### 2、upgradeApp()-----app升级
-    js端通过cordova桥异步调用，调用方式如下：    
+    js端通过cordova桥**异步调用**，调用方式如下：    
     
     cordova.require('summer-plugin-core.XUpgrade').upgradeApp(json, successFn, errFn);
     
