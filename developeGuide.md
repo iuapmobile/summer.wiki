@@ -8,7 +8,7 @@
 ### 
 ## UI组件开发
 ###[图表开发指南](https://github.com/iuapmobile/summer/wiki/dev_echarts)
-###[SPA页面交互](https://github.com/iuapmobile/summer/wiki/dev_interaction)  
+###[SPA页面交互](https://github.com/iuapmobile/summer/wiki/dev_interactive)  
 ###[多种模态框使用](https://github.com/iuapmobile/summer/wiki/dev_modal)
 ###[多种方式实现动态加载列表](https://github.com/iuapmobile/summer/wiki/dev_listView)
 ###[活动页](https://github.com/iuapmobile/summer/wiki/dev_actionsheet)
