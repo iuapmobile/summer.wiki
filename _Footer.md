@@ -1,1 +1,1 @@
-测试demo[github地址](https://github.com/iuapmobile/summerTest/tree/master/SPA)
+测试demo的[github地址](https://github.com/iuapmobile/summerTest/tree/master/SPA)
