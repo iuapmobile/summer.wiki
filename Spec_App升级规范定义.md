@@ -10,7 +10,7 @@ app升级与app内升级
       
             var ret = summerBridge.callSync('XUpgrade.getAppVersion',{});   
              
-    返回值为一个json，其中包含
+    返回值为一个json，其中包含    
         {
             versionCode : "3",
             versionName : "1.0.3"
