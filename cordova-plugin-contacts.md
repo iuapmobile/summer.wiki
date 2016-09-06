@@ -26,6 +26,6 @@
 	    })
     ) 
 
-## [用例github下载地址]()
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qContacts)
 
 ## [更多参见](https://www.npmjs.com/package/cordova-plugin-contacts)
