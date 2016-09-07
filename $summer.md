@@ -6,9 +6,16 @@
 含义同element.getAttribute(name)的简写    
 含义同element.setAttribute(name, value)的简写    
 ##### 语法    
-    summer.attr(el, name, value)    
+    summer.attr(el, name)//获取el的name属性    
     或    
-    summer.attr(el, name, value)    
+    summer.attr(el, name, value)//设置el的name属性值为value    
+
+### hasCls
+该element是否含有指定更多class    
+含义同el.className.indexOf(cls)       
+##### 语法    
+    summer.hasCls(el, cls)//el是否含有cls的类名，有返回true，没有返回false    
+
 
 ### addEvt
 含义同element.removeEventListener(name, fn, useCapture)的简写
