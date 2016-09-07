@@ -2,3 +2,15 @@
 
 
 ### Scanner
+
+### [电池信息cordova-plugin-battery-status](https://github.com/iuapmobile/summer/wiki/cordova-plugin-battery-status)
+
+### [加速计cordova-plugin-device-motion](https://github.com/iuapmobile/summer/wiki/cordova-plugin-device-motion)
+
+### [设备信息cordova-plugin-device](https://github.com/iuapmobile/summer/wiki/cordova-plugin-device)
+
+### [内置浏览器cordova-plugin-inappbrowser](https://github.com/iuapmobile/summer/wiki/cordova-plugin-inappbrowser)
+
+### [相机图库cordova-plugin-camera](https://github.com/iuapmobile/summer/wiki/cordova-plugin-camera)
+
+### [文件传输cordova-plugin-file-transfer](https://github.com/iuapmobile/summer/wiki/cordova-plugin-file-transfer)
