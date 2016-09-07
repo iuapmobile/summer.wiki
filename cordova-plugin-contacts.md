@@ -1,3 +1,4 @@
+## 打开studio在左侧列表中找到config.xml文件，双击打开，选择插件选项勾选cordova-plugin-contacts文件，并在权限选项中选择相关权限。最后保存文件。
 ## 联系人
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-contacts)，主要功能包含：    
 ####1、查寻联系人                   
