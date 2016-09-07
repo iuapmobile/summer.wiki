@@ -46,4 +46,5 @@ UM.page对象提供了两个页面跳转的方法changePage()和back();
 
 ### 3.类名跳转
     <a href="#" class="um-back">返回</a>
-给a标签加上um-back的class类名，点击该标签返回上一个界面
+给a标签加上um-back的class类名，点击该标签返回上一个界面。
+### 测试demo的[github地址](https://github.com/iuapmobile/summerTest/tree/master/SPA/SPAinteractive)
