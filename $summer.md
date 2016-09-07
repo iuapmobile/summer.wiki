@@ -3,7 +3,7 @@
 
 ### addEvt
     含义同element.removeEventListener(name, fn, useCapture)的简写
-#### 语法
+##### 语法
     summer.addEvt(el, name, fn, useCapture)
 
 ### rmEvt
