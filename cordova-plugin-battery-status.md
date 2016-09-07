@@ -2,7 +2,7 @@
 
 ####1、查寻联系人                   
     summer.batterystatus(function(status){
-        alert(123)
+        // status为返回电池信息，json格式。
         alert("Level: " + status.level + " isPlugged: " + status.isPlugged);
     });
 
