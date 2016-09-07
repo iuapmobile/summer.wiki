@@ -134,5 +134,5 @@ Knockout是一个以数据模型（data model）为基础的能够帮助你创�
       viewModel.data = ko.observableArray(jsonArray);
      //激活konckout
       ko.applyBindings(viewModel);
-
+### 多种方式创建动态列表的测试demo的[github 地址](https://github.com/iuapmobile/summerTest/tree/master/SPA/dynamicUI)。
 
