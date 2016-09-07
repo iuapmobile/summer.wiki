@@ -79,3 +79,4 @@
         UM.share.close();
     })
 ###### UM.share.close()可用来实现隐藏分享页。
+### 活动页的测试demo的[github地址](https://github.com/iuapmobile/summerTest/tree/master/SPA/modal)。
