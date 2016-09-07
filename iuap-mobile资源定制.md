@@ -33,7 +33,7 @@
 * **星级评分效果** grade.js
     * 依赖**jquery.js**
 * **日期插件调用** picker.js
-    * 依赖**jquery.js**,**iscroll.js**
+   *  * 依赖**jquery.js**,**iscroll.js**
 * **tabBar切换** tabbar.js
     * 依赖**jquery.js**
 * **开关兼容插件** switch.js
