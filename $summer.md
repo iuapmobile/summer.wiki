@@ -5,7 +5,7 @@
 参数个数决定该方法是获取属性还是设置属性    
 含义同element.getAttribute(name)的简写    
 含义同element.setAttribute(name, value)的简写    
-##### 语法
+##### 语法    
     summer.attr(el, name, value)    
     或    
     summer.attr(el, name, value)    
