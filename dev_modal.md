@@ -118,4 +118,5 @@ title与text均可为警示内容，两者最少出现一个值。
 ###### UM.showLoadingBar();
 ###### 示例代码：
        UM.hideLoadingBar();
-隐藏loadingBar不需要传递参数，当代码执行到特定位置时，使用该方法可隐藏loadingBar；
+隐藏loadingBar不需要传递参数，当代码执行到特定位置时，使用该方法可隐藏loadingBar。
+### 摸态框用例demo的[github 地址](https://github.com/iuapmobile/summerTest/tree/master/SPA/modal)。
