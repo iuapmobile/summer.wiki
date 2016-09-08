@@ -2,4 +2,4 @@
 
 
 
-## [更多参见](https://www.npmjs.com/package/cordova-plugin-camera)
+## [更多参见](https://www.npmjs.com/package/cordova-plugin-file-transfer)
