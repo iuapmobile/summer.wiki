@@ -48,6 +48,12 @@ parseTapmode
 
 
 ## 应用管理
+#### [getAppVersion](https://github.com/iuapmobile/summer/wiki/summer.getAppVersion)
+#### [upgradeApp](https://github.com/iuapmobile/summer/wiki/summer.upgradeApp)
+
+#### [getVersion](https://github.com/iuapmobile/summer/wiki/summer.getVersion)
+#### [upgrade](https://github.com/iuapmobile/summer/wiki/summer.upgrade)
+    
 installApp
 uninstallApp
 
