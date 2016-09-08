@@ -15,4 +15,4 @@
     alert(typof versionInfo.versionName == "string")//结果：true
     alert(versionInfo.versionCode)//结果："3"
     alert(versionInfo.versionName)//结果："1.0.3"
-    verion
+    
