@@ -2,11 +2,11 @@
 
 ####1、获取加速计                  
     function getMotion(){
-	summer.getAcceleration(onSuccess);
+        summer.getAcceleration(onSuccess);
     };
 ####2、传参来获取加速计 
     function watchMotion(){
-	var options = { frequency: 1000 };  // Update every 3 seconds
+        var options = { frequency: 1000 };  // Update every 3 seconds
         summer.watchAcceleration(options,onSuccess);
     }
 ### 成功回调
