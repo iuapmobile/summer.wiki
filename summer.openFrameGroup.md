@@ -2,8 +2,7 @@
 
 frame 组打开后，当前页面加载完成后，页面会预加载后面指定个数页面
 ### 语法
-openFrameGroup({params}, callback(ret, err))
-
+openFrameGroup({params}, suceesFn(ret) , errFn(err))
 #### params
 
 ##### id：
