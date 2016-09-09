@@ -1,10 +1,11 @@
 ### $device
-#### 获取时区ID
-    $device.getTimeZoneID()
+#### $device.getTimeZoneID
+    获取时区ID
 
-#### 获取时区DisplayName
-    $device.getTimeZoneID()
+#### $device.getTimeZoneID()
+    获取时区
+
 #### 示例代码
-    $device.getTimeZoneID()
-    $device.getTimeZoneDisplayName()
-    $device.getDeviceInfo ()
+    alert($device.getTimeZoneID())
+    alert($device.getTimeZoneDisplayName())
+    var x = $device.getDeviceInfo ();
