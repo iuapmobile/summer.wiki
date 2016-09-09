@@ -101,18 +101,28 @@ openFrameGroup({params}, suceesFn , errFn)
         frames: [{    
             id: 'frame1',    
             url: 'frame1.html',    
-            bgColor: '#fff'    
+            bgColor: '#fff',    
+            hidden: true
         }, {    
             id: 'frame2',    
             url: 'frame2.html',    
-            bgColor: '#fff'    
-        }]
+            bgColor: '#fff',     
+            hidden: false       
+        }, {    
+            id: 'frame2',    
+            url: 'frame2.html',    
+            bgColor: '#fff',    
+            hidden: true    
+        }]    
     }, function(ret, err) {    
         var index = ret.index;    
     });     
     
 ### 补充说明
 无
+openFrameGroup的时候默认按照数组的有序顺序打开，数组中最后的frame显示在最上面。    
+如果frame中设置了hidden属性，则hidden属性的值优先级最高    
+最后打开的非隐藏frame显示在最上层     
 
 ### 可用性
 iOS系统，Android系统    
