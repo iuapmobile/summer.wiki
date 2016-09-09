@@ -19,3 +19,5 @@
 
 
 ### $device.getLocation()【暂未通过】
+### $device.xxxx()【暂未通过】
+### $device.yyyy()【暂未通过】
