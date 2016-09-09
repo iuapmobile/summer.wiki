@@ -3,4 +3,4 @@
 
 ### [$camera](https://github.com/iuapmobile/summer/wiki/$service_$camera)
 ### [$scanner](https://github.com/iuapmobile/summer/wiki/$service_$scanner)
-### [$xxx](https://github.com/iuapmobile/summer/wiki/$service_$xxx)
+### [$xxx](https://github.com/iuapmobile/summer/wiki/$service_$camera)
