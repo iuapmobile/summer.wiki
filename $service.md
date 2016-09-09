@@ -1,0 +1,1 @@
+### ($device)[https://github.com/iuapmobile/summer/wiki/$service_$device]
