@@ -28,4 +28,4 @@
         "timeout" : "5"*//可选参数，超时时间，单位为秒
     })
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24service)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24service(post%20get))
