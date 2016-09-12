@@ -4,7 +4,7 @@
 ##### 示例代码
     $scanner.open({
         callback : function (arges){        
-            $alert("二维码扫描结果:" + arges);
+            alert("二维码扫描结果:" + arges);
         }
     })	 
 
@@ -16,3 +16,5 @@
         content : "text"//生成二维码所需的源文字
     });		
     alert(twocodepath)
+
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24scanner)
