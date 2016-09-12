@@ -1,1 +1,1 @@
-xxxxxxxxx
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24scanner)
