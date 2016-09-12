@@ -18,4 +18,4 @@
        "title" : "hello",//邮件主题
        "content" : "欢迎使用UAP Mobile"//邮件内容
     })
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24scanner)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24tel)
