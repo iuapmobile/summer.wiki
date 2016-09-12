@@ -48,5 +48,3 @@
 
 
 
-### $device.getLocation()【暂未通过】
-
