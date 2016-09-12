@@ -7,8 +7,8 @@
        "callback" : function (sender,arges){	
              alert(typeof arges);//返回结果类型为对象
         }/*, 
-       "header":{ //可选参数，方便开发者设置请求的header
-            "Content-Type":"application/x-www-form-urlencoded",
+       "header":{ 
+            "Content-Type":"application/x-www-form-urlencoded",//可选参数，方便开发者设置请求的header
             "User-Agent":"imgfornote"
         },
         "timeout" : "5"*//可选参数，超时时间，单位为秒
@@ -21,8 +21,8 @@
        "callback" : function (sender,arges){	
              alert(typeof arges);//返回结果类型为对象
         }/*, 
-       "header":{//可选参数，方便开发者设置请求的header
-            "Content-Type":"application/x-www-form-urlencoded",
+       "header":{
+            "Content-Type":"application/x-www-form-urlencoded",//可选参数，方便开发者设置请求的header
             "User-Agent":"imgfornote"
         },
         "timeout" : "5"*//可选参数，超时时间，单位为秒
