@@ -1,6 +1,7 @@
 ### [$device](https://github.com/iuapmobile/summer/wiki/$service_$device)
-
-
-### [$camera](https://github.com/iuapmobile/summer/wiki/$service_$camera)
+### [$ajax](https://github.com/iuapmobile/summer/wiki/$service_$ajax)
 ### [$scanner](https://github.com/iuapmobile/summer/wiki/$service_$scanner)
-### [$xxx](https://github.com/iuapmobile/summer/wiki/$service_$camera)
+### [$cache](https://github.com/iuapmobile/summer/wiki/$service_$cache)
+### [$tel](https://github.com/iuapmobile/summer/wiki/$service_$tel)
+### [$camera](https://github.com/iuapmobile/summer/wiki/$service_$camera)
+
