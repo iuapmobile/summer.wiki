@@ -1,5 +1,3 @@
-
-        
 ### $device.getTimeZoneID
     获取时区ID（支持Android）
 ##### 示例代码
@@ -19,7 +17,7 @@
 	     "single" : "true", //是否只获取1次
 	     "isgetaddress" : "true", //是否需要获取地址
 	     "network" : "true" //是否使用wifi定位
-	 })	
+    })	
 
 ### $device.openWebView ()
    打开网页（支持Android）
@@ -32,6 +30,21 @@
     获取内部存储信息
 ##### 示例代码
     alert($device.getInternalMemoryInfo())
+
+### $device.getExternalStorageInfo ()
+    获取外部存储信息，该服务只针对Android
+##### 示例代码
+    alert($device.getExternalStorageInfo())
+
+### $device.getMemoryInfo ()
+    获取存储信息
+##### 示例代码
+    alert($device.getMemoryInfo())
+
+### $device.getDeviceInfo ()
+    获取设备信息
+##### 示例代码
+    alert($device.getDeviceInfo ())
 
 
 
