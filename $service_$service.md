@@ -1,15 +1,29 @@
 ##$service与服务器服务处理
 ### $service.get ()
-    向服务器索求数据的请求
+    以get方式向服务器索求数据的请求
 ##### 示例代码
     $service.get({
-       "url" : "www.xxx.comxxxxxx.html",
+       "url" : "www.xxx.comxxxxxx.html",//必选参数，get请求的URL
        "callback" : function (sender,arges){	
              alert(typeof arges);//返回结果类型为对象
         }/*, 
-       "header":{
+       "header":{ //可选参数，方便开发者设置请求的header
             "Content-Type":"application/x-www-form-urlencoded",
             "User-Agent":"imgfornote"
         },
-        "timeout" : "5"*/
+        "timeout" : "5"*//可选参数，超时时间，单位为秒
+    })
+### $service.post ()
+    以post方式向服务器索求数据的请求
+##### 示例代码
+    $service.post({
+       "url" : "www.xxx.comxxxxxx.html",//必选参数，post请求的URL
+       "callback" : function (sender,arges){	
+             alert(typeof arges);//返回结果类型为对象
+        }/*, 
+       "header":{//可选参数，方便开发者设置请求的header
+            "Content-Type":"application/x-www-form-urlencoded",
+            "User-Agent":"imgfornote"
+        },
+        "timeout" : "5"*//可选参数，超时时间，单位为秒
     })
