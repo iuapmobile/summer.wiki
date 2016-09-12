@@ -5,11 +5,11 @@
     $service.get({
        "url" : "www.xxx.comxxxxxx.html",
        "callback" : function (sender,arges){	
-                  alert(eval(arges.result));
+             alert(typeof arges);//返回结果类型为对象
         }/*, 
        "header":{
             "Content-Type":"application/x-www-form-urlencoded",
-             "User-Agent":"imgfornote"
+            "User-Agent":"imgfornote"
         },
         "timeout" : "5"*/
     })
