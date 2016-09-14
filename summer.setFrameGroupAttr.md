@@ -34,14 +34,24 @@ setFrameGroupAttr({params})
         height:240            //高度，若传'auto'，frame组从y位置开始自动充满父页面高度     
     }     
     
-### 示例代码    
+### 示例代码1    
     
+    //设置整个frameGroup隐藏
     summer.setFrameGroupAttr({    
         name: 'group1',    
         hidden: true    
     });    
     
 
+### 示例代码2    
+    
+    //设置frameGroup内某个frame作为当前显示页显示，可通过组上的index属性来控制    
+    summer.setFrameGroupAttr({    
+        name: 'group1',    
+        index: 2       
+    });     
+    
+    
 ### 补充说明
 无
 
