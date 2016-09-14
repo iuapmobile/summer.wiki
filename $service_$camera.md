@@ -5,7 +5,7 @@
     $camera.open({
         callback : function(args){
                $('.pic').attr('src',JSON.parse(args.result).imgPath)
-               //返回的args是个json对象，arges的result键值是个string类型需要转换成json对象，里面的imgPath是照片的路径
+               //返回的args是个json对象，arges的result键值是个string类型，需要转换成json对象，转换完成后里面的imgPath键值是照片的路径
 	    }
     })   
 
@@ -15,7 +15,7 @@
     $camera.openPhotoAlbum({
             callback : function (arges){
              $('.pic').attr('src',JSON.parse(args.result).imgPath)
-            //返回的args是个json对象，arges的result键值是个string类型需要转换成json对象，里面的imgPath是照片的路径
+             //返回的args是个json对象，arges的result键值是个string类型，需要转换成json对象，转换完成后里面的imgPath键值是照片的路径
             }
     })
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24camera)
