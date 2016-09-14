@@ -1,7 +1,7 @@
 ##$scanner是提供二维码扫描的服务对象
 ### $scanner.open ()
    打开二维码扫描
-##### 示例代码
+##### 代码演示
     $scanner.open({
         callback : function (arges){        
              $('.pic').attr('src',JSON.parse(args.result).imgPath)
@@ -11,7 +11,7 @@
 
 ### $scanner.generateQRCode()
    把字符串生成二维码 
-##### 示例代码
+##### 代码演示
     var twocodepath=$scanner.generateQRCode({
         size : 30,//二维码正方形的宽高
         content : "text"//生成二维码所需的源文字
