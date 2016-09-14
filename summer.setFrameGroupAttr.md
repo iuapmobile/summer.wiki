@@ -20,10 +20,6 @@ setFrameGroupAttr({params})
 * 默认值：无
 * 描述：（可选项）组内索引号为index的frame作为当前显示页面    
     
-#### scrollEnabled：
-* 类型：布尔
-* 默认值：无
-* 描述：（可选项）frame 组是否能够左右滚动
 
 #### position：
 * 类型：JSON 对象
