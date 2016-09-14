@@ -38,7 +38,7 @@ setFrameGroupAttr({params})
     
     //设置整个frameGroup隐藏
     summer.setFrameGroupAttr({    
-        name: 'group1',    
+        id: 'group1',    
         hidden: true    
     });    
     
@@ -47,7 +47,7 @@ setFrameGroupAttr({params})
     
     //设置frameGroup内某个frame作为当前显示页显示，可通过组上的index属性来控制    
     summer.setFrameGroupAttr({    
-        name: 'group1',    
+        id: 'group1',    
         index: 2       
     });     
     
