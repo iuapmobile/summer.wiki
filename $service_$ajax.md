@@ -1,9 +1,9 @@
 ##$service与服务器服务处理
 ### $service.get ()
     以get方式向服务器索求数据的请求
-##### 示例代码
+##### 代码演示
     $service.get({
-       "url" : "www.xxx.comxxxxxx.html",//必选参数，get请求的URL
+       "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，get请求的URL
        "callback" : function (sender,arges){	
              alert(typeof arges);//返回结果类型为对象
         }/*, 
@@ -15,12 +15,13 @@
     })
 ### $service.post ()
     以post方式向服务器索求数据的请求
-##### 示例代码
+##### 代码演示
     $service.post({
-       "url" : "www.xxx.comxxxxxx.html",//必选参数，post请求的URL
+       "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，post请求的URL
        "callback" : function (sender,arges){	
              alert(typeof arges);//返回结果类型为对象
-        }/*, 
+        }/*,
+        "data" : {a:1,b:2},//可选参数，post请求的要写入的条件数据，须为json对象 
        "header":{
             "Content-Type":"application/x-www-form-urlencoded",//可选参数，方便开发者设置请求的header
             "User-Agent":"imgfornote"
