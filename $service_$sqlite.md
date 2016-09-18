@@ -31,7 +31,7 @@
     var sql = "select * from person";
 	var param = {
 		"db" : 'qq.db',//数据库名称
-		"sql" : sql,//执行的sql语句
+		"sql" : sql,//查询条件
 		"pageIndex" : 0,//每页的记录数，从1开始
 		"pageSize" : 10//页号索引，从0开始
 	}
