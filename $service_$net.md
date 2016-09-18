@@ -6,4 +6,4 @@
 ##### 示例代码
    var net =$net. getNetworkInfo ()
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24tel)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24net)
