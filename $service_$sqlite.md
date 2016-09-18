@@ -10,8 +10,8 @@
 ##### 代码演示
     var sql = "CREATE TABLE person (_id INTEGER PRIMARY KEY AUTOINCREMENT, name VARCHAR, xclass VARCHAR)";
 	var param = {
-	        "db" : 'qq.db',
-	        "sql" : sql
+	      "db" : 'qq.db',
+	      "sql" : sql
 	}
     $sqlite.execSql(param);
 
@@ -19,8 +19,8 @@
 ##### 代码演示
     var sql="INSERT INTO person (name, xclass) VALUES('屈海滨','石化')";
 	 var param = {
-	          "db" : 'qq.db',
-	          "sql" : sql
+	        "db" : 'qq.db',
+	        "sql" : sql
 	}
     for(var i=0;i<6;i++){  
 	    $sqlite.execSql(param);
@@ -41,10 +41,10 @@
 ##### 代码演示
     var sql = "select * from person";
     var param = {
-	    "db" : 'qq.db'//数据库名称
-            "sql" : sql,//查询条件
-            "startIndex" : startIndex, //可选参数 起始记录索引号(含)
-            "endIndex" : endIndex      //可选参数 结束记录索引号(含)
+	      "db" : 'qq.db'//数据库名称
+          "sql" : sql,//查询条件
+          "startIndex" : startIndex, //可选参数 起始记录索引号(含)
+          "endIndex" : endIndex      //可选参数 结束记录索引号(含)
     }
     var list = $sqlite.query(param)
 
