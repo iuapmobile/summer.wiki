@@ -6,9 +6,9 @@
        "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，get请求的URL
        "callback" : function (sender,arges){	
              //返回结果类型为对象，键值为resule的结果为string类型的
-              alert(arges.result);
-              alert(eval(arges.result)[1]);
-              alert(eval(arges.result)[1].text);
+             var str=arges.result;
+             var arr=(eval(arges.result)[1];
+             var obj=eval(arges.result)[1].text;
         }/*, 
        "header":{ 
             "Content-Type":"application/x-www-form-urlencoded",//可选参数，方便开发者设置请求的header
@@ -22,7 +22,10 @@
     $service.post({
        "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，post请求的URL
        "callback" : function (sender,arges){	
-             alert(typeof arges);//返回结果类型为对象
+             //返回结果类型为对象，键值为resule的结果为string类型的
+             var str=arges.result;
+             var arr=(eval(arges.result)[1];
+             var obj=eval(arges.result)[1].text;
         }/*,
         "data" : {a:1,b:2},//可选参数，post请求的要写入的条件数据，须为json对象 
        "header":{
