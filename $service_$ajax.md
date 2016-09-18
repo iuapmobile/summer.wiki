@@ -5,7 +5,7 @@
     $service.get({
        "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，get请求的URL
        "callback" : function (sender,arges){	
-             //返回结果类型为对象，键值为resule的结果为string类型的
+             //返回结果类型为对象，键值为resule的结果类型为json数组格式的字符串类型。
              var str=arges.result;
              var arr=(eval(arges.result)[1];
              var obj=eval(arges.result)[1].text;
@@ -22,7 +22,7 @@
     $service.post({
        "url" : "http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=",//必选参数，post请求的URL
        "callback" : function (sender,arges){	
-             //返回结果类型为对象，键值为resule的结果为string类型的
+             //返回结果类型为对象，键值为resule的结果类型为json数组格式的字符串类型。
              var str=arges.result;
              var arr=(eval(arges.result)[1];
              var obj=eval(arges.result)[1].text;
