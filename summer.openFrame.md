@@ -128,7 +128,8 @@ openFrame({params})
 类型：JSON 对象  
 默认值：无  
 描述：（可选项）动画参数，不传时无动画，type：动画类型，subType：动画子类型。  
-内部字段：  
+内部字段： 
+     
         {
             type:"none",                //动画类型（详见动画类型常量）
             subType:"from_right",       //动画子类型（详见动画子类型常量）
