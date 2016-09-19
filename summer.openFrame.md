@@ -9,11 +9,11 @@ openFrame({params})
 
 ### params
 
-#### name：
+#### id：
 
 类型：字符串  
 默认值：无  
-描述：frame 名字  
+描述：frame 的唯一标示，打开一个已经打开过的id的frame时，表示将该frame显示到当前屏幕  
 
 #### url：
 类型：字符串  
@@ -23,7 +23,7 @@ openFrame({params})
 #### pageParam：
 类型：JSON 对象  
 默认值：无  
-描述：（可选项）页面参数，在新页面通过 api.pageParam 获取  
+描述：（可选项）页面参数，在新页面通过 summer.pageParam 获取  
 
 #### bounces：
 类型：布尔  
@@ -122,7 +122,7 @@ openFrame({params})
 #### softInputMode：  
 类型：字符串  
 默认值：auto  
-描述：（可选项）当键盘弹出时，输入框被盖住时，当前页面的调整方式，详见键盘弹出页面调整方式常量；只iOS有效，Android请在 config.xml 里面配置并云编译使用  
+描述：（可选项）当键盘弹出时，输入框被盖住时，当前页面的调整方式，详见键盘弹出页面调整方式常量；只iOS有效，Android请在 config.xml 里面配置并编译使用  
 
 #### animation：  
 类型：JSON 对象  
@@ -134,17 +134,19 @@ openFrame({params})
             subType:"from_right",       //动画子类型（详见动画子类型常量）
             duration:300                //动画过渡时间，默认300毫秒
         }
-
+    
+    
+    
 ### 示例代码
 
     summer.openFrame({
         id: 'page2',    
         url: './page2.html',    
         rect: {    
-            x: 0,    
-            y: 0,    
-            w: 320,    
-            h: 480    
+            left: 0,    
+            top: 0,    
+            width: 320,    
+            height: 480    
         },    
         pageParam: {    
             name: 'test'    
