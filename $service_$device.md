@@ -85,12 +85,12 @@
 ### $device.screenShot()
     手机截屏服务
 ##### 代码演示
-   $device.screenShot({  
+    $device.screenShot({  
        "callback" : function (args){
         	alert(typeof args);
         	$alert(args)
 	} 
-   })
+    })
 
 ### $device.saveContact()
     把信息写入通讯录
