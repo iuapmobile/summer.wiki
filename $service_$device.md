@@ -9,7 +9,7 @@
     var str =$device.getTimeZoneDisplayName()
 
 ### $device.getLocation ()
-   获取位置信息(支持ios) ,返回结果为json对象 键值为location是个string类型，需要转换成json对象，对象中的longitude为经度，latitude为纬度
+   获取位置信息 ,返回结果为json对象 键值为location是个string类型，需要转换成json对象，对象中的longitude为经度，latitude为纬度
 ##### 代码演示
     $device.getLocation({
 	     "bindfield" : "location", //位置信息回写的绑定字段
@@ -23,7 +23,7 @@
     })	
 
 ### $device.openWebView ()
-   打开网页（支持Android）,通过改变url地址跳转新的网页
+   打开网页,通过改变url地址跳转新的网页
 ##### 代码演示
     $device.openWebView({
         "url" : "http://www.yyuap.com"
@@ -35,19 +35,74 @@
     var json =$device.getInternalMemoryInfo()
 
 ### $device.getExternalStorageInfo ()
-    获取外部存储信息，该服务只针对Android,返回结果为json对象第一个键值为总的存储空间，第二个键值为空余存储空间
+    获取外部存储信息，仅android支持，返回json类型为string key值为TotalSize、freeSize
 ##### 代码演示
     var json =$device.getExternalStorageInfo()
 
 ### $device.getMemoryInfo ()
-    获取存储信息,该服务只针对Android,返回结果为json对象第一个键值为总的存储空间，第二个键值为空余存储空间，其它键值为个文件所占内存
+    获取存储信息,返回json类型为string key值为MemToal、MenFree等多个字段
 ##### 代码演示
     var json =$device.getMemoryInfo()
 
 ### $device.getDeviceInfo ()
-    获取设备信息，返回结果为json对象，只要键值有'screen'设备的尺寸；'os'设备系统名称
+    获取设备信息，返回结果为json，key值为deviceid、os、screen、version等多个字段
 ##### 代码演示
     var json =$device.getDeviceInfo ()
+
+### $device.getScreenHeight()
+    获取手机屏幕的高度   //返回number类型
+##### 代码演示
+    var num =$device.getScreenHeight()
+
+### $device.getScreenWidth()
+    获取手机屏幕的宽度   //返回number类型
+##### 代码演示
+    var num =$device.getScreenWidth()
+
+### $device.getScreenDensity()
+    获取手机像素密度  //返回number类型
+##### 代码演示
+    var num =$device.getScreenDensity()
+
+### $device.notify()
+    提醒服务
+##### 代码演示
+    $device.notify({
+        "sendTime" : "2015-02-03 13:54:30",//提示时间
+        "sendBody" : "您设置了消息提醒事件",//提示文字内容
+        "icon" : "app.png"//图标
+    })
+
+### $device.capturePhoto ()
+    获取手机相册图片
+##### 代码演示
+    $device.capturePhoto({  
+        "callback" : function (args){
+             alert(args.imgPath)
+	}
+    });
+
+### $device.screenShot()
+    手机截屏服务
+##### 代码演示
+   $device.screenShot({  
+       "callback" : function (args){
+        	alert(typeof args);
+        	$alert(args)
+	} 
+   })
+
+### $device.screenShot()
+    手机截屏服务
+##### 代码演示
+   $device.screenShot({  
+       "callback" : function (args){
+        	alert(typeof args);
+        	$alert(args)
+	} 
+   })
+
+
 
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24device)
 
