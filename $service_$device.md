@@ -89,7 +89,7 @@
        "callback" : function (args){
         	alert(typeof args);
         	$alert(args)
-	} 
+	  } 
     })
 
 ### $device.saveContact()
