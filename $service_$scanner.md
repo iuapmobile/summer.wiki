@@ -4,8 +4,7 @@
 ##### 代码演示
     $scanner.open({
         callback : function (arges){        
-             $('.pic').attr('src',JSON.parse(args.result).imgPath)
-             //返回的args是个json对象，arges的result键值是个string类型，需要转换成json对象，转换完成后里面的imgPath键值是照片的路径
+            var qq =args  // 返回值 object类型   key值为result 
         }
     })	 
 
@@ -19,4 +18,4 @@
     //返回类型string,是图片路径
     $('.pic').attr('src',twocodepath)
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24scanner)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qScanner)
