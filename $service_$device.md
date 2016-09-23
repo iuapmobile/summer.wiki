@@ -92,15 +92,52 @@
 	} 
    })
 
-### $device.screenShot()
-    手机截屏服务
+### $device.saveContact()
+    把信息写入通讯录
 ##### 代码演示
-   $device.screenShot({  
-       "callback" : function (args){
-        	alert(typeof args);
-        	$alert(args)
-	} 
-   })
+   $device.saveContact({  //   android 和 ios支持，
+		"tel" : "139****",//手机号码
+		"employeename" : "张三",//联系人名称
+		"jobname" : "职员",//职位
+		"orgname" : "开发部",//部门名称
+		"address" : "北京市海淀区***",//单位地址
+		"email" : "zhangsan@yonyou.com",//邮箱
+		"officetel" : "6243****"//办公电话
+    })
+
+### $device.openAddressBook ()
+    打开通讯录
+##### 代码演示
+    $device.openAddressBook();
+
+###  $device.getContacts
+    获取手机通讯录  
+##### 代码演示
+     var qq = $device.getContacts()
+
+###  $device.currentOrientation
+    获取手机横竖屏状态，返回值为 "portrait" | "landscape", 表示 横屏 or 竖屏
+##### 代码演示
+    var qq = $device.currentOrientation())
+
+###  $device.generateQRCode()
+    把字符串生成二维码 
+##### 代码演示
+    var qq=$device.generateQRCode({
+		 size : 30,//二维码正方形的宽高
+		 content : "text"//生成二维码所需的源文字
+    });
+
+###  $device.getAlbumPath
+    获取相册路径 - Android独有
+##### 代码演示
+    var qq=$device.getAlbumPath()  //获取相册路径  返回类型为string
+
+###  $device.getAppAlbumPath()
+    获取相机服务存放照片的存储路径
+##### 代码演示
+    var qq=$device.getAlbumPath()  //获取相册路径  返回类型为string
+
 
 
 
