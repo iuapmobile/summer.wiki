@@ -55,4 +55,4 @@
 	}
     var list = $sqlite.exist(param)
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24sqlite)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qSqlite)
