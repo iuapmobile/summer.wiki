@@ -95,7 +95,7 @@
 ### $device.saveContact()
     把信息写入通讯录
 ##### 代码演示
-   $device.saveContact({  //   android 和 ios支持，
+    $device.saveContact({  //   android 和 ios支持，
 		"tel" : "139****",//手机号码
 		"employeename" : "张三",//联系人名称
 		"jobname" : "职员",//职位
@@ -141,7 +141,7 @@
 
 
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/q%24device)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qDevice)
 
 
 
