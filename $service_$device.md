@@ -79,7 +79,7 @@
     $device.capturePhoto({  
         "callback" : function (args){
              alert(args.imgPath)
-	}
+	    }
     });
 
 ### $device.screenShot()
@@ -89,7 +89,7 @@
        "callback" : function (args){
         	alert(typeof args);
         	$alert(args)
-	  } 
+	    } 
     })
 
 ### $device.saveContact()
