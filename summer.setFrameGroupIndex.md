@@ -19,8 +19,9 @@ setFrameGroupIndex({params})
 * 默认值：false
 * 描述：（可选项）是否刷新 frame
     
-示例代码    
+### 示例代码    
     
+    //将id为group1的frame组内，index为2的frame显示在屏幕最上面
     summer.setFrameGroupIndex({     
         id: 'group1',     
         index: 2,    
