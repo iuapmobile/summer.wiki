@@ -19,6 +19,7 @@ setFrameGroupAttr({params})
 * 类型：整数
 * 默认值：无
 * 描述：（可选项）组内索引号为index的frame作为当前显示页面    
+**当设置index属性时，等价于setFrameGroupIndex方法 ** 
     
 
 #### position：
@@ -47,6 +48,7 @@ setFrameGroupAttr({params})
 ### 示例代码2    
     
     //设置frameGroup内某个frame作为当前显示页显示，可通过组上的index属性来控制    
+    //等价于summer.setFrameGroupIndex(),index是frameGroup的一个属性而已
     summer.setFrameGroupAttr({    
         id: 'group1',    
         index: 2       
