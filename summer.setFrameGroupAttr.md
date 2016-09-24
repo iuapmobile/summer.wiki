@@ -1,5 +1,5 @@
 设置 frameGroup上的属性    
-注意：这里的熟悉一定是frameGroup上的属性，而不是组内的单个frame的属性    
+**注意：这里的属性是frameGroup本省的属性，而不是组内的单个frame的属性 **   
 
 ### 语法
 setFrameGroupAttr({params})
