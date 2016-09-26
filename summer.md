@@ -17,8 +17,8 @@
 #### refreshHeaderLoading
 #### refreshHeaderLoadDone
 
-#### [bringFrameToFront](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
-#### [sendFrameToBack](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
+#### [bringFrameToFront(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
+#### [sendFrameToBack(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
 
 #### setFrameClient
 #### animation
@@ -101,24 +101,43 @@ loadSecureValue
 
 
 ## 设备访问
-startLocationstopLocationgetLocationstartSensorstopSensorcallsmsmailopenContactssetFullScreensetStatusBarStylesetScreenOrientationsetKeepScreenOntoLaunchersetScreenSecuresetAppIconBadgegetPhoneNumber
+startLocation    
+stopLocation    
+getLocation    
+startSensor    
+stopSensor    
+call    
+sms    
+mail    
+openContacts    
+setFullScreen    
+setStatusBarStyle    
+setScreenOrientation    
+setKeepScreenOntoLauncher    
+setScreenSecuresetAppIconBadge    
+getPhoneNumber    
 
 
 ##  UI组件
-alert
-confirm
-prompt
-actionSheet
-showProgress
-hideProgress
-toast
-openPicker
+alert    
+confirm    
+prompt    
+actionSheet    
+showProgress    
+hideProgress    
+toast    
+openPicker     
 
-showFloatBox
+showFloatBox    
 
 
 ## 多媒体
-getPicturesaveMediaToAlbumstartRecordstopRecordstartPlaystopPlayopenVideo
+getPicture    
+saveMediaToAlbum    
+startRecord     
+stopRecord      
+startPlay     
+stopPlayopenVideo     
 
 
 ## WebApp历史
