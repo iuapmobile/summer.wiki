@@ -1,0 +1,83 @@
+###
+显示顶部下拉刷新组件，页面必须设置为弹动。    
+    
+### 语法　
+    
+    summer.setRefreshHeaderInfo({params}, callback(ret))    
+        
+### params
+
+#### visible：
+* 类型：布尔   
+* 默认值：true
+* 描述：（可选项）是否可见
+
+#### loadingImg：
+* 类型：字符串
+* 默认值：旋转箭头图片
+* 描述：（可选项）上拉下拉时的图片地址
+
+#### bgColor：
+* 类型：字符串
+* 默认值：rgba(187, 236, 153, 1.0)
+* 描述：（可选项）背景颜色
+
+#### textColor：
+* 类型：字符串
+* 默认值：rgba(109, 128, 153, 1.0)
+* 描述：（可选项）文本颜色
+
+#### textDown：
+* 类型：字符串
+* 默认值：下拉可以刷新...
+* 描述：（可选项）下拉文字描述
+
+#### textUp：
+* 类型：字符串
+* 默认值：松开可以刷新...
+* 描述：（可选项）松开时文字描述
+
+#### textLoading：
+* 类型：字符串
+* 默认值：加载中...
+* 描述：（可选项）加载状态文字描述
+
+#### textTime：
+* 类型：字符串
+* 默认值：最后更新加日期时间
+* 描述：（可选项）更新时间文字描述
+
+#### showTime：
+* 类型：布尔
+* 默认值：true
+* 描述：（可选项）是否显示更新时间
+
+#### callback(ret)
+
+##### ret：
+描述：处于下拉刷新状态的回调
+
+### 示例代码
+    
+    summer.setRefreshHeaderInfo({    
+        visible: true,    
+        loadingImg: 'widget://image/refresh.png',    
+        bgColor: '#ccc',    
+        textColor: '#fff',    
+        textDown: '下拉刷新...',    
+        textUp: '松开刷新...',    
+        showTime: true    
+    }, function(ret, err) {    
+        //在这里从服务器加载数据，加载完成后调用api.refreshHeaderLoadDone()方法恢复组件到默认状态
+    
+    });
+    
+### 补充说明
+
+下拉刷新
+
+#### 可用性
+
+iOS系统，Android系统
+
+可提供的1.0.0及更高版本
