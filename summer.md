@@ -13,7 +13,7 @@
 #### [execScript](https://github.com/iuapmobile/summer/wiki/summer.execScript)
     
 #### [setRefreshHeaderInfo](https://github.com/iuapmobile/summer/wiki/summer.setRefreshHeaderInfo)
-#### [refreshHeaderLoading](https://github.com/iuapmobile/summer/wiki/summer.refreshHeaderLoading)
+#### [refreshHeaderLoadDone](https://github.com/iuapmobile/summer/wiki/summer.refreshHeaderLoadDone)
     
 #### [setRefreshFooterInfo](https://github.com/iuapmobile/summer/wiki/summer.setRefreshFooterInfo)
 #### [refreshFooterLoadDone](https://github.com/iuapmobile/summer/wiki/summer.refreshFooterLoadDone)
