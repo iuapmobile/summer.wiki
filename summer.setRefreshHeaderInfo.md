@@ -61,14 +61,15 @@
     
     summer.setRefreshHeaderInfo({    
         visible: true,    
-        loadingImg: 'widget://image/refresh.png',    
+        loadingImg: 'img/refresh.png',    
         bgColor: '#ccc',    
         textColor: '#fff',    
         textDown: '下拉刷新...',    
         textUp: '松开刷新...',    
         showTime: true    
     }, function(ret, err) {    
-        //在这里从服务器加载数据，加载完成后调用api.refreshHeaderLoadDone()方法恢复组件到默认状态
+        //通常在这里从服务器加载数据，
+        //加载完成后调用summer.refreshHeaderLoadDone()方法恢复组件到默认状态
     
     });
     
