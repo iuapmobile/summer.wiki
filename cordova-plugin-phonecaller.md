@@ -4,10 +4,10 @@
 ####1、拨打电话                   
     summer.call("1381051373",  //参数类型为string
 	function (arg){
-		alert(arg+'success');
+		alert(arg+'success');//成功回调 返回ok
 	}, 
 	function (arg){
-		alert(arg+'error');
+		alert(arg+'error'); //失败回调
     })
 
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qPhoneCaller)
