@@ -83,8 +83,8 @@
 
 
 ## 数据存储
-### readFile
-### writeFile
+#### readFile
+#### writeFile
 
 #### setPrefs
 #### getPrefs
@@ -98,12 +98,12 @@
 
 
 ## 消息事件
-###addEventListener
-###removeEventListener
-###sendEvent
-###accessNative
-###notification
-###cancelNotification
+#### addEventListener
+#### removeEventListener
+#### sendEvent
+#### accessNative
+#### notification
+#### cancelNotification
 
 
 ## 设备访问
