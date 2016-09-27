@@ -12,8 +12,9 @@ summer.exitApp()
 ### 示例代码
     
     function btn0_click(){    
-        if(confirm("真的要退出应用吗?"))    
-        summer.exitApp();    
+        if(confirm("真的要退出应用吗?")){    
+            summer.exitApp();    
+        }
     }   
     
 ### 说明
