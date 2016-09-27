@@ -9,8 +9,8 @@
         'desiredFields':[navigator.contacts.fieldType.name],  //返回联系人的对象包含的字段的值（可以选择不同的返回值）    
         'fieldType':[navigator.contacts.fieldType.name]},  //按照该字段选项查询联系人（可以多选）   
          function (contacts) {    
-             $alert(contacts);  //成功返回的数据
-             $alert(navigator.contacts.fieldType);  //所有字段选项  
+             alert(contacts);  //成功返回的数据
+             alert(navigator.contacts.fieldType);  //所有字段选项  
          },    
          function (contactError) {    
             alert('onError!');   //失败返回的错误信息
@@ -20,10 +20,10 @@
     summer.contacts.save({    
         {'displayName':'xxx','nickName':'xxx'},  //保存联系人的姓名和昵称 
         function (contact) {
-	       $alert(contact.displayName);  //成功保存显示的联系人姓名
+	       alert(contact.displayName);  //成功保存显示的联系人姓名
         },		
         function (contactError) {
-	       $alert("Error = " + contactError.code);  //失败返回的错误信息  
+	       alert("Error = " + contactError.code);  //失败返回的错误信息  
 	    })
     ) 
 
