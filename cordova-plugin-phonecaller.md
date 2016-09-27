@@ -3,10 +3,10 @@
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-phonecaller)，功能包含：    
 ####1、拨打电话                   
     summer.call("1381051373",  //参数类型为string
-	  function (arg){
+	    function (arg){
 		  alert(arg+'success');//成功回调 返回ok
-	  }, 
-	  function (arg){
+	    }, 
+	    function (arg){
 		  alert(arg+'error'); //失败回调
     })
 
