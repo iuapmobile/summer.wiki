@@ -1,9 +1,10 @@
 打开手机上其它应用，可以传递参数
 
-openApp({params}, callback(ret, err))
 
-
-
+### 语法
+    
+     summer.openApp({params}, callback(ret, err))    
+    
 
 ### params
 
@@ -57,33 +58,30 @@ ret：
 
 
 ### 示例代码
-
-//iOS中的使用方法如下：
-
-api.openApp({
-    iosUrl: 'weixin://', //打开微信的，其中weixin为微信的URL Scheme
-    appParam: {
-        appParam: 'app参数'
-    }
-});
-
-//Android中的使用方法如下：
-
-api.openApp({
-    androidPkg: 'Android.intent.action.VIEW',
-    mimeType: 'text/html',
-    uri: 'http://www.baidu.com'
-}, function(ret, err) {
-    if (ret) {
-        alert(JSON.stringify(ret));
-    } else {
-        alert(JSON.stringify(err));
-    }
-});
-
-
+    
+    //iOS中的使用方法如下：    
+    summer.openApp({    
+        iosUrl: 'weixin://', //打开微信的，其中weixin为微信的URL Scheme    
+        appParam: {    
+            appParam: 'app参数'    
+        }
+    });    
+      
+      
+    //Android中的使用方法如下：        
+    summer.openApp({    
+        androidPkg: 'Android.intent.action.VIEW',    
+        mimeType: 'text/html',    
+        uri: 'http://www.baidu.com'    
+    }, function(ret, err) {    
+        if (ret) {    
+            alert(JSON.stringify(ret));    
+        } else {    
+            alert(JSON.stringify(err));    
+        }    
+    });    
+    
+    
 ### 可用性
 
-iOS系统，Android系统
-
-可提供的1.0.0及更高版本
+iOS系统，Android系统    
