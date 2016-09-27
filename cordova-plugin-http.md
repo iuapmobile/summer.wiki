@@ -2,7 +2,7 @@
 ## 联系人
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-http)，主要功能包含：    
 ####1、get请求数据                   
-    summer.get({"URL":url},		 //url为string类型
+    summer.get({"URL":url},	//url为string类型，可选参数为{ id: 12,message: "test"}, { Authorization: "OAuth2: token" }
 	function(response) {
 		 alert(JSON.parse(response.data)[0].text); 
 		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
@@ -13,7 +13,7 @@
 	}
     )
 ####2、post请求数据                   
-    summer.post({"URL":url },		 //url为string类型
+    summer.post({"URL":url },	//url为string类型，可选参数为{ id: 12,message: "test"}, { Authorization: "OAuth2: token" }
 	function(response) {
 		 alert(JSON.parse(response.data)[0].text); 
 		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
@@ -24,7 +24,7 @@
 	}
     )
 ####3、ajax请求数据                   
-    summer.ajax({"URL":url,"type":"get"},		 //url为string类型,type为请求方式
+    summer.ajax({"URL":url,"type":"get"},	//url为string类型,type为请求方式
 	function(response) {
 		 alert(JSON.parse(response.data)[0].text); 
 		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
