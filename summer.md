@@ -1,10 +1,10 @@
 ## 窗口系统
-#### ---------- win
+#### -------------------- win
 #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
 ####[closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
 #### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
-#### ---------- frame
+#### -------------------- frame
 #### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
 #### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
 #### [setFrameAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameAttr)
@@ -31,23 +31,23 @@
 #### [setFrameGroupAttr](https://github.com/iuapmobile/summer/wiki/summer.setFrameGroupAttr)
 #### [setFrameGroupIndex](https://github.com/iuapmobile/summer/wiki/summer.setFrameGroupIndex)
 
-openPopoverWin
-closePopoverWin
-openSlidLayout
-openSlidPane
-closeSlidPane
+#### openPopoverWin    
+#### closePopoverWin
+#### openSlidLayout
+#### openSlidPane
+#### closeSlidPane
 
-lockSlidPane
-unlockSlidPane
+#### lockSlidPane
+#### unlockSlidPane
 
-openDrawerLayout
-openDrawerPane
-closeDrawerPane
+#### openDrawerLayout
+#### openDrawerPane
+#### closeDrawerPane
 
 
 
-removeLaunchView
-parseTapmode
+#### removeLaunchView
+#### parseTapmode
 
 
 ## 应用管理
@@ -63,38 +63,38 @@ parseTapmode
 #### [uninstallApp](https://github.com/iuapmobile/summer/wiki/summer.uninstallApp)
 
 
-openApp
+#### openApp
 
-appInstalled
-rebootApp
+#### appInstalled
+#### rebootApp
 
-openWidget
-closeWidget
+#### openWidget
+#### closeWidget
 
 
 ## 网络通信
-ajax
-cancelAjax
+#### ajax
+#### cancelAjax
 
-download
-cancelDownload
+#### download
+#### cancelDownload
 
-imageCache
+#### imageCache
 
 
 ## 数据存储
 ### readFile
 ### writeFile
 
-setPrefs
-getPrefs
-removePrefs
+#### setPrefs
+#### getPrefs
+#### removePrefs
 
-clearCache
-getCacheSize
+#### clearCache
+#### getCacheSize
 
-getFreeDiskSpace
-loadSecureValue
+#### getFreeDiskSpace
+#### loadSecureValue
 
 
 ## 消息事件
@@ -107,48 +107,50 @@ loadSecureValue
 
 
 ## 设备访问
-startLocation    
-stopLocation    
-getLocation    
-startSensor    
-stopSensor    
-call    
-sms    
-mail    
-openContacts    
-setFullScreen    
-setStatusBarStyle    
-setScreenOrientation    
-setKeepScreenOntoLauncher    
-setScreenSecuresetAppIconBadge    
-getPhoneNumber    
+#### startLocation    
+#### stopLocation    
+#### getLocation    
+#### startSensor    
+#### stopSensor    
+#### call    
+#### sms    
+#### mail    
+#### openContacts    
+#### setFullScreen    
+#### setStatusBarStyle    
+#### setScreenOrientation    
+#### setKeepScreenOntoLauncher    
+#### setScreenSecuresetAppIconBadge    
+#### getPhoneNumber    
 
 
 ##  UI组件
-alert    
-confirm    
-prompt    
-actionSheet    
-showProgress    
-hideProgress    
-toast    
-openPicker     
+#### alert    
+#### confirm    
+#### prompt    
+#### actionSheet    
+#### showProgress    
+#### hideProgress    
+#### toast    
+#### openPicker     
 
-showFloatBox    
+#### showFloatBox    
 
 
 ## 多媒体
-getPicture    
-saveMediaToAlbum    
-startRecord     
-stopRecord      
-startPlay     
-stopPlayopenVideo     
+#### getPicture    
+#### saveMediaToAlbum    
+#### startRecord     
+#### stopRecord      
+#### startPlay     
+#### stopPlayopenVideo     
 
 
 ## WebApp历史
-historyBackhistoryForward
+#### historyBack
+#### historyForward
 
 
 ## 其它
-pageUppageDownopenWin
+#### pageUp
+#### pageDown
