@@ -17,6 +17,7 @@
     
 #### [setRefreshFooterInfo](https://github.com/iuapmobile/summer/wiki/summer.setRefreshFooterInfo)
 #### [refreshFooterLoadDone](https://github.com/iuapmobile/summer/wiki/summer.refreshFooterLoadDone)
+#### [refreshHeaderLoading](https://github.com/iuapmobile/summer/wiki/summer.refreshHeaderLoading)
 
 #### [bringFrameToFront(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.bringFrameToFront)
 #### [sendFrameToBack(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
