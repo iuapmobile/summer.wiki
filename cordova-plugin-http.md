@@ -1,32 +1,41 @@
-## 打开studio在左侧列表中找到config.xml文件，双击打开，选择插件选项勾选cordova-plugin-contacts文件，并在权限选项中选择相关权限。最后保存文件。
+## 打开studio在左侧列表中找到config.xml文件，双击打开，选择插件选项勾选cordova-plugin-http文件，并在权限选项中选择相关权限。最后保存文件。
 ## 联系人
-###summer框架中的联系可以使用cordova插件(cordova-plugin-contacts)，主要功能包含：    
-####1、查寻联系人                   
-    summer.contacts.find({    
-        'filter':'xxx',  //查询联系人的字段选项   
-        'multiple':true,  //是否返回多个查询结果 
-        'hasPhoneNumber':true,  //是否只返回联系电话号码  
-        'desiredFields':[navigator.contacts.fieldType.name],  //返回联系人的对象包含的字段的值（可以选择不同的返回值）    
-        'fieldType':[navigator.contacts.fieldType.name]},  //按照该字段选项查询联系人（可以多选）   
-         function (contacts) {    
-             $alert(contacts);  //成功返回的数据
-             $alert(navigator.contacts.fieldType);  //所有字段选项  
-         },    
-         function (contactError) {    
-            alert('onError!');   //失败返回的错误信息
-         }    
-    )  
-####2、保存联系人                   
-    summer.contacts.save({    
-        {'displayName':'xxx','nickName':'xxx'},  //保存联系人的姓名和昵称 
-        function (contact) {
-	       $alert(contact.displayName);  //成功保存显示的联系人姓名
-        },		
-        function (contactError) {
-	       $alert("Error = " + contactError.code);  //失败返回的错误信息  
-	    })
-    ) 
+###summer框架中的联系可以使用cordova插件(cordova-plugin-http)，主要功能包含：    
+####1、get请求数据                   
+    summer.get({"URL":url},		 //url为string类型
+	function(response) {
+		 alert(JSON.parse(response.data)[0].text); 
+		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
+		 alert(typeof response.data)		
+	}, 
+	function(response) {
+		$alert(response.status); 
+	}
+    )
+####2、post请求数据                   
+    summer.post({"URL":url },		 //url为string类型
+	function(response) {
+		 alert(JSON.parse(response.data)[0].text); 
+		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
+		 alert(typeof response.data)		
+	}, 
+	function(response) {
+		$alert(response.status); 
+	}
+    )
+####3、ajax请求数据                   
+    summer.ajax({"URL":url,"type":"get"},		 //url为string类型,type为请求方式
+	function(response) {
+		 alert(JSON.parse(response.data)[0].text); 
+		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
+		 alert(typeof response.data)		
+	}, 
+	function(response) {
+		$alert(response.status); 
+	}
+    )
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qContacts)
 
-## [更多参见](https://www.npmjs.com/package/cordova-plugin-contacts)
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qHttp)
+
+## [更多参见](https://www.npmjs.com/package/cordova-plugin-http)
