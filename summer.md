@@ -97,6 +97,11 @@
 #### loadSecureValue
 
 
+## 文件管理
+#### remove
+#### exists
+
+
 ## 消息事件
 #### addEventListener
 #### removeEventListener
