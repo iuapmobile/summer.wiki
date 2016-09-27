@@ -98,8 +98,8 @@
 
 
 ## 文件管理
-#### remove(https://github.com/iuapmobile/summer/wiki/summer.file.remove)
-#### exists(https://github.com/iuapmobile/summer/wiki/summer.file.exists)
+#### [remove](https://github.com/iuapmobile/summer/wiki/summer.file.remove)
+#### [exists](https://github.com/iuapmobile/summer/wiki/summer.file.exists)
 
 
 ## 消息事件
