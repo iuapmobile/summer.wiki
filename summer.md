@@ -63,7 +63,7 @@
 #### [uninstallApp](https://github.com/iuapmobile/summer/wiki/summer.uninstallApp)
 
 
-#### openApp
+#### [openApp](https://github.com/iuapmobile/summer/wiki/summer.openApp)
 
 #### appInstalled
 #### rebootApp
