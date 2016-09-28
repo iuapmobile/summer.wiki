@@ -2,6 +2,7 @@
 ### [电话cordova-plugin-phonecaller](https://github.com/iuapmobile/summer/wiki/cordova-plugin-phonecaller)
 ### [网络cordova-plugin-http](https://github.com/iuapmobile/summer/wiki/cordova-plugin-http)
 ### [定位cordova-plugin-geolocation](https://github.com/iuapmobile/summer/wiki/cordova-plugin-geolocation)
+### [条形码扫描cordova-plugin-barcodescanner](https://github.com/iuapmobile/summer/wiki/cordova-plugin-barcodescanner)
 
 
 ### [电池信息cordova-plugin-battery-status](https://github.com/iuapmobile/summer/wiki/cordova-plugin-battery-status)
