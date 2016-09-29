@@ -16,7 +16,7 @@
 ####2、对话框2                   
     navigator.notification.alert(
 	    'You are the winner!',  // message
-	    alertDismissed,         // callback
+	     alertDismissed,         // callback
 	    'Game Over',            // title
 	    'Done'                  // buttonName
 	);
