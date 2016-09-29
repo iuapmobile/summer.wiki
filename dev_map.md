@@ -1,24 +1,38 @@
 ## 高德地图开发说明
 ### 高德地图介绍
 
-   本次开发完全使用高德提供的API，实现移动端的地图显示，当前位置地图定位，给定坐标点组
+   本次开发完全使用高德提供的API，实现移动端的地图显示，当前位置地图定位，给定坐标点数组Marker标记，实时动态轨迹绘制
 
 ###具体使用方法
-####1.下载需引用的js
+####1.成为高德开发者，获取高德key
 
-   从官网   http://echarts.baidu.com/download.html  下载界面选择你需要的版本下载,有精简版，常用版，还有完整版，还可以根据自己的项目需要自定义选择下载，具体详情见官网，本次在iuap mobile平台上绑定的是精简版本，仅包含基础图表。
+   登录高德开发平台官网   http://lbs.amap.com/   注册一个高德账号，注册成功后登录，点击右上角进入控制台，然后创建新的应用，选择你的应用类型，获得key值
 
-####2.引用js
+####2.加载高德地图API
 
-   引入Echart.js，只需要像普通的 JavaScript 库一样用 script 标签引入
+   引入js,css只需像普通js文件和css文件一样就行，不过高德的路径是个URL，不在本地，下面就是一个基本的地图显示用例
 
-    <!DOCTYPE html>
+    <!doctype html>
     <html>
-    <header>
+        <head>
         <meta charset="utf-8">
-        <!-- 引入 ECharts 文件 -->
-        <script src="echarts.min.js"></script>
-    </header>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">  //兼容IE8
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no, width=device-width"> //更好的在手机端适配
+        <title>基本地图展示</title>
+        <link rel="stylesheet" href="http://cache.amap.com/lbs/static/main1119.css"/>  //引入的地图css
+        <script src="http://webapi.amap.com/maps?v=1.3&key=您申请的key值"></script>   //把申请的key值换掉
+        <script type="text/javascript" src="http://cache.amap.com/lbs/static/addToolbar.js"></script>  //引入的地图css
+        </head>
+     <body>
+        <div id="container"></div>           //地图盒子  不设宽高就是全屏显示
+     <script>
+      var map = new AMap.Map('container', {           //显示地图
+        resizeEnable: true,                           //是否支持缩放
+        zoom:11,                                      //缩放比例
+        center: [116.397428, 39.90923]                //地图中心
+       });
+    </script>
+    </body>
     </html>
 
 ####3.在html中定义图表区域				 
