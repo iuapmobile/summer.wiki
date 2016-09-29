@@ -18,7 +18,7 @@
 ### [相机图库cordova-plugin-camera](https://github.com/iuapmobile/summer/wiki/cordova-plugin-camera)
 
 ### [文件传输cordova-plugin-file-transfer](https://github.com/iuapmobile/summer/wiki/cordova-plugin-file-transfer)
-### [cordova-plugin-media-capture](https://github.com/iuapmobile/summer/wiki/cordova-plugin-media-capture)
+### [视频、音频、图像捕捉cordova-plugin-media-capture](https://github.com/iuapmobile/summer/wiki/cordova-plugin-media-capture)
 ### [获取网络状态cordova-plugin-network-information](https://github.com/iuapmobile/summer/wiki/cordova-plugin-network-information)
 ### [获取全局变量cordova-plugin-globalization](https://github.com/iuapmobile/summer/wiki/cordova-plugin-globalization)
 ### [震动cordova-plugin-vibration](https://github.com/iuapmobile/summer/wiki/cordova-plugin-vibration)
