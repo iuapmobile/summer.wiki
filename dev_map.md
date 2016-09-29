@@ -140,26 +140,6 @@
 				    <input type="button" class="button mr20" value="删除多个点标记" id="clearMarker"/>
 				</div>
 			</div>
-			<div class="um-footer">
-				<div class="um-tabbar-foot">
-					<a id="item0" href="#" class="um-footerbar-item">
-						<i class="ti-comments f20"></i>
-						<div class="um-tabbar-item-text">消息</div>
-					</a>
-					<a id="item1" href="#" class="um-footerbar-item"> 
-						<i class="ti-notepad f20"></i>
-						<div class="um-tabbar-item-text">日程</div> 
-					</a>
-					<a id="item2" href="#" class="um-footerbar-item active">
-						<i class="ti-agenda f20"></i>
-						<div class="um-tabbar-item-text">通讯录</div>
-					</a>
-					<a id="item3" href="#" class="um-footerbar-item">
-						<i class="ti-user f20"></i>
-						<div class="um-tabbar-item-text">我</div>
-					</a>
-				</div>
-			</div>
 		</div>
         <script>
         	$(function() {
@@ -220,7 +200,7 @@
 	</body>
 </html>
 
-####6. 高德地图轨迹实时绘制
+####6.高德地图轨迹实时绘制
 
     <!DOCTYPE html>
     <html>
@@ -257,26 +237,6 @@
 				    <input type="button" class="button" value="查看路径" id="viewPath"/>
 				</div>
 			</div>			
-            <div class="um-footer">
-                <div class="um-footerbar">
-                    <a href="#" class="um-footerbar-item">
-                        <i class="ti-comments f20"></i>
-                        <div class="f12 lh1">消息</div>
-                    </a>
-                    <a href="#" class="um-footerbar-item active">
-                        <i class="ti-notepad f20"></i>
-                        <div class="f12 lh1">日程</div>
-                    </a>
-                    <a href="#" class="um-footerbar-item">
-                        <i class="ti-id-badge f20"></i>
-                        <div class="f12 lh1">通讯录</div>
-                    </a>
-                    <a href="#" class="um-footerbar-item">
-                        <i class="ti-user f20"></i>
-                        <div class="f12 lh1">我</div>
-                    </a>
-                </div>
-            </div> 
 		</div>
        <script type="text/javascript">  
        $('#container').parent().css('position','relative');
