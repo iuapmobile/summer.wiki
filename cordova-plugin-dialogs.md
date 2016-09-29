@@ -1,30 +1,43 @@
 ## 打开studio在左侧列表中找到config.xml文件，双击打开，选择插件选项勾选cordova-plugin-barcodescanner文件，并在权限选项中选择相关权限。最后保存文件。
 ## 联系人
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-barcodescanner)，主要功能包含：    
-####1、扫描二维码                   
-    cordova.plugins.barcodeScanner.scan(
-       function (result) {
-          alert("We got a barcode\n" +
-                "Result: " + result.text + "\n" +  //数据文本
-                "Format: " + result.format + "\n" + //类型
-                "Cancelled: " + result.cancelled); //是否取消扫描
-       }, 
-       function (error) {
-          alert("Scanning failed: " + error);
-       }
+####1、 对话框1                  
+    navigator.notification.prompt('请输入你的名字', // message
+	onPrompt, // callback to invoke
+	'注册', // title
+	['确定', '退出'], // buttonLabels
+	'iuap mobile' // defaultText
+	);
+	
+	function onPrompt(results) {
+		alert("You selected button number " + results.buttonIndex + " and entered " + results.input1);
+    }
+
+####2、对话框2                   
+    navigator.notification.alert(
+	    'You are the winner!',  // message
+	    alertDismissed,         // callback
+	    'Game Over',            // title
+	    'Done'                  // buttonName
+	);
+	
+	function alertDismissed() {
+	    alert("ok")
+    }
+
+####3、对话框3                   
+    function onConfirm(buttonIndex) {
+	    alert('You selected button ' + buttonIndex);
+	}
+
+	navigator.notification.confirm(
+	    'You are the winner!', // message
+	     onConfirm,            // callback to invoke with index of button pressed
+	    'Game Over',           // title
+	    ['Restart','Exit']     // buttonLabels
     );
+	
 
-####2、生成二维码                   
-    cordova.plugins.barcodeScanner.encode(
-   	   BarcodeScanner.Encode.TEXT_TYPE, //类型
-   	   "http://www.baidu.com",   //数据文本
-   	   function(success) {
-                alert("encode success: " + success); //成功会掉
-           }, function(fail) {
-                alert("encoding failed: " + fail);  //错误回调
-           }
-    );	
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qDialogs)
 
-## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qBarcodescanner)
-
-## [更多参见](https://www.npmjs.com/package/cordova-plugin-barcodescanner)
+## [更多参见](https://www.npmjs.com/package/cordova-plugin-dialogs)
