@@ -15,5 +15,5 @@
 
 				alert('Connection type: ' + states[networkState]);
 			}
-###### 测试用例地址
+###### 测试用例地址[github](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/cordovaCall).
 
