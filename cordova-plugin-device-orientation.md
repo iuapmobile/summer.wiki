@@ -23,7 +23,7 @@
 	
 	var options = {
 	    frequency: 3000  // Update every 3 seconds
-        }; 
+    }; 
     watchID = navigator.compass.watchHeading(onSuccess, onError, options);//查看罗盘信息
 
 ####3、清除罗盘信息                   
