@@ -10,4 +10,16 @@
 	}
 ###### param
 * successFun 成功的回调；
-* errorFun   失败的回调
+* errorFun   失败的回调。
+
+###### navigator.globalization.getLocaleName
+    function getLocalName(){
+	navigator.globalization.getLocaleName(
+	function (locale) {alert('locale: ' + locale.value + '\n');},
+	function () {alert('Error getting locale\n');}
+				);
+			}
+* successFun 成功的回调；
+* errorFun   失败的回调。
+
+测试用例[github](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/cordovaCall).
