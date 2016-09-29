@@ -1,5 +1,5 @@
 ## 打开studio在左侧列表中找到config.xml文件，双击打开，选择插件选项勾选cordova-plugin-http文件，并在权限选项中选择相关权限。最后保存文件。
-## 联系人
+## 网络请求
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-http)，主要功能包含：    
 ####1、get请求数据                   
     summer.get({"URL":url},	//url为string类型，可选参数为{ id: 12,message: "test"}, { Authorization: "OAuth2: token" }
