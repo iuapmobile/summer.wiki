@@ -3,14 +3,14 @@
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-barcodescanner)，主要功能包含：    
 ####1、 对话框1                  
     navigator.notification.prompt('请输入你的名字', // message
-	onPrompt, // callback to invoke
-	'注册', // title
-	['确定', '退出'], // buttonLabels
-	'iuap mobile' // defaultText
+	    onPrompt, // callback to invoke
+	    '注册', // title
+	    ['确定', '退出'], // buttonLabels
+	    'iuap mobile' // defaultText
 	);
 	
 	function onPrompt(results) {
-		alert("You selected button number " + results.buttonIndex + " and entered " + results.input1);
+	    alert("You selected button number " + results.buttonIndex + " and entered " + results.input1);
     }
 
 ####2、对话框2                   
