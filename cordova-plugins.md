@@ -3,6 +3,8 @@
 ### [网络cordova-plugin-http](https://github.com/iuapmobile/summer/wiki/cordova-plugin-http)
 ### [定位cordova-plugin-geolocation](https://github.com/iuapmobile/summer/wiki/cordova-plugin-geolocation)
 ### [条形码扫描cordova-plugin-barcodescanner](https://github.com/iuapmobile/summer/wiki/cordova-plugin-barcodescanner)
+### [对话框cordova-plugin-dialogs](https://github.com/iuapmobile/summer/wiki/cordova-plugin-dialogs)
+### [定位装置cordova-plugin-device-orientation](https://github.com/iuapmobile/summer/wiki/cordova-plugin-device-orientation)
 
 
 ### [电池信息cordova-plugin-battery-status](https://github.com/iuapmobile/summer/wiki/cordova-plugin-battery-status)
