@@ -22,5 +22,5 @@
 ### [获取网络状态cordova-plugin-network-information](https://github.com/iuapmobile/summer/wiki/cordova-plugin-network-information)
 ### [获取全局变量cordova-plugin-globalization](https://github.com/iuapmobile/summer/wiki/cordova-plugin-globalization)
 ### [震动cordova-plugin-vibration](https://github.com/iuapmobile/summer/wiki/cordova-plugin-vibration)
-### [获取全局变量cordova-plugin-globalization](https://github.com/iuapmobile/summer/wiki/cordova-plugin-globalization)
-### [获取全局变量cordova-plugin-globalization](https://github.com/iuapmobile/summer/wiki/cordova-plugin-globalization)
+### [兼容cordova-compat](https://github.com/iuapmobile/summer/wiki/cordova-compat)
+### [音频播放cordova-plugin-media](https://github.com/iuapmobile/summer/wiki/cordova-plugin-media)
