@@ -9,5 +9,5 @@
 	});
 	}
 ###### param
-*successFun* 成功的回调；
-*errorFun*   失败的回调
+* successFun 成功的回调；
+* errorFun   失败的回调
