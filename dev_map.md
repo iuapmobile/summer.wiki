@@ -35,176 +35,187 @@
     </body>
     </html>
 
-####3.在html中定义图表区域				 
-   在绘图前我们需要为 ECharts 准备一个具备高宽的 DOM 容器。如下
+####3.在地图里添加不同控件				 
  
-    <body>
-    <!-- 为 ECharts 准备一个具备大小（宽高）的 DOM -->
-    <div id="main" style="width: 600px;height:400px;"></div>
-    </body>
+    AMap.plugin(['AMap.ToolBar','AMap.Scale','AMap.OverView','AMap.MapType'],
+        function(){
+            map.addControl(new AMap.ToolBar());           //添加工具条
+            map.addControl(new AMap.Scale());             //添加比例尺
+            map.addControl(new AMap.OverView({isOpen:true})); //添加鹰眼
+             map.addControl(new AMap.MapType());               //添加卫星地图和平面图切换  路况
+    
+    });
 
-####4.初始化echart
-   在js中基于准备好的dom通过 echarts.init 方法,初始化一个 echarts 实例,并通过 setOption 方法生成一个图表
-
+####4.地图定位当前位置
+   
+    map.plugin('AMap.Geolocation', function() {     //定位参数AMap.Geolocation和添加控件都写在一个数组里，与添加控件原理相同
+        geolocation = new AMap.Geolocation({        //下面参数可根据需要增加或减少
+            enableHighAccuracy: true,//是否使用高精度定位，默认:true
+            timeout: 10000,          //超过10秒后停止定位，默认：无穷大
+            maximumAge: 0,           //定位结果缓存0毫秒，默认：0
+            convert: true,           //自动偏移坐标，偏移后的坐标为高德坐标，默认：true
+            showButton: true,        //显示定位按钮，默认：true
+            buttonPosition: 'LB',    //定位按钮停靠位置，默认：'LB'，左下角
+            buttonOffset: new AMap.Pixel(10, 20),//定位按钮与设置的停靠位置的偏移量，默认：Pixel(10, 20)
+            showMarker: true,        //定位成功后在定位到的位置显示点标记，默认：true
+            showCircle: true,        //定位成功后用圆圈表示定位精度范围，默认：true
+            panToLocation: true,     //定位成功后将定位到的位置作为地图中心点，默认：true
+            zoomToAccuracy:true      //定位成功后调整地图视野范围使定位位置及精度范围视野内可见，默认：false
+        });
+        map.addControl(geolocation);
+        geolocation.getCurrentPosition();       //获得当前位置
+        AMap.event.addListener(geolocation, 'complete', onComplete);//返回定位信息
+        AMap.event.addListener(geolocation, 'error', onError);      //返回定位出错信息
+    });
+    //解析定位结果
+    function onComplete(data) {
+        var str=['定位成功'];
+        str.push('经度：' + data.position.getLng());
+        str.push('纬度：' + data.position.getLat());
+        str.push('精度：' + data.accuracy + ' 米');
+        str.push('是否经过偏移：' + (data.isConverted ? '是' : '否'));
+        document.getElementById('tip').innerHTML = str.join('<br>');
+    }
+    //解析定位错误信息
+    function onError(data) {
+        document.getElementById('tip').innerHTML = '定位失败';
+    }
+####5.根据给定不同点的经纬度，在地图上标注
+   
+    map.clearMap();  //首先清除地图覆盖物
+    var markers = [{  //给定标记的点的集合
+        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b1.png',  //标注的图片，可自定义本地设置
+        position: [116.205467, 39.907761]                                 //需要标注的经纬度
+    }, {
+        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b2.png',
+        position: [116.368904, 39.913423]
+    }, {
+        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b3.png',
+        position: [116.305467, 39.807761]
+    }];
+    // 添加一些分布不均的点到地图上,地图上添加三个点标记，作为参照
+    markers.forEach(function(marker) {                                //对标注点遍历
+        new AMap.Marker({
+            map: map,
+            icon: marker.icon,
+            position: [marker.position[0], marker.position[1]],
+            offset: new AMap.Pixel(-12, -36)                              //偏移位置
+        });
+    });
+ 
+####6.一个完整的地图包含定位，添加几个工具条，位置标注，代码如下
+    
     <!DOCTYPE html>
     <html>
-    <head>
-        <meta charset="utf-8">
-        <title>ECharts</title>
-        <!-- 引入 echarts.js -->
-        <script src="echarts.min.js"></script>
-    </head>
-    <body>
-        <!-- 为ECharts准备一个具备大小（宽高）的Dom -->
-        <div id="main" style="width: 600px;height:400px;"></div>
-    <script type="text/javascript">
-        // 基于准备好的dom，初始化echarts实例
-        var myChart = echarts.init(document.getElementById('main'));
-        // 指定图表的配置项和数据
-        var option = {
-        };
-        // 使用刚指定的配置项和数据显示图表。
-        myChart.setOption(option);
-    </script>
-    </body>
-    </html>
-
-####5.配置图表数据
-   其中option包含图表的配置项和数据，里面会定义很多配置项，官网也有较为详细的说明，若想了解的更为全面和具体可参考官网配置项手册    http://echarts.baidu.com/option.html#title    本次就以iuap mobile图表控件的折线图表里面的option做详细说明
-
-    var option={
-	title:{                             //图表名字，可以定义位置，内容
-		text:"2016年8月相关数据统计",
-		x:"center",
-		y:10
-	},
-	legend:{                         //图例组件展现了不同系列的标记(symbol)，颜色和名字。可以通过点击图例控制哪些系列不显示。
-		data: ["新增用户", "活跃用户", "新增vip用户", "活跃vip用户"],
-		x:'center',
-		y:'450',
-		itemGap: 10, //legend元素间隔
-		itemWidth: 60, //图标宽度
-		itemHeight: 20, //图标高度
-		textStyle: {
-			color: 'auto',
-			fontSize: 14
-		}		
-	},
-	tooltip: {            // 气泡提示配置
-		trigger: 'item'   // 触发类型，默认数据触发，可选为：'axis'
-	},
-	 xAxis: [{             //x坐标轴内容设置
-	    	type: 'category',
-	    	boundaryGap: true, //两边留出空白策略
-		axisLine: {        //坐标线
-			lineStyle: {        
-				color: '#464646',
-				width: 2
-			}
-		}, 
-		axisLabel: {     //x、y坐标轴数据显示风格设置
-			interval: 'auto',
-			rotate:  -45,    //x轴文字旋转角度
-			clickable: true, 
-		        textStyle: {
-		    	    color: '#767676',
-		    	    fontSize: 16
-		        }
-		},
-		axisTick: {           //坐标刻度设置
-			interval: 'auto',
-			onGap: false
-		},
-		splitLine: { //分割线
-			show: true,
-			onGap: false,
-			lineStyle: {
-				type: 'dashed'
-			}
-		},
-	    	data: ['8-1', '8-2', '8-3', '8-4', '8-5', '8-6', '8-7']   //x轴刻度数据
-	    }],
-	    yAxis: [{                             //y坐标轴设置
-	    	type: 'value',
-			name: '(万)',
-			nameTextStyle:{
-	    		align: 'right',
-	    		fontSize: 16
-	    	},
-		axisLine: {              //y坐标轴轴线颜色粗细设置
-			lineStyle: {
-				color: '#333',
-				width: 2
-			}
-		}, 
-		axisLabel: {         //y坐标轴分度值字体设置
-		    	textStyle: {
-		    		color: '#333',
-		    		fontSize: 14
-		    	}
-		},
-		splitLine: {   // y轴分割线设置
-			show: true,
-			onGap: false,
-			lineStyle: {
-				type: 'dashed'
-			}
-		},
-		splitNumber: 10
-	    }],
-	    grid: { //控制坐标的四周间距（距离绘制好的dom边界距离）
-			x: 60,
-			y: 70,
-			x2: 40,
-			y2: 100
-	    },
-	   series: [{                    //配置4条折线数据
-		    name: '新增用户',type: 'line',symbol: 'emptyCircle',symbolSize: 4,
-		    itemStyle: {
-			normal: {
-				lineStyle:{
-					width: 3
-				}	
-			}
-		    },
-			data:[50, 234, 450, 580, 760,780,900]  
-		},{
-			name: '活跃用户',type: 'line',symbol: 'emptyCircle',symbolSize: 4,
-			itemStyle: {
-				normal: {
-					lineStyle:{
-						width: 3
-					}	
-				}
-			},
-			data: [10, 160, 346, 370, 420,470,530]
-		},{
-			name: '新增vip用户',type: 'line',symbol: 'emptyCircle',symbolSize: 4,
-			itemStyle: {
-				normal: {
-					lineStyle:{
-						width: 3
-					}
-				}
-			},
-			data: [2, 40, 50, 130, 210,200,149]
-		},{
-			name: '活跃vip用户',type: 'line',symbol: 'emptyCircle',symbolSize: 4,
-			itemStyle: {
-				normal: {
-					lineStyle:{
-						width: 3
-					}
-				}
-			},
-			data: [10, 30, 38, 120, 310,380,680]
-		}]
-	};
- 
-####6.绑定事件
-   配置完成后图表就能渲染出来了，除此以外，Echart还可以绑定事件和行为，具体可参考官网：    http://echarts.baidu.com/tutorial.html#ECharts%20%E4%B8%AD%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%92%8C%E8%A1%8C%E4%B8%BA    下面以图表的每一个配置数据绑定一个点击事件为例，如下：
-
-    myChart.on('click', function (params) {
-    // 控制台打印数据的名称
-    console.log(params.name);
-    });  
+	<head>
+		<meta name="viewport" content="width=device-width, minimum-scale=1, maximum-scale=1">
+		<meta charset="UTF-8">
+		<title></title>
+		<link rel="stylesheet" href="css/font-icons.css">
+		<link rel="stylesheet" href="css/iuapmobile.um.css">
+        <link rel="stylesheet" href="http://cache.amap.com/lbs/static/main1119.css"/>
+        <style>
+        	.amap-touch-toolbar .amap-zoomcontrol{
+        		bottom:-30px;
+        		right:0px;
+            }
+        </style>
+		<script src="js/Frameworks/iuapmobile.frameworks.core.js" ></script>
+		<script src="js/summer.js" ></script>
+		<script src="js/jquery.min.js" ></script>
+		<script src="js/Frameworks/iuapmobile.frameworks.ui.js" ></script>
+		<script src="js/index.js" ></script>
+        <script type="text/javascript" src="http://webapi.amap.com/maps?v=1.3&key=d13df96ab37812514b272b0d34a25092</script>//此处   引用高德插件，须带上开发key,请自行替换          
+	</head>
+	<body>
+		<div class="um-win" id="index">
+			<div id="header" class="um-header">
+				<a href="#" class="um-back">返回</a>
+				<h3>标题</h3>
+				<a href="#" class="um-header-right ti-plus f20"></a>
+			</div>
+			<div id="main" class="um-content p15">				
+                              <div id="container"></div>
+                              <div class="button-group">
+				    <input type="button" class="button mr20" value="删除多个点标记" id="clearMarker"/>
+				</div>
+			</div>
+			<div class="um-footer">
+				<div class="um-tabbar-foot">
+					<a id="item0" href="#" class="um-footerbar-item">
+						<i class="ti-comments f20"></i>
+						<div class="um-tabbar-item-text">消息</div>
+					</a>
+					<a id="item1" href="#" class="um-footerbar-item"> 
+						<i class="ti-notepad f20"></i>
+						<div class="um-tabbar-item-text">日程</div> 
+					</a>
+					<a id="item2" href="#" class="um-footerbar-item active">
+						<i class="ti-agenda f20"></i>
+						<div class="um-tabbar-item-text">通讯录</div>
+					</a>
+					<a id="item3" href="#" class="um-footerbar-item">
+						<i class="ti-user f20"></i>
+						<div class="um-tabbar-item-text">我</div>
+					</a>
+				</div>
+			</div>
+		</div>
+        <script>
+        	$(function() {
+        		$('#container').parent().css('position','relative');
+        		 var map, geolocation,scale,toolbar;
+        		//加载地图，调用浏览器定位服务
+        		map = new AMap.Map('container', {
+        			resizeEnable: true,
+        			zoom:11,       
+        		});
+        		map.plugin(['AMap.Geolocation','AMap.Scale','AMap.ToolBar',	'AMap.MapType'], function() {    //添加定位控件
+        			geolocation = new AMap.Geolocation({                       //定位设置
+        				enableHighAccuracy: true,//是否使用高精度定位，默认:true
+        				convert: true,   		//自动偏移坐标，偏移后的坐标为高德坐标，默认：true		 
+        				 showCircle: true,        //定位成功后用圆圈表示定位精度范围，默认：true
+        				timeout: 10000,          //超过10秒后停止定位，默认：无穷大
+        				buttonOffset: new AMap.Pixel(10, 20),//定位按钮与设置的停靠位置的偏移量，默认：Pixel(10, 20)
+        				zoomToAccuracy: true,      //定位成功后调整地图视野范围使定位位置及精度范围视野内可见，默认：false
+        				buttonPosition:'RB',			 
+        			});
+        			scale=new AMap.Scale();							//添加比例尺控件
+        			toolbar=new AMap.ToolBar();                     //添加工具栏控件
+        			maptype=new AMap.MapType();
+        			map.addControl(geolocation);					
+        			map.addControl(scale);
+        			map.addControl(toolbar);
+        			map.addControl(maptype);
+        				
+        			geolocation.getCurrentPosition();      			 							
+        		}); 	
+        		 map.clearMap();  // 清除地图覆盖物
+				    var markers = [{           //标记位置
+				        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b1.png',
+				        position: [116.205467, 39.907761]
+				    }, {
+				        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b2.png',
+				        position: [116.368904, 39.913423]
+				    }, {
+				        icon: 'http://webapi.amap.com/theme/v1.3/markers/n/mark_b3.png',
+				        position: [116.305467, 39.807761]
+				    }];
+				    // 添加一些分布不均的点到地图上,地图上添加三个点标记，作为参照
+				    var objMarker=[];
+				    markers.forEach(function(marker) {
+				     var marker=new AMap.Marker({
+				            map: map,
+				            icon: marker.icon,
+				            position: [marker.position[0], marker.position[1]],
+				            offset: new AMap.Pixel(-12, -36)             //偏移位置
+				        });
+				        objMarker.push(marker);
+				    });
+				    AMap.event.addDomListener(document.getElementById('clearMarker'), 'click', function() {				     
+				        map.remove(objMarker);
+				    }, false);     						    		
+        	});			
+        </script>
+	</body>
+</html>
