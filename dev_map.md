@@ -236,7 +236,7 @@
 		<script src="js/summer.js" ></script>
 		<script src="js/jquery.min.js" ></script>
 		<script src="js/Frameworks/iuapmobile.frameworks.ui.js" ></script>
-        <script type="text/javascript" src="http://webapi.amap.com/maps?v=1.3&key=f52ba3755b2d42b11d69a40d0507cda2">/*此处引用高德插件，须带上开发key,请自行替换  */</script>
+        <script type="text/javascript" src="http://webapi.amap.com/maps?v=1.3&key=f52ba3755b2d42b11d69a40d0507cda2</script>//此处引用高德插件，须带上开发key,请自行替换  
         <style>
         	.amap-touch-toolbar .amap-zoomcontrol{
         		bottom:-30px;
