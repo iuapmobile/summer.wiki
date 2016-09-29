@@ -7,7 +7,7 @@
 ###
 ### 
 ## UI组件开发
-###[图表开发指南](https://github.com/iuapmobile/summer/wiki/echarts)
+###[图表开发指南](https://github.com/iuapmobile/summer/wiki/e_charts)
 ###[高德地图](https://github.com/iuapmobile/summer/wiki/map)
 ###[SPA页面交互](https://github.com/iuapmobile/summer/wiki/dev_interactive)  
 ###[多种模态框使用](https://github.com/iuapmobile/summer/wiki/dev_modal)
