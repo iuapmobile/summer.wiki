@@ -24,6 +24,8 @@ summer.upload(json,sFn,eFn);
 #### eFn
 失败的回调函数
 
+### 注意事项：
+必须先选择cordova-plugin-file-transfer插件
 ### 示例：
 summer.upload({
     fileURL : "",
