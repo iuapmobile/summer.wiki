@@ -21,7 +21,7 @@ summer.file.download(json);
 #### callback
 删除完成之后的回调函数
 
-### DEMO
+### 示例：
 $file.download({
     "url" : "http://xxx/xxx/xxx.png",
     "locate" : "download/image",
