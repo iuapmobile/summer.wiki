@@ -80,7 +80,7 @@
 #### cancelDownload
 
 #### imageCache
-
+#### [upload](https://github.com/iuapmobile/summer/wiki/summer.upload)
 
 ## 数据存储
 #### readFile
