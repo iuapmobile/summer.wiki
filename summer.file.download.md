@@ -26,6 +26,6 @@ $file.download({
     "url" : "http://xxx/xxx/xxx.png",
     "locate" : "download/image",
     "filename" : "newfile.png",
-    "override" : "true",
+    "override" : "true", 
     "callback" : "downloadCallBack()"
 })
