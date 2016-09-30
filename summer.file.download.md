@@ -22,7 +22,7 @@ summer.file.download(json);
 删除完成之后的回调函数
 
 ### 示例：
-$file.download({
+summer.file.download({
     "url" : "http://xxx/xxx/xxx.png",
     "locate" : "download/image",
     "filename" : "newfile.png",
