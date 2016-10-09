@@ -1,7 +1,7 @@
 # 上传文件
 
 ### 语法
-summer.upload(json,sFn,eFn);
+summer.upload(json,sFn,eFn,headers);
 
 ### 参数
 #### json 
@@ -23,6 +23,12 @@ summer.upload(json,sFn,eFn);
 
 #### eFn
 失败的回调函数
+
+#### headers
+* 类型：JSON 对象
+* 默认值：无
+* 描述：（可选项）请求头
+
 
 ### 注意事项：
 必须先选择cordova-plugin-file-transfer插件
