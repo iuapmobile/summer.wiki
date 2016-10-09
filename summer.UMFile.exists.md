@@ -1,15 +1,16 @@
 从所需的位置删除一个文件
 
 ### 语法
-summer.file.exists(json);
+summer.UMFile.exists(json);
 
 ### 参数
+#### json
 
-#### path 
+###### path 
 基本文件系统，路径
 
-#### filename
+###### filename
 文件名
 
-### 返回值
+##### 返回值
 类型：布尔
