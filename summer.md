@@ -98,7 +98,7 @@
 
 
 ## 文件管理
-#### [remove](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [remove](https://github.com/iuapmobile/summer/wiki/summer.file.remove)
 #### [exists](https://github.com/iuapmobile/summer/wiki/summer.UMFile.exists)
 #### [download](https://github.com/iuapmobile/summer/wiki/summer.UMFile.download)
 #### [open](https://github.com/iuapmobile/summer/wiki/summer.UMFile.open)
