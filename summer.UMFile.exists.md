@@ -14,3 +14,9 @@ summer.UMFile.exists(json);
 
 ### 返回值
 类型：布尔
+
+### 示例代码
+summer.UMFile.exists({
+    path : filepath,
+    file : filename
+});
