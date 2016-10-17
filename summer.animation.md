@@ -41,7 +41,7 @@ closeToWin
 可用性      
   iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型不支持）     
 
-**  flip，ripple，curl，un_curl，suck，cube 类型暂不支持**      
+**flip，ripple，curl，un_curl，suck，cube 类型暂不支持**    
     
     
 #####动画子类型    
