@@ -36,9 +36,9 @@ closeToWin
     cube            //立方体翻滚效果      
          
 可用性      
-_iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型不支持） _    
+  iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型不支持）     
 
-flip，ripple，curl，un_curl，suck，cube 类型暂不支持      
+  flip，ripple，curl，un_curl，suck，cube 类型暂不支持      
     
     
 #####动画子类型    
