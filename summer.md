@@ -162,11 +162,14 @@
 
 
 ## 原生调用
-#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
-#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
-#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
-#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
-#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
+#### [cache](https://github.com/iuapmobile/summer/wiki/summer.UMCache)
+#### [tel](https://github.com/iuapmobile/summer/wiki/summer.UMTel)
+#### [service](https://github.com/iuapmobile/summer/wiki/summer.UMService)
+#### [scanner](https://github.com/iuapmobile/summer/wiki/summer.UMScanner)
+#### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
+#### [net](https://github.com/iuapmobile/summer/wiki/summer.UMNet)
+#### [camera](https://github.com/iuapmobile/summer/wiki/summer.Camera)
 
 ## 其它
 #### pageUp
