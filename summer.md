@@ -160,6 +160,14 @@
 #### historyForward
 
 
+
+## 原生调用
+#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+#### [](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
+
 ## 其它
 #### pageUp
 #### pageDown
