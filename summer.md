@@ -24,7 +24,7 @@
 #### [sendFrameToBack(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.sendFrameToBack)
 
 #### setFrameClient
-#### animation
+#### [animation](https://github.com/iuapmobile/summer/wiki/summer.animation)
 
 #### [openFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.openFrameGroup)
 #### [closeFrameGroup](https://github.com/iuapmobile/summer/wiki/summer.closeFrameGroup)
