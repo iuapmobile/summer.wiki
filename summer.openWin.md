@@ -113,7 +113,7 @@ openWin({params})
 #### animation：
 类型：JSON 对象  
 默认值：无  
-描述：（可选项）动画参数，不传时使用默认动画，type：动画类型，subType：动画子类型。  
+描述：（可选项）动画参数，不传时使用默认动画movein，type：动画类型，subType：动画子类型。  
 内部字段：
      
     {     
