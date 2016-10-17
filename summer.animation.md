@@ -26,6 +26,8 @@ closeToWin
     none            //无动画效果    
     push            //新视图将旧视图推开     
     movein            //新视图移到旧视图上面    
+    
+      
     fade            //交叉淡化过渡（不支持过渡方向）    
     flip            //翻转效果    
     reveal            //将旧视图移开,显示下面的新视图      
