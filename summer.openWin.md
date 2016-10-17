@@ -59,6 +59,16 @@ openWin({params})
 默认值：true  
 描述：（可选项）打开的window是否显示手机的状态条。如果没有该参数，则默认显示状态条。
     
+##### fullScreen和statusBarAppearance的组合
+fullScreen为true    
+    statusBarAppearance为true，状态条和导航栏会重叠，需通过summer.fixedStatusBar方法来调整导航栏的位置达到想要的正确效果    
+    statusBarAppearance为false，需通过summer.fixStatusBar方法来调整导航栏的位置达到想要的正确效果   
+     
+fullScreen为false    
+    statusBarAppearance为true，    
+    statusBarAppearance为false，    
+                
+
 #### statusBarStyle：
 类型：字符串型  
 默认值：无
