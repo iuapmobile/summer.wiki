@@ -1,7 +1,9 @@
 ### 使用范围
-openFrame
-openWindow
-
+openFrame    
+openWindow    
+closeWin    
+closeFrame    
+ 
 #### animation：
 类型：JSON 对象  
 默认值：无  
