@@ -1,8 +1,11 @@
 ### 使用范围
 openFrame    
-openWindow    
+openWindow 
+openFrameGroup    
+       
 closeWin    
 closeFrame    
+closeToWin
  
 #### animation：
 类型：JSON 对象  
@@ -29,11 +32,13 @@ closeFrame
     ripple            //滴水效果（不支持过渡方向）         
     curl            //向上翻一页        
     un_curl            //向下翻一页        
-    suck            //收缩效果（不支持过渡方向）         
-    cube            //立方体翻滚效果   
+    suck            //收缩效果（不支持过渡方向）        
+    cube            //立方体翻滚效果      
          
 可用性      
-iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型不支持）       
+_iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型不支持） _    
+
+flip，ripple，curl，un_curl，suck，cube 类型暂不支持      
     
     
 #####动画子类型    
