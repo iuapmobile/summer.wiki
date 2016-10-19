@@ -5,3 +5,5 @@
 
 
 ###[iuapmobile SPA方案](https://github.com/iuapmobile/summer/wiki/design_SPA)
+
+###[summer api 定义](https://github.com/iuapmobile/summer/wiki/design_summerapi)
