@@ -10,7 +10,7 @@
 #### 
 ### UI组件开发
 ####[图表开发指南](https://github.com/iuapmobile/summer/wiki/dev_echarts)
-####[高德地图](https://github.com/iuapmobile/summer/wiki/map)
+####[高德地图](https://github.com/iuapmobile/summer/wiki/dev_map)
 ####[SPA页面交互](https://github.com/iuapmobile/summer/wiki/dev_interactive)  
 ####[多种模态框使用](https://github.com/iuapmobile/summer/wiki/dev_modal)
 ####[多种方式实现动态加载列表](https://github.com/iuapmobile/summer/wiki/dev_listView)
