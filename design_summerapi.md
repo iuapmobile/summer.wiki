@@ -1,10 +1,10 @@
 ### 标准API命名
-summer.xxx()
+    summer.xxx()
 
 
 ### 标准API参数命名
 #### 多个参数的，使用json格式定义
-summer.xxx({...})
+    summer.xxx({...})
 
 #### 多个参数的，有回调的，使用json格式定义
 
