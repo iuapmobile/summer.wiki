@@ -1,8 +1,8 @@
-### 标准API命名
+### 1、标准API命名
     summer.xxx()
 
 
-### 标准API参数命名
+### 2、标准API参数命名
 #### 多个参数的，使用json格式定义
     summer.xxx({...})
 
@@ -15,7 +15,7 @@
     })
     
 
-### summer.xxx()调用方式
+### 3、summer.xxx()调用方式
 ####调用UMServer的方法
     summer.callService("UMNetwork.isAvailable", {}, true);
 ####封装cordova的方法
