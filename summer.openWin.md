@@ -61,12 +61,12 @@ openWin({params})
     
 ##### fullScreen和statusBarAppearance的组合
 fullScreen为true    
-    statusBarAppearance为true，状态条和导航栏会重叠，需通过summer.fixedStatusBar方法来调整导航栏的位置达到想要的正确效果    
-    statusBarAppearance为false，需通过summer.fixStatusBar方法来调整导航栏的位置达到想要的正确效果   
+    statusBarAppearance为true，状态条和导航栏会显示重叠，需通过summer.fixedStatusBar方法来调整导航栏的位置达到想要的正确效果    
+    statusBarAppearance为false，全屏，状态条也不显示，一般全屏页面都是此情况   
      
 fullScreen为false    
-    statusBarAppearance为true，    
-    statusBarAppearance为false，    
+    statusBarAppearance为true，    不全屏，显示状态条，默认状态
+    statusBarAppearance为false，    不全屏，并且不显示状态条，手机屏幕顶部会空出状态条的区域
                 
 
 #### statusBarStyle：
@@ -124,7 +124,7 @@ fullScreen为false
 类型：JSON 对象  
 默认值：无  
 描述：（可选项）动画参数，不传时使用默认动画movein，type：动画类型，subType：动画子类型。      
-[_点击这里查看详情_](https://github.com/iuapmobile/summer/wiki/summer.animation)
+[_点击这里查看详情_](https://github.com/iuapmobile/summer/wiki/summer.animation)    
 内部字段：
      
     {     
