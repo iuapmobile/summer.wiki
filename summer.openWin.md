@@ -61,12 +61,12 @@ openWin({params})
     
 ##### fullScreen和statusBarAppearance的组合
 fullScreen为true    
-    statusBarAppearance为true，状态条和导航栏会显示重叠，需通过summer.fixedStatusBar方法来调整导航栏的位置达到想要的正确效果    
-    statusBarAppearance为false，全屏，状态条也不显示，一般全屏页面都是此情况   
+      statusBarAppearance为true，状态条和导航栏会显示重叠，需通过summer.fixedStatusBar方法来调整导航栏的位置达到想要的正确效果        
+      statusBarAppearance为false，全屏，状态条也不显示，一般全屏页面都是此情况     
      
 fullScreen为false    
-    statusBarAppearance为true，    不全屏，显示状态条，默认状态
-    statusBarAppearance为false，    不全屏，并且不显示状态条，手机屏幕顶部会空出状态条的区域
+      statusBarAppearance为true，    不全屏，显示状态条，默认状态    
+      statusBarAppearance为false，    不全屏，并且不显示状态条，手机屏幕顶部会空出状态条的区域    
                 
 
 #### statusBarStyle：
