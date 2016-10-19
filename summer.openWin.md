@@ -123,7 +123,8 @@ fullScreen为false
 #### animation：
 类型：JSON 对象  
 默认值：无  
-描述：（可选项）动画参数，不传时使用默认动画movein，type：动画类型，subType：动画子类型。  
+描述：（可选项）动画参数，不传时使用默认动画movein，type：动画类型，subType：动画子类型。      
+[_点击这里查看详情_](https://github.com/iuapmobile/summer/wiki/summer.animation)
 内部字段：
      
     {     
