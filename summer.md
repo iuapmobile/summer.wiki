@@ -170,7 +170,7 @@
 #### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
 #### [net](https://github.com/iuapmobile/summer/wiki/summer.UMNet)
 #### [camera](https://github.com/iuapmobile/summer/wiki/summer.UMCamera)
-#### [ajax](https://github.com/iuapmobile/summer/wiki/ajax)
+
 
 
 ## 其它
