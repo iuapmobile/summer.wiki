@@ -169,7 +169,7 @@
 #### [scanner](https://github.com/iuapmobile/summer/wiki/summer.UMScanner)
 #### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
 #### [net](https://github.com/iuapmobile/summer/wiki/summer.UMNet)
-#### [camera](https://github.com/iuapmobile/summer/wiki/summer.Camera)
+#### [camera](https://github.com/iuapmobile/summer/wiki/summer.UMCamera)
 
 ## 其它
 #### pageUp
