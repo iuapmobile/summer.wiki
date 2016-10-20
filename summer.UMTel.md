@@ -1,8 +1,8 @@
 ##summer是与电话、短信、邮件相关的服务对象
-### summer.call ()
+### summer.callPhone()
     打电话
 ##### 示例代码
-    summer.call("139***")
+    summer.callPhone("139***")
 ### summer.sendMsg ()
     发短信服务，支持群发短信
 ##### 示例代码
