@@ -34,10 +34,10 @@
         },
         "timeout" : "5"*//可选参数，超时时间，单位为秒
     })
-### summer.UMService.callAction()
+### summer.callAction()
     访问MA服务器，调用MA上指定Controller类的指定方法
 ##### 代码演示：
-         summer.UMService.callAction({
+         summer.callAction({
              "viewid" : "xxx.xxx.xx",//后台带包名的Controller名
              "action" : "methodName",//方法名,
              "params" : {a:1,b:2},//自定义参数
