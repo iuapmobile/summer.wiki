@@ -1,5 +1,5 @@
 ## summer.readFile()
-写缓存数据和缓存文件
+读取缓存数据和缓存文件
 ### 语法：
     summer.readFile(filePath);
 ### 参数：
