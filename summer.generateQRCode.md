@@ -8,9 +8,9 @@
 
 
 ### 示例代码：
-   var twocodepath=summer.generateQRCode({
+     var twocodepath=summer.generateQRCode({
         size : 30,//二维码正方形的宽高
         content : "text"//生成二维码所需的源文字 string类型
-    });
-    $summer.alert(twocodepath)
+      });
+      $summer.alert(twocodepath)
 ### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qScanner)
