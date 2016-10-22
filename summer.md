@@ -165,6 +165,16 @@
 
 
 ## 设备原生服务调用
+#### [getTimeZoneID](https://github.com/iuapmobile/summer/wiki/summer.getTimeZoneID)
+#### [getTimeZoneDisplayName](https://github.com/iuapmobile/summer/wiki/summer.getTimeZoneDisplayName)
+#### [openAddressBook](https://github.com/iuapmobile/summer/wiki/summer.openAddressBook)
+#### [getInternalMemoryInfo](https://github.com/iuapmobile/summer/wiki/summer.getInternalMemoryInfo)
+#### [getExternalStorageInfo](https://github.com/iuapmobile/summer/wiki/summer.getExternalStorageInfo)
+#### [getMemoryInfo](https://github.com/iuapmobile/summer/wiki/summer.getMemoryInfo)
+#### [openWebView](https://github.com/iuapmobile/summer/wiki/summer.openWebView)
+#### [screenShot](https://github.com/iuapmobile/summer/wiki/summer.screenShot)
+#### [getDeviceInfo](https://github.com/iuapmobile/summer/wiki/summer.getDeviceInfo)
+#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
 #### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
 #### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
 #### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
