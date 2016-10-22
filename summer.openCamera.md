@@ -8,11 +8,11 @@
 
 
 ### 示例代码：
-   summer.openCamera({
-        callback : function(args){
+     summer.openCamera({
+          callback : function(args){
             $summer.alert(args);
             alert(args.imgPath);
           }
-    });
+      });
 
 ### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qCamera)
