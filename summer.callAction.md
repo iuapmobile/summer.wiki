@@ -23,7 +23,7 @@
 + **error**：请求失败后执行的js方法
 
 ### 示例代码：
- summer.callAction({
+     summer.callAction({
                        "viewid" : "a.b.data", //后台带包名的Controller名
                        "action" : "getData", //方法名,
                        "mydata" : "{a:123,b:465}", //自定义参数
