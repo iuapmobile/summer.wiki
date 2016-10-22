@@ -165,7 +165,8 @@
 #### historyForward
 
 
-## 设备原生服务调用
+## 原生服务调用
+#### -------------------- device
 #### [getTimeZoneID](https://github.com/iuapmobile/summer/wiki/summer.getTimeZoneID)
 #### [getTimeZoneDisplayName](https://github.com/iuapmobile/summer/wiki/summer.getTimeZoneDisplayName)
 #### [openAddressBook](https://github.com/iuapmobile/summer/wiki/summer.openAddressBook)
@@ -186,19 +187,19 @@
 #### [saveContact](https://github.com/iuapmobile/summer/wiki/summer.saveContact)
 #### [getLocation](https://github.com/iuapmobile/summer/wiki/summer.getLocation)
 
-## 相机原生服务调用
-#### [openScanner](https://github.com/iuapmobile/summer/wiki/summer.openScanner)
+#### -------------------- camera
+#### [openCamera](https://github.com/iuapmobile/summer/wiki/summer.openCamera)
 #### [openPhotoAlbum](https://github.com/iuapmobile/summer/wiki/summer.openPhotoAlbum)
 
-## 二维码原生服务调用
-#### [openCamera](https://github.com/iuapmobile/summer/wiki/summer.openCamera)
+#### -------------------- scanner
+#### [openScanner](https://github.com/iuapmobile/summer/wiki/summer.openScanner)
 #### [generateQRCode](https://github.com/iuapmobile/summer/wiki/summer.generateQRCode)
 
-## 网络状态原生服务调用
+#### -------------------- net
 #### [netAvailable](https://github.com/iuapmobile/summer/wiki/summer.netAvailable)
 #### [getNetworkInfo](https://github.com/iuapmobile/summer/wiki/summer.getNetworkInfo)
 
-## 数据库原生服务调用
+#### -------------------- sqlite
 #### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
 
 
