@@ -126,9 +126,6 @@
 #### getLocation    
 #### startSensor    
 #### stopSensor    
-#### [WcallPhone](https://github.com/iuapmobile/summer/wiki/summer.callPhone)   
-#### [wsendMsg](https://github.com/iuapmobile/summer/wiki/summer.sendMsg)    
-#### [WsendMail](https://github.com/iuapmobile/summer/wiki/summer.sendMail)   
 #### openContacts    
 #### setFullScreen    
 #### setStatusBarStyle    
@@ -200,7 +197,12 @@
 #### [getNetworkInfo](https://github.com/iuapmobile/summer/wiki/summer.getNetworkInfo)
 
 #### -------------------- sqlite
-#### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
+#### [UMSqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
+
+#### -------------------- tel
+#### [callPhone](https://github.com/iuapmobile/summer/wiki/summer.callPhone)   
+#### [sendMsg](https://github.com/iuapmobile/summer/wiki/summer.sendMsg)    
+#### [sendMail](https://github.com/iuapmobile/summer/wiki/summer.sendMail)   
 
 
 ## 原生调用
