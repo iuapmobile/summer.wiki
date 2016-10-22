@@ -23,17 +23,17 @@
 + **error**：请求失败后执行的js方法
 
 ### 示例代码：
-     summer.callAction({
+    summer.callAction({
                        "viewid" : "a.b.data", //后台带包名的Controller名
                        "action" : "getData", //方法名,
                        "mydata" : "{a:123,b:465}", //自定义参数
                        "callback" : "cbcallma()", //请求回来后执行的ActionID
                        "error" : "errorcallma()"//失败回调的ActionId
- });
- function cbcallma() {
+   });
+   function cbcallma() {
                        var result = $ctx.getJSONObject().result;
                        $summer.alert(result);
- }
- function errorcallma() {
+   }
+   function errorcallma() {
                        $summer.alert("error!");
- }
+   }
