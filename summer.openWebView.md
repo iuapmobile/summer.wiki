@@ -1,8 +1,8 @@
 ## summer.openWebView()
 ##### 打开网页
 ### 语法：
-    summer.openWebView(url)；
-+ **url**：打开网页的url地址；
+    summer.openWebView(params)；
++ **params**：传递一个json数据，内部url为要打开的网页的地址；
 
 
 
