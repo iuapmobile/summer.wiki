@@ -6,9 +6,9 @@
 
 
 ### 示例代码：
-   summer.screenShot({
+      summer.screenShot({
         callback : function(args) {
             $summer.alert(args);
         }
-    });
+      });
 ### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qDevice)
