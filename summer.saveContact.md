@@ -11,12 +11,12 @@
         officetel : ""//办公电话
      });
 + **tel**：联系人的手机号码；
-+ **employeename **：联系人名称；
-+ **jobname **：联系人职位；
-+ **orgname **：联系人部门名称；
-+ **address **：联系人地址；
-+ **email **：联系人邮箱；
-+ **officetel **：联系人办公电话；
++ **employeename**：联系人名称；
++ **jobname**：联系人职位；
++ **orgname**：联系人部门名称；
++ **address**：联系人地址；
++ **email**：联系人邮箱；
++ **officetel**：联系人办公电话；
 
 
 
