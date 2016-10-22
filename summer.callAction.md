@@ -37,4 +37,4 @@
                        "callback" : "cbcallma()", //请求回来后执行的ActionID
                        "error" : "errorcallma()"//失败回调的ActionId
         });
-   
+### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qService)   
