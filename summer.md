@@ -73,9 +73,10 @@
 
 
 ## 网络通信
-#### [Wajax](https://github.com/iuapmobile/summer/wiki/summer.ajax)
+#### [WcallAction](https://github.com/iuapmobile/summer/wiki/summer.callAction)
 #### [Wget](https://github.com/iuapmobile/summer/wiki/summer.get)
 #### [Wpost](https://github.com/iuapmobile/summer/wiki/summer.post)
+#### [Wajax](https://github.com/iuapmobile/summer/wiki/summer.ajax)
 #### cancelAjax
 
 #### download
@@ -174,17 +175,40 @@
 #### [openWebView](https://github.com/iuapmobile/summer/wiki/summer.openWebView)
 #### [screenShot](https://github.com/iuapmobile/summer/wiki/summer.screenShot)
 #### [getDeviceInfo](https://github.com/iuapmobile/summer/wiki/summer.getDeviceInfo)
-#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
-#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
-#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
-#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
+#### [getScreenWidth](https://github.com/iuapmobile/summer/wiki/summer.getScreenWidth)
+#### [getScreenHeight](https://github.com/iuapmobile/summer/wiki/summer.getScreenHeight)
+#### [getScreenDensity](https://github.com/iuapmobile/summer/wiki/summer.getScreenDensity)
+#### [currentOrientation](https://github.com/iuapmobile/summer/wiki/summer.currentOrientation)
+#### [capturePhoto](https://github.com/iuapmobile/summer/wiki/summer.capturePhoto)
+#### [getAlbumPath](https://github.com/iuapmobile/summer/wiki/summer.getAlbumPath)
+#### [getAppAlbumPath](https://github.com/iuapmobile/summer/wiki/summer.getAppAlbumPath)
+#### [getContacts](https://github.com/iuapmobile/summer/wiki/summer.getContacts)
+#### [saveContact](https://github.com/iuapmobile/summer/wiki/summer.saveContact)
+#### [getLocation](https://github.com/iuapmobile/summer/wiki/summer.getLocation)
+
+## 相机原生服务调用
+#### [openScanner](https://github.com/iuapmobile/summer/wiki/summer.openScanner)
+#### [openPhotoAlbum](https://github.com/iuapmobile/summer/wiki/summer.openPhotoAlbum)
+
+## 二维码原生服务调用
+#### [openCamera](https://github.com/iuapmobile/summer/wiki/summer.openCamera)
+#### [generateQRCode](https://github.com/iuapmobile/summer/wiki/summer.generateQRCode)
+
+## 网络状态原生服务调用
+#### [netAvailable](https://github.com/iuapmobile/summer/wiki/summer.netAvailable)
+#### [getNetworkInfo](https://github.com/iuapmobile/summer/wiki/summer.getNetworkInfo)
+
+## 数据库原生服务调用
+#### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
+
+
 ## 原生调用
 #### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
 #### [cache](https://github.com/iuapmobile/summer/wiki/summer.UMCache)
 #### [tel](https://github.com/iuapmobile/summer/wiki/summer.UMTel)
 #### [service](https://github.com/iuapmobile/summer/wiki/summer.UMService)
 #### [scanner](https://github.com/iuapmobile/summer/wiki/summer.UMScanner)
-#### [sqlite](https://github.com/iuapmobile/summer/wiki/summer.UMSqlite)
+
 #### [net](https://github.com/iuapmobile/summer/wiki/summer.UMNet)
 #### [camera](https://github.com/iuapmobile/summer/wiki/summer.UMCamera)
 
