@@ -1,5 +1,5 @@
 ## summer.get()
-以get的方式回去后台的数据
+以get的方式请求后台的数据
 ### 语法：
     summer.get(url,param, header, successFn, errFn);
  + **url** :String 请求的url地址;
@@ -12,7 +12,7 @@
 
 
 ### 示例代码：
-   cordovaHTTP.get("https://google.com/",
+        cordovaHTTP.get("https://google.com/",
                    {id: 12,message: "test"},
                    { Authorization: "OAuth2: token" },
                    function(response) {
@@ -22,5 +22,5 @@
                    function(response) {
                       alert(response.error);
                    }
-                   );
+                   );   
  ### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qService)
