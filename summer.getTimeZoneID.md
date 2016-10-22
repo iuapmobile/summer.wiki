@@ -1,0 +1,5 @@
+## summer.getTimeZoneID();
+##### 获取时区ID
+### 示例代码：
+    alert(summer.getTimeZoneID());
+### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qDevice) 
