@@ -73,10 +73,10 @@
 
 
 ## 网络通信
-#### [WcallAction](https://github.com/iuapmobile/summer/wiki/summer.callAction)
-#### [Wget](https://github.com/iuapmobile/summer/wiki/summer.get)
-#### [Wpost](https://github.com/iuapmobile/summer/wiki/summer.post)
-#### [Wajax](https://github.com/iuapmobile/summer/wiki/summer.ajax)
+#### [callAction](https://github.com/iuapmobile/summer/wiki/summer.callAction)
+#### [get](https://github.com/iuapmobile/summer/wiki/summer.get)
+#### [post](https://github.com/iuapmobile/summer/wiki/summer.post)
+#### [ajax](https://github.com/iuapmobile/summer/wiki/summer.ajax)
 #### cancelAjax
 
 #### download
@@ -86,8 +86,8 @@
 #### [upload](https://github.com/iuapmobile/summer/wiki/summer.upload)
 
 ## 数据存储
-#### [WreadFile](https://github.com/iuapmobile/summer/wiki/summer.readFile)
-#### [WwriteFile](https://github.com/iuapmobile/summer/wiki/summer.writeFile)
+#### [readFile](https://github.com/iuapmobile/summer/wiki/summer.readFile)
+#### [writeFile](https://github.com/iuapmobile/summer/wiki/summer.writeFile)
 
 
 #### setPrefs
@@ -116,7 +116,7 @@
 #### sendEvent
 #### accessNative
 #### notification
-#### [Wnotify](https://github.com/iuapmobile/summer/wiki/summer.notify)
+#### [notify](https://github.com/iuapmobile/summer/wiki/summer.notify)
 #### cancelNotification
 
 
@@ -205,15 +205,6 @@
 #### [sendMail](https://github.com/iuapmobile/summer/wiki/summer.sendMail)   
 
 
-## 原生调用
-#### [device](https://github.com/iuapmobile/summer/wiki/summer.UMDevice)
-#### [cache](https://github.com/iuapmobile/summer/wiki/summer.UMCache)
-#### [tel](https://github.com/iuapmobile/summer/wiki/summer.UMTel)
-#### [service](https://github.com/iuapmobile/summer/wiki/summer.UMService)
-#### [scanner](https://github.com/iuapmobile/summer/wiki/summer.UMScanner)
-
-#### [net](https://github.com/iuapmobile/summer/wiki/summer.UMNet)
-#### [camera](https://github.com/iuapmobile/summer/wiki/summer.UMCamera)
 
 
 
