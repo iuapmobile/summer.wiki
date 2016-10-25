@@ -102,11 +102,11 @@
 
 
 ## 文件管理
-#### [remove](https://github.com/iuapmobile/summer/wiki/summer.UMFile.remove)
-#### [exists](https://github.com/iuapmobile/summer/wiki/summer.UMFile.exists)
-#### [download](https://github.com/iuapmobile/summer/wiki/summer.UMFile.download)
-#### [open](https://github.com/iuapmobile/summer/wiki/summer.UMFile.open)
-#### [getFileInfo](https://github.com/iuapmobile/summer/wiki/summer.UMFile.getFileInfo)
+#### [removeFile](https://github.com/iuapmobile/summer/wiki/summer.removeFile)
+#### [exists](https://github.com/iuapmobile/summer/wiki/summer.exists)
+#### [download](https://github.com/iuapmobile/summer/wiki/summer.download)
+#### [openFile](https://github.com/iuapmobile/summer/wiki/summer.openFile)
+#### [getFileInfo](https://github.com/iuapmobile/summer/wiki/summer.getFileInfo)
 
 
 
