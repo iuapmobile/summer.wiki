@@ -1,7 +1,7 @@
 打开文件服务
 
 ### 语法
-summer.UMFile.open(json);
+summer.openFile(json);
 
 ### 参数
 
@@ -17,7 +17,7 @@ summer.UMFile.open(json);
 文件路径 > 一般结合下载使用，filepath值为下载时提供的filepath
 
 ### 示例：
-summer.UMFile.open({
+summer.openFile({
     "filename" : "xxx.png",
     "filetype" : "png",
     "filepath" : "download/image"
