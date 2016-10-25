@@ -1,7 +1,7 @@
 # 获取文件信息的服务
 
 ### 语法
-summer.UMFile.getFileInfo(filepath);
+summer.getFileInfo(filepath);
 
 ### 参数
 
@@ -14,4 +14,4 @@ summer.UMFile.getFileInfo(filepath);
 
 
 ### 示例：
-summer.UMFile.getFileInfo("data/0/user/***.png");
+summer.getFileInfo("data/0/user/***.png");
