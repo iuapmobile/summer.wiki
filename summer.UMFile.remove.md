@@ -1,7 +1,7 @@
 从所需的位置删除一个文件
 
 ### 语法
-summer.UMFile.remove(json);
+summer.removeFile(json);
 
 ### 参数
 #### json
