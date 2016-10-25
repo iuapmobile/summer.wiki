@@ -1,7 +1,7 @@
 # 下载文件
 
 ### 语法
-summer.UMFile.download(json);
+summer.download(json);
 
 ### 参数
 
@@ -23,7 +23,7 @@ summer.UMFile.download(json);
 删除完成之后的回调函数
 
 ### 示例：
-summer.UMFile.download({
+summer.download({
     "url" : "http://xxx/xxx/xxx.png",
     "locate" : "download/image",
     "filename" : "newfile.png",
