@@ -1,10 +1,9 @@
 ## 文件传输
 
 ### summer.upload方法依赖插件，同时提供另外一种下载方法。
+
 window.requestFileSystem(window.TEMPORARY, 5 * 1024 * 1024, function (fs) {
- 
     console.log('file system open: ' + fs.name);
- 
     // Make sure you add the domain name to the Content-Security-Policy <meta> element. 
     var url = 'http://cordova.apache.org/static/img/cordova_bot.png';
     // Parameters passed to getFile create a new file or return the file if it already exists. 
@@ -14,11 +13,11 @@ window.requestFileSystem(window.TEMPORARY, 5 * 1024 * 1024, function (fs) {
     }, onErrorCreateFile);
  
 }, onErrorLoadFs);
+
+
 function download(fileEntry, uri, readBinaryData) {
- 
     var fileTransfer = new FileTransfer();
     var fileURL = fileEntry.toURL();
- 
     fileTransfer.download(
         uri,
         fileURL,
