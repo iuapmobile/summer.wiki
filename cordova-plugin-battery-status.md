@@ -1,6 +1,6 @@
 ## 电池信息
 
-####1、查寻联系人                   
+####1、电池电量变化信息                   
     summer.batterystatus(function(status){
         // status为返回电池信息，json格式。
         alert("Level: " + status.level + " isPlugged: " + status.isPlugged);
