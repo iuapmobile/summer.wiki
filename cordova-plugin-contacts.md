@@ -2,7 +2,7 @@
 ## 联系人
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-contacts)，主要功能包含：    
 ####1、查寻联系人                   
-    summer.contacts.find({    
+     navigator.contacts.find({    
         'filter':'xxx',  //查询联系人的字段选项   
         'multiple':true,  //是否返回多个查询结果 
         'hasPhoneNumber':true,  //是否只返回联系电话号码  
@@ -17,15 +17,20 @@
          }    
     )  
 ####2、保存联系人                   
-    summer.contacts.save({    
-        {'displayName':'xxx','nickName':'xxx'},  //保存联系人的姓名和昵称 
-        function (contact) {
-	       alert(contact.displayName);  //成功保存显示的联系人姓名
-        },		
-        function (contactError) {
-	       alert("Error = " + contactError.code);  //失败返回的错误信息  
-	    })
-    ) 
+    function onSuccess(contact) {
+		alert("Save Success");
+	};
+
+	function onError(contactError) {
+		alert("Error = " + contactError.code);
+	};
+
+      // create a new contact object
+	var contact = navigator.contacts.create();
+	contact.displayName = "海滨2";
+	contact.nickname = "qq2";            // specify both to support all devices
+      // save to device
+	contact.save(onSuccess,onError);
 
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qContacts)
 
