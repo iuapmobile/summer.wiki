@@ -36,4 +36,10 @@
 	var qq = twocodepath;		//string 图片路径 
 	$('.pic').attr('src',qq);
 
-
+### 兼容模式与标准模式api对比
+| class 属性  | 描述  |
+| :------------: | :------------: |
+| um-img-responsive  | (可选值),设置图片为响应式  |
+|  img-circle | (可选值),设置图片为圆形  |
+|  um-img-thumbnail | (可选值),设置图片带边框  |
+| um-rounded  |   (可选值),设置图片为微圆角效果|
