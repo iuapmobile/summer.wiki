@@ -39,7 +39,57 @@
 ### 兼容模式与标准模式api对比
 | 兼容模式  | 标准模式  |
 | :------------: | :------------: |
-| $device.getTimeZoneID | (可选值),设置图片为响应式  |
-|  img-circle | (可选值),设置图片为圆形  |
-|  um-img-thumbnail | (可选值),设置图片带边框  |
-| um-rounded  |   (可选值),设置图片为微圆角效果|
+| $device.getTimeZoneID | summer.getTimeZoneID  |
+| $device.getTimeZoneDisplayName | summer.getTimeZoneDisplayName  |
+| $device.getDeviceInfo | summer.getDeviceInfo  |
+| $device.getLocation |   summer.getLocation|
+| $device.capturePhoto |  summer.capturePhoto |
+| $device.getAlbumPath | summer.getAlbumPath  |
+| $device.getAppAlbumPath |  summer.getAppAlbumPath |
+| $tel.saveContact |  summer.saveContact |
+| $device.getContacts | summer.getContacts  |
+| $device.openAddressBook |  summer.openAddressBook |
+| $device.getInternalMemoryInfo |  summer.getInternalMemoryInfo |
+| $device.getExternalStorageInfo | summer.getExternalStorageInfo  |
+| $device.getMemoryInfo |  summer.getMemoryInfo |
+| $device.openWebView |  summer.openWebView |
+| $device.screenShot |  summer.screenShot |
+| $device.notify |  summer.notify |
+| $device.getScreenWidth |  summer.getScreenWidth |
+| $device.getScreenHeight |  summer.getScreenHeight |
+| $device.getScreenDensity |  summer.getScreenDensity |
+| $device.currentOrientation | summer.currentOrientation  |
+| $cache.write |  summer.writeFile |
+| $cache.read |  summer.readFile |
+| $camera.openPhotoAlbum |  summer.openPhotoAlbum |
+| $camera.open |  summer.openCamera |
+| $net.available | summer.netAvailable  |
+| $net. getNetworkInfo |  summer. getNetworkInfo |
+| $scanner.open | summer.openScanner  |
+| $scanner.generateQRCode |  summer.generateQRCode |
+| $service.get | summer.get  |
+| $service.post | summer.post  |
+| $service.callAction | summer.callAction  |
+|$sqlite.openDB  |  summer.UMSqlite.openDB |
+| $sqlite.execSql |  summer.UMSqlite.execSql |
+| $sqlite.queryByPage |  summer.UMSqlite.queryByPage |
+| $sqlite.exist |  summer.UMSqlite.exist |
+| $sqlite.query |  summer.UMSqlite.query |
+| $tel.call | summer.callPhone  |
+| $tel.sendMsg | summer.sendMsg  |
+| $tel.sendMail |  summer.sendMail |
+|  |   |
+|  |   |
+|  |   |
+|  |   |
+
+
+
+
+
+
+
+
+
+
+
