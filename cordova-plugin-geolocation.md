@@ -2,7 +2,7 @@
 ## 地理位置
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-geolocation)，主要功能包含：    
 ####1、获取定位信息                   
-                           var onSuccess = function(position) {
+                     var onSuccess = function(position) {
 					alert('Latitude: '          + position.coords.latitude          + '\n' +
 							'Longitude: '         + position.coords.longitude         + '\n' +
 							'Altitude: '          + position.coords.altitude          + '\n' +
@@ -15,12 +15,12 @@
 
 				// onError Callback receives a PositionError object
 				//
-				function onError(error) {
+		function onError(error) {
 					alert('code: '    + error.code    + '\n' +
 							'message: ' + error.message + '\n');
 				}
 
-				navigator.geolocation.getCurrentPosition(onSuccess, onError);
+		navigator.geolocation.getCurrentPosition(onSuccess, onError);
 
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qGeolocation)
 
