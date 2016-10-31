@@ -2,7 +2,7 @@
 ####[如何调试summer工程](https://github.com/iuapmobile/summer/wiki/dev_debug)
 ###开发框架资源
 #### [js框架资源定制](https://github.com/iuapmobile/summer/wiki/iuap-mobile%E8%B5%84%E6%BA%90%E5%AE%9A%E5%88%B6)
-####
+####[summer框架调用原生服务](https://github.com/iuapmobile/summer/wiki/native)
 ####  
 ###页面交互
 ####[如何让app全屏显示](https://github.com/iuapmobile/summer/wiki/dev_fullscreen)
