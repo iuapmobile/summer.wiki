@@ -2,40 +2,49 @@
 ## 网络请求
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-http)，主要功能包含：    
 ####1、get请求数据                   
-    summer.get({"URL":url},	//url为string类型，可选参数为{ id: 12,message: "test"}, { Authorization: "OAuth2: token" }
-	function(response) {
-		 alert(JSON.parse(response.data)[0].text); 
-		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
-		 alert(typeof response.data)		
-	}, 
-	function(response) {
-		$alert(response.status); 
+   cordovaHTTP.get("http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=", {
+		a: 1,
+		b: 2
+	}, {Authorization: "OAuth2: token"}, function (response) {
+		// prints 200
+		alert(response.status);
+		try {
+			response.data = JSON.parse(response.data);
+			// prints test
+			$summer.alert(response.data);
+		} catch (e) {
+			alert("JSON parsing error");
+		}
+	}, function (response) {
+		// prints 403
+		alert(response.status);
+
+		//prints Permission denied
+		alert(response.error);
 	}
-    )
+)
 ####2、post请求数据                   
-    summer.post({"URL":url },	//url为string类型，可选参数为{ id: 12,message: "test"}, { Authorization: "OAuth2: token" }
-	function(response) {
-		 alert(JSON.parse(response.data)[0].text); 
-		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
-		 alert(typeof response.data)		
-	}, 
-	function(response) {
-		$alert(response.status); 
-	}
-    )
-####3、ajax请求数据                   
-    summer.ajax({"URL":url,"type":"get"},	//url为string类型,type为请求方式
-	function(response) {
-		 alert(JSON.parse(response.data)[0].text); 
-		 alert(typeof response) //返回类型为object 键值包括'headers','status'返回状态,'data'未返回数据类型为string
-		 alert(typeof response.data)		
-	}, 
-	function(response) {
-		$alert(response.status); 
-	}
-    )
+    cordovaHTTP.post("http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=", {
+		a: 1,
+		b: 2
+	}, {Authorization: "OAuth2: token"}, function (response) {
+		// prints 200
+		alert(response.status);
+		try {
+			response.data = JSON.parse(response.data);
+			// prints test
+			$summer.alert(response.data);
+		} catch (e) {
+			alert("JSON parsing error");
+		}
+	}, function (response) {
+		// prints 403
+		alert(response.status);
 
-
+		//prints Permission denied
+		alert(response.error);
+	}
+   )
 ## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/cordovaTest/qHttp)
 
 ## [更多参见](https://www.npmjs.com/package/cordova-plugin-http)
