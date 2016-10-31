@@ -2,10 +2,10 @@
 ## 网络请求
 ###summer框架中的联系可以使用cordova插件(cordova-plugin-http)，主要功能包含：    
 ####1、get请求数据                   
-   cordovaHTTP.get("http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=", {
+      cordovaHTTP.get("http://opentest.yonyoutelecom.cn/mobile/isvName.do?account=qinfx&q=", {
 		a: 1,
 		b: 2
-	}, {Authorization: "OAuth2: token"}, function (response) {
+	   }, {Authorization: "OAuth2: token"}, function (response) {
 		// prints 200
 		alert(response.status);
 		try {
@@ -15,7 +15,7 @@
 		} catch (e) {
 			alert("JSON parsing error");
 		}
-	}, function (response) {
+	   }, function (response) {
 		// prints 403
 		alert(response.status);
 
