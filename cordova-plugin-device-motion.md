@@ -2,12 +2,12 @@
 
 ####1、获取加速计                  
     function getMotion(){
-        summer.getAcceleration(onSuccess);
+        navigator.accelerometer.getCurrentAcceleration(onSuccess);
     };
 ####2、传参来获取加速计 
     function watchMotion(){
-        var options = { frequency: 1000 };  // Update every 3 seconds
-        summer.watchAcceleration(options,onSuccess);
+        var options = { frequency: 1000 };  // Update every 1 seconds
+        navigator.accelerometer.watchAcceleration(options,onSuccess);
     }
 ### 成功回调
     function onSuccess(acceleration) {
