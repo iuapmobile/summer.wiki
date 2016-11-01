@@ -19,7 +19,7 @@
        var qq = twocodepath;		//string 图片路径
        $('.pic').attr('src',qq);
 ### 兼容模式
-新版本的summer框架对旧版本的summer框架调用原生服务的方法做了兼容，依然可以使用，但是不推荐。在html页面中引入summer.js 的同时，必须要引入**'Frameworks/iuapmobile.frameworks.core.js'**。
+新版本的summer框架对旧版本的summer框架调用原生服务的方法做了兼容，依然可以使用，但是不推荐。在html页面中引入summer.js 的同时，必须要引入**'iuapmobile.frameworks.core.js'**。
 #### 兼容模式使用打开相机服务的示例代码：
          $camera.open({
 		callback : function (sender, args){
@@ -37,7 +37,7 @@
 	$('.pic').attr('src',qq);
 
 ### 兼容模式与标准模式API对比
-新版本的summer框架对调用原生服务的API做了调整，下表为全部API的调整，未列出项在新summer框架中不在做兼容。
+#### 新版本的summer框架对调用原生服务的API做了调整，下表为全部API的调整，未列出项在新summer框架中不在做兼容。
 | 兼容模式  | 标准模式  |
 | :------------: | :------------: |
 | $device.getTimeZoneID | summer.getTimeZoneID  |
