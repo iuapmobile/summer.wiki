@@ -5,7 +5,7 @@
 ### [条形码扫描cordova-plugin-barcodescanner](https://github.com/iuapmobile/summer/wiki/cordova-plugin-barcodescanner)
 ### [对话框cordova-plugin-dialogs](https://github.com/iuapmobile/summer/wiki/cordova-plugin-dialogs)
 ### [定位装置cordova-plugin-device-orientation](https://github.com/iuapmobile/summer/wiki/cordova-plugin-device-orientation)
-
+### [极光推送jpush-phonegap-plugin](https://github.com/iuapmobile/summer/wiki/jpush-phonegap-plugin)
 
 ### [电池信息cordova-plugin-battery-status](https://github.com/iuapmobile/summer/wiki/cordova-plugin-battery-status)
 
