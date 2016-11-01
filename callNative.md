@@ -6,7 +6,7 @@ summer框架中调用原生服务的API都以summer对象作为起始对象调�
     <script src="js/summer.js" ></script>    
     
 调用示例如下：    
-####  示例1、使用打开相机服务的示例代码：     
+####  示例（1）使用打开相机服务的示例代码：     
           summer.openCamera({
             callback : function(sender, args){
             alert(typeof args); //object
@@ -16,7 +16,7 @@ summer框架中调用原生服务的API都以summer对象作为起始对象调�
             }
          });
     
-####  示例2、调用生成二维码服务的示例代码：
+####  示例（2）调用生成二维码服务的示例代码：
       var twocodepath = summer.generateQRCode({
            size : 30,//二维码正方形的宽高
            content : "你好！"//生成二维码所需的源文字 string类型
@@ -30,7 +30,7 @@ summer框架对DSL框架调用原生服务的方法做了兼容，原有的调�
     <script src="js/Frameworks/iuapmobile.frameworks.core.js" ></script>    
     <script src="js/summer.js" ></script>    
     
-#### 示例1、兼容模式使用打开相机服务的示例代码：
+#### 示例（1）兼容模式使用打开相机服务的示例代码：
          $camera.open({
 		callback : function (sender, args){
 			alert(typeof(args.imgPath)); //string
@@ -38,7 +38,7 @@ summer框架对DSL框架调用原生服务的方法做了兼容，原有的调�
 			$('.pic').attr('src',args.imgPath);
 		  }
 	  });
-#### 示例2、兼容模式使用生成二维码服务的示例代码：
+#### 示例（2）兼容模式使用生成二维码服务的示例代码：
         var twocodepath = $scanner.generateQRCode({
                size : 30,//二维码正方形的宽高
 	       content : "text"//生成二维码所需的源文字 string类型
