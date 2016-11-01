@@ -36,7 +36,8 @@
 	var qq = twocodepath;		//string 图片路径 
 	$('.pic').attr('src',qq);
 
-### 兼容模式与标准模式api对比
+### 兼容模式与标准模式API对比
+新版本的summer框架对调用原生服务的API做了调整，下表为全部API的调整，未列出项在新summer框架中不在做兼容。
 | 兼容模式  | 标准模式  |
 | :------------: | :------------: |
 | $device.getTimeZoneID | summer.getTimeZoneID  |
