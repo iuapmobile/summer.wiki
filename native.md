@@ -78,10 +78,13 @@
 | $tel.call | summer.callPhone  |
 | $tel.sendMsg | summer.sendMsg  |
 | $tel.sendMail |  summer.sendMail |
-|  |   |
-|  |   |
-|  |   |
-|  |   |
+| $file.remove |  summer.removeFile |
+| $file.exists |  summer.exists |
+| $file.download |  summer.download |
+| $file.open |   summer.openFile|
+|$file.getFileInfo  |  summer.getFileInfo|
+|$file.getFileInfo  |  summer.getFileInfo|
+
 
 
 
