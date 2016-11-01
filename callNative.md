@@ -1,6 +1,7 @@
 ## 一、summer框架调用原生服务的方法
 ### 1、标准调用方式(**推荐**)
 summer框架中调用原生服务的API都以summer对象作为起始对象调用，所有API形式都为summer.xxx形式。    
+在iuap mobile studio的代码编辑器中输入summer.会有API的提示。    
 具体做法是在html页面中引入summer.js即可    
     
     <script src="js/summer.js" ></script>    
