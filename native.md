@@ -1,6 +1,6 @@
 ## summer框架调用原生服务的方法
 ### 标准模式(**推荐**)
-新版本的ummer框架中定义了一级api用于调用原生服务。在html页面中引入summer.js. 
+新版本的summer框架中定义了一级api用于调用原生服务。在html页面中引入summer.js. 
 ####  使用打开相机服务的示例代码：     
           summer.openCamera({
             callback : function(sender, args){
