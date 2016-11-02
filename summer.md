@@ -136,8 +136,10 @@
 
 
 ##  UI组件
-#### alert    
-#### confirm    
+#### [alert](https://github.com/iuapmobile/summer/wiki/UM.alert)
+#### [confirm](https://github.com/iuapmobile/summer/wiki/UM.confirm)    
+#### [confirm](https://github.com/iuapmobile/summer/wiki/UM.confirm)    
+#### [confirm](https://github.com/iuapmobile/summer/wiki/UM.confirm)    
 #### prompt    
 #### actionSheet    
 #### showProgress    
