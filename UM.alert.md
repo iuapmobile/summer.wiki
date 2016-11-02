@@ -7,7 +7,6 @@
           text: "",
           btnText: ["取消", "确定"],
           overlay: true,
-          duration：2000，
           cancle: function() {},
           ok: function(data) {}
        }
@@ -15,7 +14,6 @@
 + **text**:    string 摸态框的内；
 + **btnText**:  array 按钮名称，**成对出现**；
 + **overlay**: bealoon 是否显示遮罩层，true 为显示；false 不显示，默认为true；
-+ **duration**: number 提示框持续的时间，默认为2000（ms）；
 + **cancle**:  function 点击取消按钮执行的回调函数；
 + **ok**:      function 点击确定按钮执行的回调函数；
 
