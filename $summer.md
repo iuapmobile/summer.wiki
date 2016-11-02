@@ -1,4 +1,4 @@
-     $summer对象提供了对HTML DOM和常用js方法，不涉及任何原生服务的调用。这是有别于summer对象的（summer对象是一个提供所有原生服务的对象）    
+   $summer对象提供了对HTML DOM和常用js方法，不涉及任何原生服务的调用。这是有别于summer对象的（summer对象是一个提供所有原生服务的对象）    
 * ### byId
     document.getElementById的简写
 
