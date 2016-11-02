@@ -1,6 +1,6 @@
 ## 活动页
-### UM.actionsheet(option)；
-###### param
+### UM.actionsheet(params)；
+###### params
     option={
           title: '',
           items: [],
