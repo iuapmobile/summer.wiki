@@ -13,8 +13,7 @@
 + **overlay**: bealoon 是否显示遮罩层，true 为显示；false 不显示，默认为true；
 + **duration**: number 提示框持续的时间，默认为2000（ms）；
 
-option为必填值，可以为字符串，也可以是个json对象。当为字符串的时候，默认字符串为摸态框的title属性值；为json对象的时候，需要根据不同的摸态框传如不同的值。
-在使用中不介绍option为字符串格式。
+option为必填值，可以为字符串，也可以是个json对象。当为字符串的时候，默认字符串为摸态框的title属性值；在使用中不介绍option为字符串格式。
 ###### 示例代码：
        UM.toast({
               title: '友情提示：',
