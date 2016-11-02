@@ -76,5 +76,4 @@
 ## Contribute
 Please contribute! [Look at the issues](https://github.com/jpush/jpush-phonegap-plugin/issues).
 
-## License
-MIT © [JiGuang](/license)
+## [用例github下载地址](https://github.com/jpush/jpush-phonegap-plugin)
