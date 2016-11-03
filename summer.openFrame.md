@@ -1,9 +1,17 @@
 打开 frame
 
-若 frame 已存在，则会把该窗口显示到最前面并显示，如果 url 和之前的 url 有变化，或者 reload 为 true 时，页面会刷新
-默认打开的frame是不能上下拉动的。    
-
-此方法对 frameGroup 里面的 frame 不起作用
+若 frame 已存在，则会把该窗口显示到最前面并显示，如果 url 和之前的 url 有变化，或者 reload 为 true 时，页面会刷新。
+默认frame具有以下特性：
+* 默认打开的frame是不能上下拉动的。设置了setFreshHeaderInfo和setFreshFooterInfo后可以下拉上动。    
+* 默认打开的frame是有回弹效果的，即bounce为true，如果不想有此效果可以显式的设置为false。    
+* 默认打开的frame的hidden属性是false，及显示状态，除非使用setFrameAttr来设置hidden为true。
+    
+    
+frame具备如下特性：    
+* 当打开一个指定id的frame的时候，如果这个frame在此之前被open过，则不重新创建实例，而仅仅是将frame显示在手机屏幕的最前端。
+* 打开一个hidden为true的frame的时候  
+ 
+* 此方法对 frameGroup 里面的 frame 不起作用
 
 ### 语法
 openFrame({params})
