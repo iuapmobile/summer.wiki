@@ -37,7 +37,7 @@ openFrame({params})
 #### bounces：
 类型：布尔  
 默认值：若在 config.xml 里面配置了 pageBounce，则默认值为配置的值，否则为 true  
-描述：（可选项）页面是否弹动  
+描述：（可选项）页面是否弹动  安卓不支持
 
 #### bgColor：
 类型：字符串  
