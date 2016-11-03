@@ -2,6 +2,6 @@
 ### params
 + **title：** Str进度提醒显示的文字描述
 #### 示例代码：
-    summer.showProgress({
-         title: '加载中...'
-     });
+      summer.showProgress({
+            title: '加载中...'
+       });
