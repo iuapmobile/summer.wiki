@@ -44,6 +44,11 @@ openFrame({params})
 默认值：若在 config.xml 里面配置了 frameBackgroundColor，则默认值为配置的值，否则透明  
 描述：（可选项）背景色，支持图片和颜色，格式为#ffffff，图片路径支持支持相对路径  
 
+#### opaque：
+类型：字符串  
+默认值：true，不透明  
+描述：非透明，（可选项）设置为false即为否透明，  
+
 #### scrollToTop：
 类型：布尔
 默认值：true
