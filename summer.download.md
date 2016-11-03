@@ -20,15 +20,15 @@ summer.download(json);
 
 
 ###### callback:
-删除完成之后的回调函数
+下载完成之后的回调函数
 
 ### 示例：
-summer.download({
-    "url" : "http://xxx/xxx/xxx.png",
-    "locate" : "download/image",
-    "filename" : "newfile.png",
-    "override" : "true", 
-    "callback" : "downloadCallBack()"
-})
+   summer.download({
+      "url" : "http://xxx/xxx/xxx.png",
+      "locate" : "download/image",
+      "filename" : "newfile.png",
+      "override" : "true", 
+      "callback" : "downloadCallBack()"
+   })
 
 
