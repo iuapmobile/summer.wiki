@@ -136,13 +136,13 @@
 
 
 ##  UI组件
-#### [alert](https://github.com/iuapmobile/summer/wiki/UM.alert)
-#### [confirm](https://github.com/iuapmobile/summer/wiki/UM.confirm)    
-#### [prompt](https://github.com/iuapmobile/summer/wiki/UM.prompt)    
-#### [actionSheet](https://github.com/iuapmobile/summer/wiki/UM.actionSheet)
+#### alert
+#### confirm   
+#### prompt
+#### actionSheet
 #### [showProgress](https://github.com/iuapmobile/summer/wiki/UM.showProgress)   
 #### [hideProgress](https://github.com/iuapmobile/summer/wiki/UM.hideProgress)   
-#### [toast](https://github.com/iuapmobile/summer/wiki/UM.toast)   
+#### toast 
 #### openPicker     
 #### showFloatBox    
 
