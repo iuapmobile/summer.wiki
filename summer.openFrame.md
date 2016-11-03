@@ -9,7 +9,7 @@
     
 frame具备如下特性：    
 * 当打开一个指定id的frame的时候，如果这个frame在此之前被open过，则不重新创建实例，而仅仅是将frame显示在手机屏幕的最前端。
-* 打开一个hidden为true的frame的时候  
+* 打开（open）一个hidden为true的frame的时候，frame显示，同时hidden的值变更为false  
  
 * 此方法对 frameGroup 里面的 frame 不起作用
 
