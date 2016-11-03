@@ -1,6 +1,7 @@
 打开 frame
 
 若 frame 已存在，则会把该窗口显示到最前面并显示，如果 url 和之前的 url 有变化，或者 reload 为 true 时，页面会刷新
+默认打开的frame是不能上下拉动的。    
 
 此方法对 frameGroup 里面的 frame 不起作用
 
