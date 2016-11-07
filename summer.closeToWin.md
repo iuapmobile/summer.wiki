@@ -13,6 +13,7 @@ closeToWin({params})
 * 类型：JSON 对象
 * 默认值：无
 * 描述：（可选项）动画参数，不传时使用默认动画，type：动画类型，subType：动画子类型。
+* 注：关闭页面时的动画时和打开页面时的动画相反。
     
 #### 内部字段:
         
@@ -23,7 +24,7 @@ closeToWin({params})
     }         
     
 ### 示例代码
-    api.closeToWin({
+    summer.closeToWin({
         id: 'root'
     });
 ### 补充说明
