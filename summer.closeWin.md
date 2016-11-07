@@ -1,4 +1,4 @@
-关闭到指定 window,无参数时候关闭当前window。       
+关闭指定 window,无参数时候关闭当前window。       
 ### 语法
 closeWin({params})
 
