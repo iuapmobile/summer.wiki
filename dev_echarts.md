@@ -194,4 +194,4 @@
     // 控制台打印数据的名称
     console.log(params.name);
     });  
-#### 测试demo的[github地址](https://github.com/iuapmobile/summerTest/echart)
+#### 图表开发测试demo的[github地址](https://github.com/iuapmobile/summerTest/tree/master/summerTest/echart)
