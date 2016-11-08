@@ -3,7 +3,7 @@
 #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
 ####[closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
-#### [setWinAttr](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
+#### [setWinAttr(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
 #### -------------------- frame
 #### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
 #### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
