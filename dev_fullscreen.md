@@ -1,4 +1,4 @@
-#ios全屏显示
+#全屏显示
     var y = $summer.offset($summer.byId('header')).h;
     var width=$summer.offset(document.getElementsByTagName("body")[0]).w;
     
