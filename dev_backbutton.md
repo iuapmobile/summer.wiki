@@ -12,6 +12,7 @@
     };
 
 解释：  
-1、首先通过配置文件设置app以全屏显示  
-2、$summer.fixStatusBar会调整header的pading-top为20，这样是为了header不至于和手机的statusbar重合。  
-3、此时再通过$summer.offset($summer.byId('main')).h获取此时的offsetHeight就是最终frame要显示的区域。因为在fixStatusBar之前整个window的高度比非全屏要多20，而header没有多出20，所以导致的结果是main所在的区域比非全屏时要多20，所以frame的高度应该是在fixStatusBar之后的main区域的高度才对。  
+1、首先添加监听安卓返回键事件 
+2、执行回调函数中，如果点击确认键，直接退出应用。
+3、注销监听安卓返回键事件，这样就恢复了安卓返回键自身的功能。
+4、设置定时器，每3秒钟添加监听安卓返回键事件。  
