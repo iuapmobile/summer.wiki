@@ -1,14 +1,14 @@
 #监听返回键
     document.addEventListener("backbutton", onBackKeyDown, false);  //监听返回键
     function onBackKeyDown(){  
-	if(confirm("再点击一次退出!")){
-	    summer.exitApp()
-	}; 
-	document.removeEventListener("backbutton", onBackKeyDown, false); //注销返回键  
+	    if(confirm("再点击一次退出!")){
+	        summer.exitApp()
+	    }; 
+	    document.removeEventListener("backbutton", onBackKeyDown, false); //注销返回键  
         var intervalID = setInterval(function() {  
             clearInterval(intervalID);       
-                 document.addEventListener("backbutton", onBackKeyDown, false); // 监听返回键  
-            }, 3000);
+            document.addEventListener("backbutton", onBackKeyDown, false); // 监听返回键  
+        }, 3000);
     };
 
 解释：  
