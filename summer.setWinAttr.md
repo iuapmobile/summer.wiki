@@ -5,12 +5,6 @@ setWinAttr({params})
 
 ### params
 
-#### bounces：
-
-类型：布尔  
-默认值：无  
-描述：（可选项）页面是否弹动  
-
 ####bgColor：
 类型：字符串  
 默认值：无  
@@ -48,8 +42,7 @@ setWinAttr({params})
 
 ### 示例代码
 
-    api.setWinAttr({
-        bounces: true,
+    summer.setWinAttr({
         bgColor: '#fff',
         vScrollBarEnabled: true,
         hScrollBarEnabled: true,
