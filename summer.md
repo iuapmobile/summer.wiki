@@ -118,6 +118,7 @@
 #### notification
 #### [notify](https://github.com/iuapmobile/summer/wiki/summer.notify)
 #### cancelNotification
+#### [toast](https://github.com/iuapmobile/summer/wiki/summer.toast)
 
 
 ## 设备访问
