@@ -39,3 +39,4 @@
 2、定义个计数变量。    
 3、每次点击，计数变量加一，等于二的时候退出应用，其他情况弹出提示框。    
 4、设置定时器，每3秒钟让数字变量清零。  
+## [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/summerTest/backbutton)
