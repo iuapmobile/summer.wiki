@@ -23,3 +23,4 @@
 ### [震动cordova-plugin-vibration](https://github.com/iuapmobile/summer/wiki/cordova-plugin-vibration)
 ### [兼容cordova-plugin-compat](https://github.com/iuapmobile/summer/wiki/cordova-plugin-compat)
 ### [音频播放cordova-plugin-media](https://github.com/iuapmobile/summer/wiki/cordova-plugin-media)
+### [提示框cordova-plugin-x-toast](https://github.com/iuapmobile/summer/wiki/cordova-plugin-x-toast)
