@@ -40,7 +40,7 @@ errorFn是失败回调
     }
 
 ### 示例代码
-    summer.upgradeApp({
+    summer.upgrade({
         url:""
     },function(ret){
         
