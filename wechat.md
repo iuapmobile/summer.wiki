@@ -6,13 +6,14 @@ https://open.weixin.qq.com/cgi-bin/showdocument?action=dir_list&t=resource/res_l
 ### 微信支付APP开发文档
 
 
-步骤开发
+#### 步骤开发
 1. 商户系统先调用该接口在微信支付服务后台生成预支付交易单，返回正确的（预支付交易）回话标识后再在APP里面调起支付。
 https://pay.weixin.qq.com/wiki/doc/api/app/app.php?chapter=9_1
 2. APP端调起支付的参数列表
 https://pay.weixin.qq.com/wiki/doc/api/app/app.php?chapter=9_12&index=2
-
 3. 调用wechat插件的方法
+
+
 '''
 var params = {
     partnerid: '10000100', // merchant id    微信支付分配的商户号
