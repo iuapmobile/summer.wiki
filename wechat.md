@@ -14,7 +14,7 @@ https://pay.weixin.qq.com/wiki/doc/api/app/app.php?chapter=9_12&index=2
 3. 调用wechat插件的方法
 
 
-'''
+```
 var params = {
     partnerid: '10000100', // merchant id    微信支付分配的商户号
     prepayid: 'wx201411101639507cbf6ffd8b0779950874', // prepay id    微信返回的支付交易会话ID
@@ -28,4 +28,4 @@ Wechat.sendPaymentRequest(params, function () {
 }, function (reason) {
     alert("Failed: " + reason);
 });
-'''
+```
