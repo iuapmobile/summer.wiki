@@ -17,3 +17,7 @@
 ####[多种模态框使用](https://github.com/iuapmobile/summer/wiki/dev_modal)
 ####[多种方式实现动态加载列表](https://github.com/iuapmobile/summer/wiki/dev_listView)
 ####[活动页](https://github.com/iuapmobile/summer/wiki/dev_actionsheet)
+
+### 5、支付
+####[微信支付](https://github.com/iuapmobile/summer/wiki/wechat)
+####[支付宝支付](https://github.com/iuapmobile/summer/wiki/Alipaychat)
