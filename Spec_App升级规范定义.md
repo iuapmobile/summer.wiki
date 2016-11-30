@@ -22,7 +22,7 @@ app升级与app内升级
     json.versionName    
 
 ### 2、upgradeApp()-----app升级
-    js端通过cordova桥**异步调用**，调用方式如下：    
+    js端通过cordova桥异步调用，调用方式如下：    
     
     cordova.require('summer-plugin-core.XUpgrade').upgradeApp(json, successFn, errFn);
     
@@ -30,9 +30,13 @@ app升级与app内升级
 
 ## 二、app内升级
 ### 1、版本获取-----getVersion()
-js端通过summerBrid桥进行整个app的升级，调用方式如下：    
+
+js端通过summerBrid桥来获取当前app的内部升级包到版本信息，默认第一次安装后获取的版本信息等同于整个ap的版本信息    
+也就是说，app首次安装后getVersion()和getAppVersion()取的都是工程代码里配置文件里的versionCode和versionName
+调用方式如下：        
         
-    return summerBridge.callSync('XUpgrade.getVersion',{});   
+平台内部调用  var ver ＝ summerBridge.callSync('XUpgrade.getVersion',{});   
+对外API调用 　var ver = vsummer.getVersion()//得到但结果为json，例如{versionCode:'3', versionName:'1.0.3'}    
     
 ### 2、app内升级-----upgrade()
 应用内升级，即仅仅升级www部分    
