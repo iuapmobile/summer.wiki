@@ -74,7 +74,7 @@
     })
 
 ### $device.capturePhoto ()
-    获取手机相册图片
+    获取手机相册图片或者通过照相功能获取图片
 ##### 代码演示
     $device.capturePhoto({  
         "callback" : function (args){
