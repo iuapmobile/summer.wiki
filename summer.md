@@ -210,5 +210,12 @@
 
 
 ## 其它
+#### summer.call
+#### summer.callCordova
+
+
+
+#### summer.UMService.call
+#### summer.UMService.callSygnc
 #### pageUp
 #### pageDown
