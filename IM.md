@@ -136,7 +136,7 @@
                 summer.callCordova("summer-plugin-service.XService", "callSync", json,null,null);
 
             }
-##### 在回调函数中处理获取到的数据，渲染到页面中。友人才用doT模板引擎，绑定数据。
+##### 在回调函数中处理获取到的数据，渲染到页面中。友人才用doT模板引擎，绑定数据，渲染信息列表。
             //将获取到的消息列表填充到页面中
             function getMessages(args) {
                 var result = JSON.parse(args.result);
@@ -157,7 +157,7 @@
                    }
                    summer.callCordova("summer-plugin-service.XService", "callSync", json,null,null);
                }
-##### 在回调函数中处理获取到的数据，判断消息的ID是否存在，如果ID存在，则删除原有消息，创建新消息置顶，如果ID不存在，直接创建新消息置顶：消息推送每次只推送一条数据。
+##### 在回调函数中处理获取到的数据，判断消息的ID是否存在，如果ID存在，则删除原有消息，创建新消息置顶，如果ID不存在，直接创建新消息置顶。注意：消息推送每次只推送一条数据。
              function receiveMessage(args) {
                     var message = JSON.parse(args.result);
                     //未读消息变化
@@ -254,7 +254,7 @@
 ##### unReadNum的更新与角标的更新要同步执行，unReadNum的数据同步主要在以下几个地方：
 * 1.请求全部数据时，遍历数据将未读数据的总和赋值给unReadNum；
 * 2.带开消息界面或者聊天界面，unReadNum需要减去该信息的未读数；
-* 3.新消息推送时，判断新消息数据的newCount值，为空表示从聊天页面返回消息页面，需要减去聊天页面中推送的消息数；为1，则为新消息直接+1。
+* 3.新消息推送时，判断新消息数据的newCount值，为空表示从聊天页面返回消息页面，需要减去聊天页面中推送的消息数；为1，则unReadNum直接+1。
 
 ### 三、个人信息修改界面更新用户信息
 ##### 更新用户信息时，将用户头像的新地址或者用户的新昵称传入YYIM.updateUserInfo方法中，同步用户在有信中的信息。
@@ -268,7 +268,7 @@
             summer.callCordova("summer-plugin-service.XService", "callSync", json,null,null);
         }
 ### 四、用户退出登录同时退出有信
-##### 用户在退出登录时，会同时退出有信，调用YYIM.logout方法，改方法不用传递参数
+##### 用户在退出登录时，会同时退出有信，调用YYIM.logout方法，该方法不用传递参数
         //退出有信
         function quitIm(){
         	var json = {
