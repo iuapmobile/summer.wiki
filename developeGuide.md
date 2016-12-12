@@ -21,3 +21,6 @@
 ### 5、支付
 ####[微信支付](https://github.com/iuapmobile/summer/wiki/wechat)
 ####[支付宝支付](https://github.com/iuapmobile/summer/wiki/Alipaychat)
+
+### 6、消息推送
+####[如何在app中集成消息推送](https://github.com/iuapmobile/summer/wiki/IM)
