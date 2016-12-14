@@ -45,4 +45,13 @@ private，文件放在app内部私有路径下
         "callback" : "downloadCallBack()"
      })
 
+     summer.download({
+        "url" : "http://xxx/xxx/xxx.png",
+        "locate" : "download/image",
+        saveType: "public"
+        "filename" : "newfile.png",
+        "override" : "true", 
+        "callback" : "downloadCallBack()"
+     })
+
 
