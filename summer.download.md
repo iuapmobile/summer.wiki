@@ -1,26 +1,40 @@
 # 下载文件
 
 ### 语法
-summer.download(json);
+summer.download({...});
 
 ### 参数
-
-#### json
-###### url:
+#### url:
 下载文件的url
 
-###### locate:
+#### locate:
 下载后文件存放的路径
 
-###### filename:
+#### saveType:
+可选参数，默认值为private, 下载后文件存放区域类型    
+public,android写入SDCard路径下，ios写入系统相册内                 
+private，文件放在app内部私有路径下        
+
+
+#### filename:
 下载后重命名的文件名
 
-###### override:
+#### override:
 下载后是否覆盖同名文件(true和false)
 
+#### callback:
+下载完成之后的回调函数    
+#####   回调参数ret对象
+    
+    {    
+        fileSize:0,                 //文件大小，数字类型    
+        percent:0,                  //下载进度（0-100），数字类型    
+        state:0,                    //下载状态（详见下载状态常量）    
+        savePath:''                 //存储路径（字符串类型）    
+    }    
+    
 
-###### callback:
-下载完成之后的回调函数
+
 
 ### 示例：
      summer.download({
