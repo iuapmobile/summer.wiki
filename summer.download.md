@@ -51,7 +51,13 @@ private，文件放在app内部私有路径下
         saveType: "public"
         "filename" : "newfile.png",
         "override" : "true", 
-        "callback" : "downloadCallBack()"
-     })
+        "callback" : function(ret){    
+            if(ret.state==0){    
+                //下载完毕     
+            }else if(ret.percent){     
+                //        
+            }    
+        }    
+     })    
 
 
