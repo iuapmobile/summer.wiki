@@ -80,3 +80,10 @@
             opinion : "同意!"    
         }    
     }    
+    
+###2、render UI
+根据数据结构render审批页面。    
+render的方式有很多种选择：    
+使用MVVM框架进行数据绑定    
+使用dot等模板引擎来render   
+自定义for方法来实现html的     
