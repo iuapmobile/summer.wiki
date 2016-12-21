@@ -32,7 +32,7 @@ errorFn是失败回调
 类型：boolean
 是否显示默认加载进度，true为显示，false不显示，默认为false
 #### successFn
-返回值是一个json，其格式如下：
+##### 返回值是一个json，其格式如下：
     {
         isfinish:false,//是否下载完成，true表示已经下载完成，false表示正在下载；
         percent："30"//已下载的百分比
