@@ -2,7 +2,7 @@
 
 ### 语法
     summer.upgrade(json, successFn, errorFn);
-    例如
+##### 例如
     summer.upgrade({
         url:"",
         version:{
