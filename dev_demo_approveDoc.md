@@ -42,7 +42,7 @@
                     fieldName : "人数", //描述    
                     fieldValue : "2"    
 		}]]    
-	}, {    
+        }, {    
             lineName : "表体2详情",    
             rows : [[{    
                 fieldName : "费用名称", //描述    
