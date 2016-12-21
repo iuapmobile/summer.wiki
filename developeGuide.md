@@ -24,3 +24,6 @@
 
 ### 6、消息推送
 ####[如何在app中集成消息推送](https://github.com/iuapmobile/summer/wiki/IM)
+
+###7、动态表单开发-动态审批单
+####[如何开发动态审批单](https://github.com/iuapmobile/summer/wiki/dev_demo_approveDoc)
