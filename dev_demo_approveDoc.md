@@ -7,8 +7,9 @@
         例如，使用dot等模板引擎时，可以直接根据该数据结构进行template的构建。      
     
 
-    审批单据数据结构（参考）如下：
-    
+审批单据数据结构（参考）如下：    
+      
+     
     {   
         header : [{    
             fieldName : "单据号",    
@@ -19,9 +20,9 @@
         }, {        
                 fieldName : "日期",    
                 fieldValue : "2016-08-21"    
-        }],    
-        lines : [{    
-            lineName : "表体1详情",    
+        }],          
+        lines : [{         
+            lineName : "表体1详情",       
                 rows : [[{    
                     fieldName : "费用名称", //描述    
                     fieldValue : "招待费"    
@@ -79,8 +80,8 @@
             value : "1",    
             opinion : "同意!"    
         }    
-    }    
-    
+    }       
+         
 ###2、render UI
 根据数据结构render审批页面。    
 render的方式有很多种选择：    
