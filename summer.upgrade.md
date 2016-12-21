@@ -1,38 +1,42 @@
-升级app
+应用内升级app
 
 ### 语法
-    summer.upgradeApp(json, successFn, errorFn);    
-    例如    
+    summer.upgrade(json, successFn, errorFn);
+    例如
     summer.upgrade({
-        url:""
-    },function(){
-    
-    },function(){
-    
+        url:"",
+        version:{
+        versionCode:'',
+        versionName:'',
+        },
+        showProgress:false
+    },function(res){
+
+    },function(err){
+
     })
 
-### 参数 
-json是该方法所需要的参数，核心参数为url    
-successFn是成功回调    
-errorFn是失败回调    
+### 参数
+json是该方法所需要的参数
+successFn是成功回调
+errorFn是失败回调
 
-其中json参数的内部字段含义如下     
+其中json参数的内部字段含义如下
 #### url：
-类型：字符串  
-要更新的app内的服务器端地址      
-##### 示例代码  
-    summer.upgrade({
-        url:""
-    },function(ret){
-        
-    },function(ret){
-        
-    })
+类型：string
+要更新的app内的服务器端地址
+#### version
+类型：json
+传给后台版本信息，为要更新的版本号和版本名称
+#### showProgress
+类型：boolean
+是否显示默认加载进度，true为显示，false不显示，默认为false
 #### successFn
-返回值是一个json，其格式如下：    
+返回值是一个json，其格式如下：
     {
-        state:"1",//下载的状态取值范围0 | 1，  0表示未下载完  1表示下载完成
-        savePath：''//下载app后的保存路径
+        isfinish:false,//是否下载完成，true表示已经下载完成，false表示正在下载；
+        percent："30"//已下载的百分比
+        fileSize："12986801" //已下载文件的大小，单位btye。
     }
 #### errorFn
     {
@@ -40,15 +44,24 @@ errorFn是失败回调
     }
 
 ### 示例代码
-    summer.upgrade({
-        url:""
-    },function(ret){
-        
-    },function(ret){
-        
-    })
-### 补充说明  
+     summer.upgrade({
+                    "url":"http://123.103.9.205:8090/mwap/"+jsonVersionInfoOfServer.download,
+                     showProgress:true,
+                      "version":{
+                            versionCode:jsonVersionInfoOfServer.versionCode,
+                            versionName:jsonVersionInfoOfServer.versionName
+                             }
+                      }, function(res){
+                             if(res.isfinish == true){
+                                summer.openWin({ //下载完成后重新打开页面，为已更新的新版本
+                                   url:'index.html',
+                                   isKeep:false
+                                 });
+                             }
+                         },function(){
+                             alert("app升级error");
+                         })
+### 补充说明
 
-该方法支持    
-iOS系统，Android系统  
- 
+该方法支持
+iOS系统，Android系统
