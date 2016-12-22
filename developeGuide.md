@@ -8,6 +8,7 @@
 ###3、页面交互
 ####[如何让app全屏显示](https://github.com/iuapmobile/summer/wiki/dev_fullscreen)
 ####[如何监听安卓返回键](https://github.com/iuapmobile/summer/wiki/dev_backbutton)
+####[正确区分window下和frame下滚动条的使用](https://github.com/iuapmobile/summer/wiki/dev_scroll)
 ####
 #### 
 ### 4、UI组件使用及开发
