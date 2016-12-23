@@ -12,4 +12,4 @@
         var qq=summer.setStorage('qq',123)
      }
     
-### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/xServiceTest/qCache)
+### [用例github下载地址](https://github.com/iuapmobile/summerTest/tree/master/summerTest/storage)
