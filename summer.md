@@ -114,7 +114,7 @@
 #### [download](https://github.com/iuapmobile/summer/wiki/summer.download)
 #### [openFile](https://github.com/iuapmobile/summer/wiki/summer.openFile)
 #### [getFileInfo](https://github.com/iuapmobile/summer/wiki/summer.getFileInfo)
-
+#### [openFileSelector](https://github.com/iuapmobile/summer/wiki/summer.openFileSelector)
 
 
 ## 消息事件
