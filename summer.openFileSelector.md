@@ -1,7 +1,7 @@
 打开系统文件服务（仅安卓支持）
 
 ### 语法
-summer.openFile(json);
+summer.openFileSelector(json);
 
 ### 参数
 
