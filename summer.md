@@ -90,6 +90,12 @@
 #### [readFile](https://github.com/iuapmobile/summer/wiki/summer.readFile)
 #### [writeFile](https://github.com/iuapmobile/summer/wiki/summer.writeFile)
 
+#### [setStorage](https://github.com/iuapmobile/summer/wiki/summer.setStorage)
+#### [getStorage](https://github.com/iuapmobile/summer/wiki/summer.getStorage)
+
+#### [setAppStorage](https://github.com/iuapmobile/summer/wiki/summer.setAppStorage)
+#### [getAppStorage](https://github.com/iuapmobile/summer/wiki/summer.getAppStorage)
+
 
 #### setPrefs
 #### getPrefs
