@@ -4,7 +4,7 @@
     summer.getStorage(key)；
 
 ### 参数：
-+ **key**：写入缓存的数据的键名；
++ **key**：缓存的数据的键名；
 
 ### 示例代码：
      function test(){
