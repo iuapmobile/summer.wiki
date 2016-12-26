@@ -1,4 +1,3 @@
-### [summerBridge定义](https://github.com/iuapmobile/summer/wiki/summerBridge)
 
 ###在线视频列表
 
