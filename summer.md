@@ -211,6 +211,8 @@
 #### [sendMsg](https://github.com/iuapmobile/summer/wiki/summer.sendMsg)    
 #### [sendMail](https://github.com/iuapmobile/summer/wiki/summer.sendMail)   
 
+## 扩展服务
+#### [callService](https://github.com/iuapmobile/summer/wiki/summer.callService)
 
 
 
