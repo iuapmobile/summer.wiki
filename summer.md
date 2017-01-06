@@ -75,8 +75,8 @@
 
 ## 网络通信
 #### [callAction](https://github.com/iuapmobile/summer/wiki/summer.callAction)
-#### [callAction](https://github.com/iuapmobile/summer/wiki/summer.readConfig)
-#### [callAction](https://github.com/iuapmobile/summer/wiki/summer.writeConfig)
+#### [readConfig](https://github.com/iuapmobile/summer/wiki/summer.readConfig)
+#### [writeConfig](https://github.com/iuapmobile/summer/wiki/summer.writeConfig)
 #### [get](https://github.com/iuapmobile/summer/wiki/summer.get)
 #### [post](https://github.com/iuapmobile/summer/wiki/summer.post)
 #### [ajax](https://github.com/iuapmobile/summer/wiki/summer.ajax)
