@@ -29,5 +29,5 @@
 ###7、动态表单开发-动态审批单
 ####[如何开发动态审批单](https://github.com/iuapmobile/summer/wiki/dev_demo_approveDoc)
 
-###8、WebApp开发
-####[如何开发webapp](https://github.com/iuapmobile/summer/wiki/dev_demo_webapp)
+###8、将iuapmobile工程发布成webapp
+####[将iuapmobile工程发布成webapp](https://github.com/iuapmobile/summer/wiki/dev_demo_webapp)
