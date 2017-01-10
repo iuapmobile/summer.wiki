@@ -6,7 +6,7 @@
 ####1、搭建本地服务器
 搭建Tomcat本地服务器
 ####2、项目的创建
-webapps文件下创建项目文件夹（以test项目为例），可以有多个项目文件，在studio中的native下找ios和android目录下的www目录中除去的plugins,cordova.js和cordova_plugins.js的所有文件复制到test文件中，如图。
+webapps文件下创建项目文件夹（以test项目为例），可以有多个项目文件，然后在studio中的native下找ios和android目录下的www目录中除去的plugins,cordova.js和cordova_plugins.js的所有文件复制到test文件中，如图。
 ![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110121045022.png)
 ####3、cordova目录结构创建
 为了能够跨平台操作，我们针对了ios和android引入了不同的cordova服务。按照开发规范，在项目中创建cordova的文件夹，并在cordova文件夹中建立ios和android文件夹。
