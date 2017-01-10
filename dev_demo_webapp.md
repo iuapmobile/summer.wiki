@@ -15,9 +15,9 @@
 在studio中的native下找ios和android目录下的www目录中的plugins,cordova.js和cordova_plugins.js复制到相应的ios和android文件夹下，如图。
 ![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110105530882.png)
 
-
-####4、最后要用平台工具打包，生成webapp，才能调取原生服务，如图。
-![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110092837913.png)
+####5、通过iuap工作平台生成webapp
+要用iuap工作平台工具打包，生成webapp，才能调取原生服务，如图。
+![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110111017991.png)
         
      
 
