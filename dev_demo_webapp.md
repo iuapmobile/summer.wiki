@@ -1,4 +1,4 @@
-##使用iuap开发平台生成webapp说明  
+##将iuapmobile工程发布成webapp  
 ###webapp介绍
 iuap mobile开发平台默认开发的是混合应用。同时也支持将工程发布成webApp。    
 什么是webapp？就是将移动项目中的html，js，css、图片等代码资源部署在服务器端，通过studio编译打包成一个app进行访问这些页面资源，而app本身内部是没有任何Html、js、css等资源，这种应用称之为webApp。       
