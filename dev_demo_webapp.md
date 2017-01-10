@@ -15,7 +15,7 @@ iuap mobile开发平台默认开发的是混合应用。同时也支持将工程
 ####第二步、项目服务器端部署
 #####（1）创建webApp项目文件夹
 webapps文件下创建项目文件夹（以test项目为例），可以有多个项目文件，然后在studio中的native下找ios和android目录下的www目录中除去的plugins,cordova.js和cordova_plugins.js的所有文件复制到test文件中，如图。
-![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110144114616.png)
+![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110104053679.png)
 #####（2）cordova服务处理
 为了能够跨平台操作，我们针对了ios和android引入了不同的cordova服务。按照开发规范，在项目中创建cordova的文件夹，并在cordova文件夹中建立ios和android文件夹。
 ![](http://123.103.9.204:8081/portal/upload/doc/20170110/20170110104053679.png)
