@@ -1,6 +1,6 @@
   UM对象提供了常用UI组件，不涉及任何原生服务的调用。       
 
-### 1.警告框
+### alert
 ##### 使用方法：
 ###### UM.alert(option)；
 ###### 示例代码：
@@ -13,7 +13,7 @@
            }
        });
 title与text均可为警示内容，两者最少出现一个值。
-### 2.确认对话框：
+### confirm
 ##### 使用方法：
 ###### UM.confirm(option);
 ###### 示例代码：
@@ -29,7 +29,7 @@ title与text均可为警示内容，两者最少出现一个值。
               $this.css('backgroundColor', '#007aff');
           }
      });
-### 3.输入对话框：
+### prompt
 ##### 使用方法：
 ###### UM.prompt(option);
 ###### 示例代码：
@@ -44,7 +44,7 @@ title与text均可为警示内容，两者最少出现一个值。
             alert(data);
          }
      })
-### 4.登录框：
+### login
 ##### 使用方法：
 ###### UM.login(option);
 ###### 示例代码：
@@ -59,7 +59,7 @@ title与text均可为警示内容，两者最少出现一个值。
                 $this.parent().next().children('.form-control').val('未登录');
             }
        });
-### 5.提示框：
+### toast
 ##### 使用方法：
 ###### UM.toast(option);
 ###### 示例代码：
@@ -69,7 +69,7 @@ title与text均可为警示内容，两者最少出现一个值。
            duration: 3000
        });
 提示框的参数比较特殊，需要传入持续时间参数duration，不传值默认为2秒。
-### 6.显示loadingBar：
+### showLoadingBar
 ##### 使用方法：
 ###### UM.showLoadingBar(option);
 ###### 示例代码：
@@ -81,9 +81,9 @@ title与text均可为警示内容，两者最少出现一个值。
 + **text**  提示内容，默认值“正在加载”；
 + **icons** 提示图标，设置不同的图标，可定制统一加载样式，默认值“ti-reload”；
 
-### 7.隐藏loadingBar：
+### hideLoadingBar
 ##### 使用方法：
-###### UM.showLoadingBar();
+###### UM.hideLoadingBarr();
 ###### 示例代码：
        UM.hideLoadingBar();
 隐藏loadingBar不需要传递参数，当代码执行到特定位置时，使用该方法可隐藏loadingBar。
