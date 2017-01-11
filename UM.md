@@ -1,11 +1,5 @@
   UM对象提供了常用UI组件，不涉及任何原生服务的调用。       
-###### alert
-###### confirm
-###### prompt
-###### login
-###### toast
-######showLoadingBar
-######hideLoadingBar
+
 ##### 使用方法：
 ###### UM.alert(option)；
 ###### 示例代码：
