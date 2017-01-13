@@ -111,23 +111,18 @@ openFrame({params})
                     bottom、left、width、height    
                     bottom、right、width、height    
        
-#### showProgress：
-类型：布尔  
-默认值：false  
-描述：（可选项）是否显示等待框，此参数即将废弃，使用 progress 参数代替。若传了 progress 参数，此参数将忽略  
-
-#### progress：
-类型：JSON 对象    
-默认值：无    
-描述：（可选项）页面加载进度配置信息，若不传则无加载进度效果   
-内部字段：  
-    
-        {    
-            type:"",                //加载进度效果类型，默认值为default，取值范围为default|page，default等同showProgress参数效果；为page时，进度效果为仿浏览器类型，固定在页面的顶部    
-            title:"",               //type为default时显示的加载框标题    
-            text:"",                //type为default时显示的加载框内容    
-            color:""                //type为page时进度条的颜色，默认值为#45C01A，支持#FFFFFF格式    
-        }     
+#### progress
+类型：JSON 对象  
+默认值：无  
+描述：（可选项）页面加载进度配置信息，若不传则无加载进度效果  
+内部字段：     
+   
+    {    
+        type:"",                //加载进度效果类型，默认值为 default，取值范围为 default|page，default 等同于 showProgress 参数效果；为 page 时，进度效果为仿浏览器类型，固定在页面的顶部    
+        title:"",               //type 为 default 时显示的加载框标题    
+        text:"",                //type 为 default 时显示的加载框内容    
+        color:""                //type 为 page 时进度条的颜色，默认值为 #45C01A，支持#FFFFFF    
+    }       
     
 #### reload：
 类型：布尔   
