@@ -169,19 +169,19 @@ iOS系统，Android系统（flip，ripple，curl，un_curl，suck，cube 类型�
 可用性    
 iOS系统，Android系统（仅限于from_right，from_left）    
         
-
-#### progress：(暂不支持)
+#### progress
 类型：JSON 对象  
 默认值：无  
 描述：（可选项）页面加载进度配置信息，若不传则无加载进度效果  
-内部字段：    
-    {
-        type:"",                //加载进度效果类型，默认值为 default，取值范围为 default|page，default 等同于 showProgress 参数效果；为 page 时，进度效果为仿浏览器类型，固定在页面的顶部
-        title:"",               //type 为 default 时显示的加载框标题
-        text:"",                //type 为 default 时显示的加载框内容
-        color:""                //type 为 page 时进度条的颜色，默认值为 #45C01A，支持#FFF，#FFFFFF, rgb(255,255,255), rgba(255,255,255,1.0)等格式
-    }  
-
+内部字段：     
+   
+    {    
+        type:"",                //加载进度效果类型，默认值为 default，取值范围为 default|page，default 等同于 showProgress 参数效果；为 page 时，进度效果为仿浏览器类型，固定在页面的顶部    
+        title:"",               //type 为 default 时显示的加载框标题    
+        text:"",                //type 为 default 时显示的加载框内容    
+        color:""                //type 为 page 时进度条的颜色，默认值为 #45C01A，支持#FFFFFF    
+    }       
+    
 #### delay：(暂不支持)
 类型：数字  
 默认值：0  
@@ -198,7 +198,7 @@ iOS系统，Android系统（仅限于from_right，from_left）
 ### 示例代码  
     summer.openWin({
         id: 'page1',
-        url: 'html/page1.html',
+        url: 'html/page1.html', 
         pageParam: {
             name: 'test'
         }
