@@ -10,3 +10,4 @@
 ###API重大调整
 1. dsl中的$ctx在summer中不存在了，取而代之的是MVVM框中的Model，因此在summer中所有涉及$ctx的地方均无法使用。    
 1. callback中使用$ctx的地方，summer中均可以通过args对象的不同键值来获取
+1. 其他个别 API，具体参考兼容API文档
