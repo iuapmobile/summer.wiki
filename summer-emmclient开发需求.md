@@ -1,5 +1,5 @@
 
-说明，原本的openWebApp（{appid}）换成openWin    
+说明，原本的openWebApp（{appid}）换成openWin，目的壳自动打开 换成 js自行打开    
 
 
 
