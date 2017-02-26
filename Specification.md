@@ -7,3 +7,5 @@
 ###[iuapmobile SPA方案](https://github.com/iuapmobile/summer/wiki/design_SPA)
 
 ###[summer api 定义](https://github.com/iuapmobile/summer/wiki/design_summerapi)
+
+###[summer emm client 开发需求](https://github.com/iuapmobile/summer/wiki/design_summer_emmclient)
