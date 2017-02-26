@@ -3,22 +3,22 @@
 
 
 
-### 页面容器 2类     
-*（1）首页主容器 由一个固定tabbar和N个tabPage组成    
+### 1、页面容器 2类     
+1. （1）首页主容器 由一个固定tabbar和N个tabPage组成    
         tabbar提供背景（颜色或图片）、高度、由几个tabbarItem组成的定制能力    
         每一个tabbarItem可提供url、onclick能力      
-*（2）navigator页面容器    
+1. （2）navigator页面容器    
         可定制左边子元素是icon、icon+text、text，每一个子元素的url或onclick    
         可定制右边有几个子元素组成，默认一个，每个子元素是icon还是text，每一个子元素的url或onclick    
 
-*（3）打开页面容器建议使用openWin，与原来openWin api保持一致，通过参数type来表达页面容器的类型    
+1. （3）打开页面容器建议使用openWin，与原来openWin api保持一致，通过参数type来表达页面容器的类型    
     
 
-### 提供可用于项目构建的studio工程
+### 2、提供可用于项目构建的studio工程
       最好以git的形式提供，方便提交更新    
 
 
-下周二培训，开发    
+_下周二培训，开发 _   
 
 ### 3、MAM API
 #### 3.1注册emm
@@ -63,11 +63,11 @@
             finished: function(){.....}
         })
 
-3.7 如何删除子app
+### 3.7 如何删除子app
         removeWebApp({
             appid:’xxxx'
         })
 
- 下周二（2.28日完成）完成开发
+ _下周二（2.28日完成）完成开发_
 
 
