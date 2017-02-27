@@ -1,11 +1,11 @@
 ###
 显示顶部下拉刷新组件，页面必须设置为弹动。    
     
-### 语法　
+### 1、语法　
     
     summer.setRefreshHeaderInfo({params}, callback(ret))    
         
-### params
+### 2、params
 
 #### autoRefresh：(重要)
 * 类型：布尔   
@@ -65,7 +65,7 @@
 ##### ret：
 描述：处于下拉刷新状态的回调
 
-### 示例代码
+### 3、示例代码
     
     summer.setRefreshHeaderInfo({    
         visible: true,    
@@ -81,11 +81,11 @@
     
     });
     
-### 补充说明
+### 4、补充说明
 
 下拉刷新
 
-#### 可用性
+#### 5、可用性
 
 iOS系统，Android系统
 
