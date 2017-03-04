@@ -214,8 +214,8 @@
 #### [sendMail](https://github.com/iuapmobile/summer/wiki/summer.sendMail)   
 
 #### -------------------- sensor
-#### [callPhone](https://github.com/iuapmobile/summer/wiki/summer.listenGravitySensor)   
-#### [callPhone](https://github.com/iuapmobile/summer/wiki/summer.closeGravitySensor)   
+#### [listenGravitySensor](https://github.com/iuapmobile/summer/wiki/summer.listenGravitySensor)   
+#### [closeGravitySensor](https://github.com/iuapmobile/summer/wiki/summer.closeGravitySensor)   
 ## 扩展服务
 #### [callService](https://github.com/iuapmobile/summer/wiki/summer.callService)
 
