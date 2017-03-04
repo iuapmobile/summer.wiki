@@ -1,5 +1,5 @@
-## summer.sendMsg()
-##### 发短信服务，支持群发短信
+## summer.listenGravitySensor()
+##### 摇一摇，触发重力感应器
 ### 语法：
     summer.listentGravitySensor({
         callback: "mycallback()"//摇动响应后执行的callback 
