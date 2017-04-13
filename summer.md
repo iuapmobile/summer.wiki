@@ -1,7 +1,7 @@
 ## 窗口系统
 #### -------------------- win
 #### [openWin](https://github.com/iuapmobile/summer/wiki/summer.openWin)
-####[closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
+#### [closeWin](https://github.com/iuapmobile/summer/wiki/summer.closeWin)
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
 #### [setWinAttr(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
 #### [popupKeyboard](https://github.com/iuapmobile/summer/wiki/summer.popupKeyboard)
