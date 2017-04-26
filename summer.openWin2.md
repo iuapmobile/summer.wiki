@@ -43,44 +43,44 @@
        header+content+footer，其中content是一个frameGroup
     
         var frames = [{    
-            id: "header",    
-            url: "1.html",    
-            position: {    
-                top: 0,    
-                height: 44,    
-                left: 0,    
-                right: 0,    
-            }                    
-         }, {    
-            id: "content",    
-            type: "tabs"
-            position: {    
-                top: 44,    
-                bottom: 49,                            
-                left: 0,    
-                right: 0,    
-            },          
-            index: 0,//指定显示哪一个frames中的哪一个（索引）    
-            frames: [{    
-                id: 'content_frame0',    
-                url: 'frame0.html'    
-            }, {    
-                id: 'content_frame1',    
-                url: 'frame1.html'        
-            }, {    
-                id: 'content_frame2',    
-                url: 'frame2.html',       
-            }]      
-         }, {    
-            id: "footer",    
-            url: "3.html",    
-            position: {    
-                bottom: 0,    
-                height: 49,    
-                left: 0,    
-                right: 0,    
-            }    
-        }]    
+        "id": "header",    
+        "url": "1.html",   
+        "position": {    
+            "top": 0,    
+            "height": 44,    
+            "left": 0,    
+            "right": 0      
+        }                    
+     }, {    
+        "id": "content",    
+        "type": "tabs",
+        "position": {    
+            "top": 44,    
+            "bottom": 49,                            
+            "left": 0,    
+            "right": 0    
+        },          
+        "index": 0,    
+        "frames": [{    
+            "id": "content_frame0",    
+            "url": "frame0.html"    
+        }, {    
+            "id": "content_frame1",    
+            "url": "frame1.html"        
+        }, {    
+            "id": "content_frame2",    
+           "url": "frame2.html"      
+        }]      
+     }, {    
+        "id": "footer",    
+        "url": "3.html",    
+        "position": {    
+            "bottom": 0,    
+            "height": 49,    
+            "left": 0,    
+            "right": 0   
+        }    
+    }]     
      
     summer.openWin({
         id: "theCollection",
