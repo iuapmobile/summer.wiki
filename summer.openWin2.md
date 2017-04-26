@@ -1,9 +1,10 @@
-    打开一个包含header+content+footer的window
+打开一个包含header+content+footer的window
 ### API
-      
+    summer.openWin({...})
+### 示例代码
+       
     
-    var frames = [    
-        {    
+    var frames = [{    
             id: "header",    
             url: "1.html",    
             position: {    
@@ -12,8 +13,7 @@
                 left: 0,    
                 right: 0,    
             }                    
-        },     
-        {    
+     }, {    
             id: "content",    
             url: "2.html",    
             position: {    
@@ -22,8 +22,7 @@
                 left: 0,    
                 right: 0,    
             }    
-        },    
-        {    
+     }, {    
             id: "footer",    
             url: "3.html",    
             position: {    
@@ -32,8 +31,7 @@
                 left: 0,    
                 right: 0,    
             }    
-        }    
-    ]    
+    }]    
      
     summer.openWin({
         id: "theCollection",
