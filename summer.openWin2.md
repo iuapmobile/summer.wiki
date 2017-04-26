@@ -42,7 +42,7 @@
 ### 示例代码2
        header+content+footer，其中content是一个frameGroup
     
-        var frames = [{    
+    var frames = [{    
         "id": "header",    
         "url": "1.html",   
         "position": {    
@@ -70,8 +70,9 @@
         }, {    
             "id": "content_frame2",    
            "url": "frame2.html"      
-        }]      
-     }, {    
+        }],    
+        "callback": function(ret){var curIndex = ret.index; var oldIndex = ret.prevIndex; var fId = ret.frameId}  
+    }, {    
         "id": "footer",    
         "url": "3.html",    
         "position": {    
