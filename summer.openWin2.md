@@ -71,7 +71,11 @@
             "id": "content_frame2",    
            "url": "frame2.html"      
         }],    
-        "callback": function(ret){var curIndex = ret.index; var oldIndex = ret.prevIndex; var fId = ret.frameId}  
+        "callback": function(ret){    
+            var curIndex = ret.index;     
+            var oldIndex = ret.prevIndex;     
+            var fId = ret.frameId;    
+        }  
     }, {    
         "id": "footer",    
         "url": "3.html",    
