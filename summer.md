@@ -5,6 +5,7 @@
 #### [closeToWin](https://github.com/iuapmobile/summer/wiki/summer.closeToWin)
 #### [setWinAttr(暂不支持)](https://github.com/iuapmobile/summer/wiki/summer.setWinAttr)
 #### [popupKeyboard](https://github.com/iuapmobile/summer/wiki/summer.popupKeyboard)
+#### [openWin定制](https://github.com/iuapmobile/summer/wiki/summer.openWin2)
 #### -------------------- frame
 #### [openFrame](https://github.com/iuapmobile/summer/wiki/summer.openFrame)
 #### [closeFrame](https://github.com/iuapmobile/summer/wiki/summer.closeFrame)
