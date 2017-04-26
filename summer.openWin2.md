@@ -1,17 +1,14 @@
 打开一个包含header+content+footer的window
-### API
+### openWin
     summer.openWin({...})
-### 示例代码1
-       header+content+footer的方案：
-    
-    var frames =    
-     
+#### 示例代码1
+    1. header+content+footer的方案：将header和footer合起来使用一个全屏的frame实现，以减少webview的数量
     summer.openWin({
-        id: "theCollection",
+        id: "win0",
         type: "frames",
         frames: [{    
-            id: "win0",    
-            url: "win0.html",    
+            id: "frame0",    
+            url: "frame0.html",    
             position: {    
                 top: 0,    
                 bottom: 0,    
@@ -19,8 +16,8 @@
                 right: 0,    
             }                    
         },{    
-            id: "frame0",    
-            url: "frame0.html",    
+            id: "frame1",    
+            url: "frame1.html",    
             position: {    
             top: 44,    
             bottom: 49,                            
@@ -28,9 +25,16 @@
             right: 0,    
         }]
     });
+     
+    还可以再运行态，设置当前win的frames中的frame隐藏/显示等 
+    //设置当前win上的frame1隐藏   
+    summmer.setFrameAttr({    
+        "id" : "frame1",    
+        "hide" : true
+    })    
 
 ### 示例代码2
-       header+content+footer的方案：
+       header+content+footer的方案：将header和footer各用一个指定位置的frame里，以减少webview的数量
     
     var frames = [{    
             id: "header",    
@@ -62,10 +66,16 @@
     }]    
      
     summer.openWin({
-        id: "theCollection",
-        type: "collection",
+        id: "win0",
+        type: "frameGroup",
         frames: frames,
-    });
+    });    
+    还可以再运行态，设置当前win的frames中的frame隐藏/显示等 
+    //设置当前win上的frame1隐藏   
+    summmer.setFrameAttr({    
+        "id" : "frame1",    
+        "hide" : true
+    })    
     
 ### 示例代码3
        header+content+footer，其中content是一个frameGroup
@@ -122,7 +132,7 @@
     });
 
 ### 示例代码4
-       header+content+footer，其中content是一个frameGroup
+    1. header+content+footer，其中content是一个frameGroup
     
     var frames = [{    
         "id": "frame0",    
