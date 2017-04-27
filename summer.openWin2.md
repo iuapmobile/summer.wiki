@@ -2,7 +2,8 @@
 ### openWin
     summer.openWin({...})
 #### 示例代码1
-    1. header+content+footer的方案：将header和footer合起来使用一个全屏的frame实现，以减少webview的数量
+    1. header+content+footer的方案：    
+        开发者实现：将header和footer合起来使用一个全屏的frame实现，以减少webview的数量    
     summer.openWin({
         id: "win0",
         type: "frames",
@@ -34,7 +35,8 @@
     })    
 
 ### 示例代码2
-       header+content+footer的方案：将header和footer各用一个指定位置的frame里，以减少webview的数量
+       header+content+footer的方案：    
+       开发者将header和footer各用一个指定位置的frame里，将header和footer内容隔离    
     
     var frames = [{    
             id: "header",    
