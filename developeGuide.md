@@ -32,5 +32,5 @@
 ### 8、webapp
 #### [将iuapmobile工程发布成webapp](https://github.com/iuapmobile/summer/wiki/dev_demo_webapp)
 
-### 9、app整体升级
+### 9、app升级
 #### [应用外升级](https://github.com/iuapmobile/summer/wiki/dev_appUpgrade)
