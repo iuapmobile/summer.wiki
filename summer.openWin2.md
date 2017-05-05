@@ -90,8 +90,9 @@
         "hide" : true
     })    
     
-#### header+content+footer，其中content是一个frameGroup（tab容器）    
-    
+#### header+content+footer，其中content是一个frameGroup（tab容器）  
+     frame可以有type属性frameGroup
+     
     var frames = [{    
         "id": "header",    
         "url": "1.html",   
@@ -140,6 +141,6 @@
     summer.openWin({
         id: "win0",    
         type: "frames",    
-        frames: frames,    
+        frames: frames        
     });    
     
