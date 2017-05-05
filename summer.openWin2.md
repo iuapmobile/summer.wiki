@@ -1,6 +1,12 @@
 打开一个包含header+content+footer的window
 ### openWin
-    summer.openWin({...})
+    summer.openWin({...})    
+    summer.openWin({
+        id:"",    
+        url:"",//可有，可无
+        type:"frames",    
+        frames:[{},{},{}]        
+    })    
 #### header+content+footer
     （1）实现方案1：            
         不指定win的url，通过2个frame定位来达到三段式效果，    
