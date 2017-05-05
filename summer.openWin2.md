@@ -1,5 +1,5 @@
-打开一个包含header+content+footer的window
-### openWin
+打开一个原生定制化的window容器（header+content+footer）
+#### 语法
     summer.openWin({...})    
     summer.openWin({
         id:"",    
