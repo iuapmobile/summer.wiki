@@ -15,7 +15,7 @@
     
     summer.openWin({
         id: "win0",
-        type: "frames",
+        type: "frames",//指定win的类型        
         frames: [{    
             id: "frame0",    
             url: "frame0.html",    
@@ -80,7 +80,7 @@
      
     summer.openWin({
         id: "win0",
-        type: "frameGroup",
+        type: "frames",//指定win的类型     
         frames: frames,
     });    
     还可以再运行态，设置当前win的frames中的frame隐藏/显示等 
@@ -139,6 +139,6 @@
      
     summer.openWin({
         id: "theCollection",
-        type: "collection",
+        type: "frames",
         frames: frames,
     });
