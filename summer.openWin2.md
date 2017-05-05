@@ -1,4 +1,6 @@
 打开一个原生定制化的window容器（header+content+footer）
+window可以有type属性，取值 frames，表示这是一个包含多个frame的win容器    
+frame可以有type属性，取值 frameGroup，表示这是一个包含多个frame的组（这些frame是tabPage形式，同时只能显示一个）    
 #### 语法：
     summer.openWin({...})    
     summer.openWin({
