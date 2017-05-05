@@ -1,5 +1,5 @@
 打开一个原生定制化的window容器（header+content+footer）
-#### 语法
+#### 语法：
     summer.openWin({...})    
     summer.openWin({
         id:"",    
@@ -7,7 +7,7 @@
         type:"frames",    
         frames:[{},{},{}]        
     })    
-#### header+content+footer
+#### header+content+footer：
     （1）实现方案1：            
         不指定win的url，通过2个frame定位来达到三段式效果，    
         一个全屏的frame，一个content的frame，header和footer属于全屏frame的一部分，
@@ -43,6 +43,8 @@
         "hide" : true
     })    
 
+    
+     
     （2）实现方案2：            
         不指定win的url，通过3个frame定位来达到上、中、下三段式效果，    
         理由：header和footer内容隔离，可以各自控制自己逻辑、被复用                 
@@ -101,7 +103,7 @@
         }                    
      }, {    
         "id": "content",    
-        "type": "frameGroup",
+        "type": "frameGroup",//指定一个frame是一个Group        
         "position": {    
             "top": 44,    
             "bottom": 49,                            
