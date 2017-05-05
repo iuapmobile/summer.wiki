@@ -138,7 +138,8 @@
     }]     
      
     summer.openWin({
-        id: "theCollection",
-        type: "frames",
-        frames: frames,
-    });
+        id: "win0",    
+        type: "frames",    
+        frames: frames,    
+    });    
+    
