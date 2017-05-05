@@ -1,11 +1,12 @@
 打开一个包含header+content+footer的window
 ### openWin
     summer.openWin({...})
-#### 示例代码1
-    1. header+content+footer的方案：    
-    开发者实现：将header和footer合起来使用一个全屏的frame实现，以减少webview的数量   
-     
-     
+#### header+content+footer
+    （1）实现方案1：            
+        不指定win的url，通过2个frame定位来达到三段式效果，    
+        一个全屏的frame，一个content的frame，header和footer属于全屏frame的一部分，
+        理由：header和footer合并，减少一个webview的数量   
+    
     summer.openWin({
         id: "win0",
         type: "frames",
@@ -36,13 +37,13 @@
         "hide" : true
     })    
 
-### 示例代码2
-       header+content+footer的方案：    
-       开发者将header和footer各用一个指定位置的frame里，将header和footer内容隔离    
+    （2）实现方案2：            
+        不指定win的url，通过3个frame定位来达到上、中、下三段式效果，    
+        理由：header和footer内容隔离，可以各自控制自己逻辑、被复用                 
     
     var frames = [{    
-            id: "header",    
-            url: "1.html",    
+            id: "frame1",    
+            url: "x1.html",//header    
             position: {    
                 top: 0,    
                 height: 44,    
@@ -50,8 +51,8 @@
                 right: 0,    
             }                    
      }, {    
-            id: "content",    
-            url: "2.html",    
+            id: "frame2",//content    
+            url: "x2.html",    
             position: {    
                 top: 44,    
                 bottom: 49,                            
@@ -59,8 +60,8 @@
                 right: 0,    
             }    
      }, {    
-            id: "footer",    
-            url: "3.html",    
+            id: "frame2",//footer        
+            url: "x3.html",    
             position: {    
                 bottom: 0,    
                 height: 49,    
@@ -81,8 +82,7 @@
         "hide" : true
     })    
     
-### 示例代码3
-       header+content+footer，其中content是一个frameGroup
+#### header+content+footer，其中content是一个frameGroup（tab容器）    
     
     var frames = [{    
         "id": "header",    
@@ -132,50 +132,5 @@
     summer.openWin({
         id: "theCollection",
         type: "collection",
-        frames: frames,
-    });
-
-### 示例代码4
-    1. header+content+footer，其中content是一个frameGroup
-    
-    var frames = [{    
-        "id": "frame0",    
-        "url": "1.html",   
-        "position": {    
-            "top": 0,    
-            "height": 0,    
-            "left": 0,    
-            "right": 0      
-        }                    
-     }, {    
-        "id": "content_frame",    
-        "type": "tabs",
-        "position": {    
-            "top": 44,    
-            "bottom": 49,                            
-            "left": 0,    
-            "right": 0    
-        },          
-        "index": 0,    
-        "frames": [{    
-            "id": "content_frame0",    
-            "url": "frame0.html"    
-        }, {    
-            "id": "content_frame1",    
-            "url": "frame1.html"        
-        }, {    
-            "id": "content_frame2",    
-           "url": "frame2.html"      
-        }],    
-        "callback": function(ret){    
-            var curIndex = ret.index;     
-            var oldIndex = ret.prevIndex;     
-            var fId = ret.frameId;    
-        }  
-    }];     
-     
-    summer.openWin({
-        id: "win0",
-        type: "frames",
         frames: frames,
     });
