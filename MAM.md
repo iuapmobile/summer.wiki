@@ -160,5 +160,7 @@
         }, "success()", "error()")
 + appid:要删除应用的id值
 
-
+##### 8.退出登录MAM
+    emm.logout({
+      }, "success()", "error()")
 
