@@ -34,3 +34,5 @@
 
 ### 9、app升级
 #### [应用外升级](https://github.com/iuapmobile/summer/wiki/dev_appUpgrade)
+### 10、应用中集成MAM
+#### [如何在应用中集成MAM](https://github.com/iuapmobile/summer/wiki/MAM/api)
