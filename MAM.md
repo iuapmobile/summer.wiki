@@ -1,0 +1,166 @@
+### 调用MAM功能接口梳理
+#### 1、设置MAM服务的配置信息
+     emm.writeConfig({
+         "host" : "10.2.112.58", //设置EMM的IP地址
+         "port" : "8080" //设置EMM的端口
+     })
+##### 参数说明：
+ + host: MAM的IP地址;
+ + port:MAM的端口号；
+
+#### 2、在EMM上注册设备
+         emm.registerDevice({
+                "username": "ios", //用户名
+                "password": "admin123", //密码
+                "companyId": "youyuncai",
+            }, "registerS()", "registerE()")
+##### 参数说明
+ + username:用户名，
+ + password:用户密码，
+ + companyId:用户的租户id值，
+ + registerS():注册成功的回调，
+ + registerE():注册失败的回调
+
+#### 3、获取应用列表
+根据业务需求，获取应用列表分为四类:
+##### 3.1 获取系统app列表
+    emm.getSystemApps({
+         "deviceid": "",
+         "os": "",
+         "userid": ""
+         },
+         "success()","error()"
+   })
+##### 传递参数说明：
++ deviceid：设备id值，
++ os：系统类型android或者ios，
++ userid：用户id
+##### 返回参数说明
+      "{
+          "tp": "none",
+          "data": {
+              "appdata": [
+                  {
+                      "appgroupid": "35011ba5-d0ee-44de-be62-6c9dda6ddfa2",
+                        "appgroupname": "员工生活"
+                      "apps": [
+                          {
+                              "downloadURL": "",
+                              "appname": "HR日历",
+                              "appid": "office-guide1",
+                              "iconURL": "https://172.20.7.98:8080/mobem/img/icon/web2017042701324360.png",
+                              "version": "1.0"，
+                               appdetail: "null",
+                               installed: true,
+                               isupdate: "true",
+                               lastversion: "",
+                          }
+                      ],
+                  }
+              ],
+              "code": "1",
+              "msg": "数据查询成功"
+          }
+      }"
++ tp：是否加密，
++ data：接口返回的数据，
++ appdata:app信息列表信息，是一数组格式包含不同的系统应用的分类，
++ appgroupid：应用分类id值，
++ appgroupname：应用分类名称，
++ apps：数组，对用分类下app应用的具体信息，
++ appname:app名称，
++ appid：app的id值，
++ downloadURL：应用下载地址，
++ iconURL: 应用图标地址,
++ appdetail:应用详情描述，
++ installed：应用是否已安装，true表示已经安装，false表示未安装，
++ isupdate：应用是否需要更新，'true'表示需要更新，'false'表示不需要更新
++ version：当前应用版本信息，
++ lastversion：最新版本信息；
+
+##### 3.2 获取用户常用app列表
+     emm.getUserCommonApps({
+                  "deviceid": "",
+                  "os": "",
+                  "userid": "",
+                  "categoryname":''
+                  },
+                  "success()","error()")
+
+##### 传递参数说明补充：
++ categoryname:应用分类名称，
+
+##### 返回的参数与3.1相同，部分参数补充说明：
++ appdata：json对象，不在是数组;
++ installed：值为true
+
+##### 3.3 获取工作台特色应用列表
+     emm.getRecommendedApps({
+                      "deviceid": "",
+                      "os": "",
+                      "userid": "",
+                      "categoryname":''
+                      },
+                      "success()","error()")
+用法和3.2相同；
+##### 3.4 同步用户常用应用列表
+     emm.updateUserApps({
+     "apps": [
+         {
+             "appid": "test00",
+             "soft": "0"
+         },
+         {
+             "appid": "test01",
+             "soft": "1"
+         }
+     ],
+     "userid": "z",
+     "deviceid": "D8YDU15A31007455868753026659488",
+     "categoryname": "常用应用"
+     },
+     "success()","error()"
+
+     )
+##### 传递参数说明：
++ userid：用户id值，
++ deviceid：设备id值，
++ categoryname：应用分类名称，
++ apps：传入应用的集合，包含用户常用应用列表的每一个应用
++ appid：应用的id值，
++ soft：应用的索引值，
++ success：成功的回调，
++ error：失败的回调
+
+#### 4.安装应用
+     emm.installWebApp({
+         "appid": ""
+     }, "success()", "error()")
+##### 参数说明
++ appid:需要下载安装的应用的id值，
++ success:安装成功的回调，
++ error：安装失败的回调
+安装完成后，应用的installed的属性值应该为true
+
+#### 5.应用需要升级是否还需要添加接口
+    emm.upgradeWebApp({
+    "appid":'',
+    },"success()","error()")
+
+#### 6.打开应用
+     emm.openWebApp({
+            "appid": appid,
+            "params": {}
+        }, "success()", "error()")
+##### 参数说明
++ appid：应用的id值，
++ params：打开应用传递的参数
+
+##### 7.移除应用
+    emm.removeWebApp({
+            "appid": ''
+        }, "success()", "error()")
++ appid:要删除应用的id值
+
+
+
