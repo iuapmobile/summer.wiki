@@ -15,9 +15,9 @@
                 "companyId": "",
             }, "registerS()", "registerE()")
 ##### 参数说明
- + username:用户名，
- + password:用户密码，
- + companyId:用户的租户id值，
+ + username:用户名，用户登录app的账号;
+ + password:用户密码，用户登录app的密码;
+ + companyId:用户的租户id值，登录app成功返回后的租户id值;
  + registerS():注册成功的回调，
  + registerE():注册失败的回调
 
@@ -25,18 +25,14 @@
 根据业务需求，获取应用列表分为四类:
 ##### 3.1 获取系统app列表
     emm.getSystemApps({
-         //"deviceid": "",
-         //"os": "",
          "userid": ""，
          "companyId":""
          },
          "success()","error()"
        })
 ##### 传递参数说明：
-+ deviceid：设备id值，**原生需要添加的参数**
-+ os：系统类型android或者ios，**原生需要添加的参数**
-+ userid：用户id,
-+ companyId:用户的租户id值，**需要新添加的参数**
++ userid：用户id,登录app成功后返回的userid值,
++ companyId:用户的租户id值
 ##### 返回参数说明
       "{
           "tp": "none",
@@ -82,25 +78,22 @@
 
 ##### 3.2 获取用户常用app列表
      emm.getUserCommonApps({
-                  //"deviceid": "",
-                  //"os": "",
                   "userid": "",
                   "companyId":"",
-                  ???"categoryname":''
+                  "categoryname":''
                   },
                   "success()","error()")
 
 ##### 传递参数说明补充：
-+ categoryname:应用分类名称，**该参数的作用待确定**
-+ companyId：用户的租户id值，**该参数需要添加**
++ categoryname:应用分类名称，例如："我的应用";
++ userid:用户的id值;
++ companyId：用户的租户id值
 ##### 返回的参数与3.1相同，部分参数补充说明：
 + appdata：json对象，不再是数组;
 + installed：值为true
 
 ##### 3.3 获取工作台推荐应用列表
      emm.getRecommendedApps({
-                      //"deviceid": "",
-                      //"os": "",
                       "userid": "",
                       "companyId":"",
                       "categoryname":''
@@ -121,7 +114,6 @@
      ],
      "userid": "z",
      "companyId":"",
-     //"deviceid": "D8YDU15A31007455868753026659488",
      "categoryname": "常用应用"
      },
      "success()","error()"
@@ -143,9 +135,9 @@
          "appid": ""
      }, "success()", "error()")
 ##### 参数说明
-+ appid:需要下载安装的应用的id值，
-+ success:安装成功的回调，**为持续的回调函数**
-+ error：安装失败的回调
++ appid:需要下载安装的应用的id值;
++ success:安装成功的回调，**为持续的回调函数**;
++ error：安装失败的回调;
 安装完成后，应用的installed的属性值应该为true
 
 #### 5.应用需要升级是否还需要添加接口
@@ -160,7 +152,7 @@
         }, "success()", "error()")
 ##### 参数说明
 + appid：应用的id值，
-+ params：打开应用传递的参数，**该参数参照openWin()中参数**的传递(包含，params和animate等);
++ params：打开应用传递的参数，**该参数参照openWin()中参数**的传递(包含，pageParams和animate等);
 
 ##### 7.移除应用
     emm.removeWebApp({
