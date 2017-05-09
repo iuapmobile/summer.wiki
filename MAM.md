@@ -30,7 +30,7 @@
          "userid": ""
          },
          "success()","error()"
-   })
+       })
 ##### 传递参数说明：
 + deviceid：设备id值，
 + os：系统类型android或者ios，
@@ -64,7 +64,7 @@
       }"
 + tp：是否加密，
 + data：接口返回的数据，
-+ appdata:app信息列表信息，是一数组格式包含不同的系统应用的分类，
++ appdata:app信息列表信息，数组格式包含不同的系统应用的分类，
 + appgroupid：应用分类id值，
 + appgroupname：应用分类名称，
 + apps：数组，对用分类下app应用的具体信息，
@@ -91,10 +91,10 @@
 + categoryname:应用分类名称，
 
 ##### 返回的参数与3.1相同，部分参数补充说明：
-+ appdata：json对象，不在是数组;
++ appdata：json对象，不再是数组;
 + installed：值为true
 
-##### 3.3 获取工作台特色应用列表
+##### 3.3 获取工作台推荐应用列表
      emm.getRecommendedApps({
                       "deviceid": "",
                       "os": "",
