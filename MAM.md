@@ -25,16 +25,18 @@
 根据业务需求，获取应用列表分为四类:
 ##### 3.1 获取系统app列表
     emm.getSystemApps({
-         "deviceid": "",
-         "os": "",
-         "userid": ""
+         //"deviceid": "",
+         //"os": "",
+         "userid": ""，
+         "companyId":""
          },
          "success()","error()"
        })
 ##### 传递参数说明：
-+ deviceid：设备id值，
-+ os：系统类型android或者ios，
-+ userid：用户id
++ deviceid：设备id值，**原生需要添加的参数**
++ os：系统类型android或者ios，**原生需要添加的参数**
++ userid：用户id,
++ companyId:用户的租户id值，**需要新添加的参数**
 ##### 返回参数说明
       "{
           "tp": "none",
@@ -73,32 +75,34 @@
 + downloadURL：应用下载地址，
 + iconURL: 应用图标地址,
 + appdetail:应用详情描述，
-+ installed：应用是否已安装，true表示已经安装，false表示未安装，
-+ isupdate：应用是否需要更新，'true'表示需要更新，'false'表示不需要更新
++ **installed**：应用是否已安装，true表示已经安装，false表示未安装，
++ **isupdate**：应用是否需要更新，'true'表示需要更新，'false'表示不需要更新
 + version：当前应用版本信息，
 + lastversion：最新版本信息；
 
 ##### 3.2 获取用户常用app列表
      emm.getUserCommonApps({
-                  "deviceid": "",
-                  "os": "",
+                  //"deviceid": "",
+                  //"os": "",
                   "userid": "",
-                  "categoryname":''
+                  "companyId":"",
+                  ???"categoryname":''
                   },
                   "success()","error()")
 
 ##### 传递参数说明补充：
-+ categoryname:应用分类名称，
-
++ categoryname:应用分类名称，**该参数的作用待确定**
++ companyId：用户的租户id值，**该参数需要添加**
 ##### 返回的参数与3.1相同，部分参数补充说明：
 + appdata：json对象，不再是数组;
 + installed：值为true
 
 ##### 3.3 获取工作台推荐应用列表
      emm.getRecommendedApps({
-                      "deviceid": "",
-                      "os": "",
+                      //"deviceid": "",
+                      //"os": "",
                       "userid": "",
+                      "companyId":"",
                       "categoryname":''
                       },
                       "success()","error()")
@@ -116,7 +120,8 @@
          }
      ],
      "userid": "z",
-     "deviceid": "D8YDU15A31007455868753026659488",
+     "companyId":"",
+     //"deviceid": "D8YDU15A31007455868753026659488",
      "categoryname": "常用应用"
      },
      "success()","error()"
@@ -125,9 +130,10 @@
 ##### 传递参数说明：
 + userid：用户id值，
 + deviceid：设备id值，
-+ categoryname：应用分类名称，
++ categoryname：应用分类名称，该参数的左右待确定
 + apps：传入应用的集合，包含用户常用应用列表的每一个应用
 + appid：应用的id值，
++ companyId:用户的住户id值
 + soft：应用的索引值，
 + success：成功的回调，
 + error：失败的回调
@@ -138,7 +144,7 @@
      }, "success()", "error()")
 ##### 参数说明
 + appid:需要下载安装的应用的id值，
-+ success:安装成功的回调，
++ success:安装成功的回调，**为持续的回调函数**
 + error：安装失败的回调
 安装完成后，应用的installed的属性值应该为true
 
@@ -154,7 +160,7 @@
         }, "success()", "error()")
 ##### 参数说明
 + appid：应用的id值，
-+ params：打开应用传递的参数
++ params：打开应用传递的参数，**该参数参照openWin()中参数**的传递(包含，params和animate等);
 
 ##### 7.移除应用
     emm.removeWebApp({
