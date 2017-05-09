@@ -1,8 +1,8 @@
 ### 调用MAM功能接口梳理
 #### 1、设置MAM服务的配置信息
      emm.writeConfig({
-         "host" : "10.2.112.58", //设置MAM的IP地址
-         "port" : "8080" //设置MAM的端口
+         "host" : "",
+         "port" : ""
      })
 ##### 参数说明：
  + host: MAM的IP地址;
@@ -10,9 +10,9 @@
 
 #### 2、在EMM上注册设备
          emm.registerDevice({
-                "username": "ios", //用户名
-                "password": "admin123", //密码
-                "companyId": "youyuncai",
+                "username": "",
+                "password": "",
+                "companyId": "",
             }, "registerS()", "registerE()")
 ##### 参数说明
  + username:用户名，
