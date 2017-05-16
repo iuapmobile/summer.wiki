@@ -132,7 +132,9 @@
 
 #### 4.安装应用
      emm.installWebApp({
-         "appid": ""
+         "appid": "",
+       "version":'',
+    "downloadurl":'',
      }, "success()", "error()")
 ##### 参数说明
 + appid:需要下载安装的应用的id值;
@@ -143,6 +145,8 @@
 #### 5.应用需要升级是否还需要添加接口
     emm.upgradeWebApp({
     "appid":'',
+    "version":'',
+    "downloadurl":'',
     },"success()","error()")
 
 #### 6.打开应用
