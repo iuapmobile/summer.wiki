@@ -48,10 +48,9 @@
                               "appid": "office-guide1",
                               "iconURL": "https://172.20.7.98:8080/mobem/img/icon/web2017042701324360.png",
                               "version": "1.0"，
-                               appdetail: "null",
                                installed: true,
                                isupdate: "true",
-                               lastversion: "",
+                              
                           }
                       ],
                   }
