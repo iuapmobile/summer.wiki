@@ -38,4 +38,4 @@
 #### [集成MAM的API介绍](https://github.com/iuapmobile/summer/wiki/MAM/api)
 
 ### 11、快速调试
-#### [快速调试](https://github.com/iuapmobile/summer/wiki/MAM/dev_debug)
+#### [快速调试](https://github.com/iuapmobile/summer/wiki/dev_quickdebug)
