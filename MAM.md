@@ -13,11 +13,13 @@
                 "username": "",
                 "password": "",
                 "companyId": "",
+                "istenantid":"false",
             }, "registerS()", "registerE()")
 ##### 参数说明
  + username:用户名，用户登录app的账号;
  + password:用户密码，用户登录app的密码;
  + companyId:用户的租户id值，登录app成功返回后的租户id值;
+ + istenantid:字符串格式，判断传入的是否是租户id值，是租户id值为‘true’，是租户code值为‘false’；
  + registerS():注册成功的回调，
  + registerE():注册失败的回调
 
