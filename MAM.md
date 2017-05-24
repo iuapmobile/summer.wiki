@@ -136,10 +136,12 @@
      emm.installWebApp({
          "appid": "",
        "version":'',
-    "downloadurl":'',
+    "downloadURL":'',
      }, "success()", "error()")
 ##### 参数说明
 + appid:需要下载安装的应用的id值;
++ version: 应用版本号；
++ downloadURL:应用下载地址；
 + success:安装成功的回调，**为持续的回调函数**;
 + error：安装失败的回调;
 安装完成后，应用的installed的属性值应该为true
@@ -148,8 +150,9 @@
     emm.upgradeWebApp({
     "appid":'',
     "version":'',
-    "downloadurl":'',
+    "downloadURL":'',
     },"success()","error()")
+###### 参数说明参照应用安装；
 
 #### 6.打开应用
      emm.openWebApp({
