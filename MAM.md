@@ -52,6 +52,7 @@
                               "version": "1.0"，
                                installed: true,
                                isupdate: "true",
+                               homepage:''
                               
                           }
                       ],
@@ -71,11 +72,11 @@
 + appid：app的id值，
 + downloadURL：应用下载地址，
 + iconURL: 应用图标地址,
-+ appdetail:应用详情描述，
 + **installed**：应用是否已安装，true表示已经安装，false表示未安装，
-+ **isupdate**：应用是否需要更新，'true'表示需要更新，'false'表示不需要更新
++ **isupdate**：应用是否需要更新，'true'表示需要更新，'false'表示不需要更新,
++ **homepage**: 应用的启动页面路径，
 + version：当前应用版本信息，
-+ lastversion：最新版本信息；
+
 
 ##### 3.2 获取用户常用app列表
      emm.getUserCommonApps({
