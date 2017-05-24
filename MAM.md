@@ -143,7 +143,7 @@
 + error：安装失败的回调;
 安装完成后，应用的installed的属性值应该为true
 
-#### 5.应用需要升级是否还需要添加接口
+#### 5.应用升级
     emm.upgradeWebApp({
     "appid":'',
     "version":'',
@@ -153,10 +153,15 @@
 #### 6.打开应用
      emm.openWebApp({
             "appid": appid,
+             "id":"",
+             "homepage":"",
             "params": {}
         }, "success()", "error()")
-##### 参数说明
+
+##### 打开应用传递的参数与summer.openWin()的参数相似，具体参数说明：
 + appid：应用的id值，
++ id:应用id,
++ homepage:打开应用的启动页，在获取列表时会返回，
 + params：打开应用传递的参数，**该参数参照openWin()中参数**的传递(包含，pageParams和animate等);
 
 ##### 7.移除应用
@@ -165,7 +170,17 @@
         }, "success()", "error()")
 + appid:要删除应用的id值
 
-##### 8.退出登录MAM
+##### 8.跨应用打开页面
+        summer.openWin(){
+           appid:'',
+           id:'',
+           url:''
+        }
++ appid：应用的id值，
++ id:应用id,
++ url：所打开页面的路径;
+
+##### 9.退出登录MAM
     emm.logout({
       }, "success()", "error()")
 
