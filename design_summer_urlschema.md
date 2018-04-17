@@ -1,5 +1,5 @@
-# 一、通用的URL Schema
-### URL Scheme协议格式：    
+# 一、URL Schema
+### 通用的URL Scheme协议格式：    
    先来个完整的URL Scheme协议格式：  
        
 `xl://goods:8888/goodsDetail?goodsId=10011002`    
@@ -12,8 +12,10 @@
 `goodsDetail`: 代表Scheme指定的页面        
 `goodsId`:  代表传递的参数     
    
+### summer通用的URL Scheme协议格式： 
+    xxx://evaluateJavaScript?parameters=xxxxxxxxxxxxx 
+      `注意：在网页中打开Summer应用需要配置的xxx，？？？此值必须全小写英文？？？ `    
     
-
 # 二、Summer IOS设置
 ### ios新增如下节点
 参考文档：    
@@ -22,10 +24,11 @@
 [IOS之URL Scheme的使用（可以在app之间调用传递数据）](https://blog.csdn.net/wbw1985/article/details/26264029)                 
 在config.xml中新增节点    
 
-    <urlScheme>testapp</urlScheme>
+    <urlScheme>myApp</urlScheme>
     
 `注意：urlSchema的值可以自定义，建议使用appid，以避免与其他app发生urlSchema冲突`   
-        
+ 
+ ？？？？      
     <queriesSchemes>wechat,qq</queriesSchemes>
     
 `注意：本App可以打开的白名单App，即白名单中的应用可以被本应用打开，多个值用，隔开（仅IOS可用） ` 
@@ -33,10 +36,13 @@
   
 # 三、Summer Andriod设置
 在config.xml中新增节点    
-     <androidScheme>xxx</androidScheme>
+     <androidScheme>xxx</androidScheme>    
+     改为（同ios一致）：    
+     <urlScheme>myApp</urlScheme>     
+    
     `注意：在网页中打开Summer应用需要配置的xxx，主要此值必须全小写英文（仅Android可用） `       
 
-支持的调用方式：    
+# summer URLSchema支持的调用方式：    
 网页中新增如下跳转协议：即xxx://evaluateJavaScript?parameters=xxxxxxxxxxxxx    
 注意：parameters参数需要使用url编码    
 如参数：     
@@ -49,7 +55,7 @@ xxxxxxxxxxxxxx需要使用URIComponent编码完成后是
     
 则页面跳转写入如下代码即可实现跳转    
     
-    androidScheme://evaluateJavaScript?parameters=%7B%22function%22:%22open()%22,%22frameId%22:%22newHome%22,%22winId%22:%22homePage%22,%22parameters%22:%7B%22aa%22:%22vv%22%7D%7D
+    xxx://evaluateJavaScript?parameters=%7B%22function%22:%22open()%22,%22frameId%22:%22newHome%22,%22winId%22:%22homePage%22,%22parameters%22:%7B%22aa%22:%22vv%22%7D%7D
     
 **参数说明：**     
 function：打开app后调用的方法
