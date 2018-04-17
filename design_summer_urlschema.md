@@ -1,4 +1,4 @@
-# URL Schema
+# 一、通用的URL Schema
 ### URL Scheme协议格式：    
    先来个完整的URL Scheme协议格式：  
        
@@ -14,7 +14,7 @@
    
     
 
-# Summer IOS设置
+# 二、Summer IOS设置
 ### ios新增如下节点
 参考文档：    
 [iOS 设置URL Scheme](https://blog.csdn.net/sevenquan/article/details/54342281)    
@@ -30,7 +30,7 @@
 `注意：本App可以打开的白名单App，即白名单中的应用可以被本应用打开，多个值用，隔开（仅IOS可用） ` 
     
   
-# Summer Andriod设置
+# 三、Summer Andriod设置
 在config.xml中新增节点    
      <androidScheme>xxx</androidScheme>
     `注意：在网页中打开Summer应用需要配置的xxx，主要此值必须全小写英文（仅Android可用） `       
@@ -62,7 +62,7 @@ parameters：function中传递的参数
 1、androidScheme的值只能为小写的英文字母     
 2、打开app若要传递参数，需要保证对应的winId还活着      
 
-# urlSchema的几种场景总结：
+# 四、urlSchema的几种场景总结：
 我们以要启动app，并打开一个指定页面后，指定一个叫myfunc的js方法为例，来加以说明：    
 ### （1）打开app的`首页`，并执行某一个指定的js方法         
 因为每一个app的默认首页的winId是root，因此url后的parameter的值为：     
