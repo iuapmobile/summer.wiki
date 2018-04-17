@@ -94,7 +94,7 @@ parameters：function中传递的参数
         {    
             "function":"myfunc()",    
             "winId":"homePage",    
-            "frameId":"newHome",     
+            "url":"aa/newHome.html",     
             "parameters":{"aa":"vv"}    
         }   
      
@@ -105,7 +105,8 @@ url后的parameter的值为：
          {    
              "function":"myfunc()",    
              "winId":"homePage",       
-             "frameId":"newHome",              
+             "frameId":"newHome", 
+             "url":"aa/newHome.html",               
              "parameters":{"aa":"vv"}     
          }     
        
