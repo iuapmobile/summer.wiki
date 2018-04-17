@@ -1,5 +1,9 @@
 # 一、URL Schema
 ### 通用的URL Scheme协议格式：    
+参考文档：    
+[iOS 设置URL Scheme](https://blog.csdn.net/sevenquan/article/details/54342281)    
+[深入浅出话iOS URL Scheme（一）理论篇](https://www.jianshu.com/p/d3185c70cc44)         
+[IOS之URL Scheme的使用（可以在app之间调用传递数据）](https://blog.csdn.net/wbw1985/article/details/26264029)  
    先来个完整的URL Scheme协议格式：  
        
 `xl://goods:8888/goodsDetail?goodsId=10011002`    
@@ -10,40 +14,44 @@
 `8888`:  代表该路径的端口号     
 `goods`: 代表Scheme作用于哪个地址域        
 `goodsDetail`: 代表Scheme指定的页面        
-`goodsId`:  代表传递的参数     
-   
-### summer通用的URL Scheme协议格式： 
-    xxx://evaluateJavaScript?parameters=xxxxxxxxxxxxx 
-      `注意：在网页中打开Summer应用需要配置的xxx，？？？此值必须全小写英文？？？ `    
-    
-# 二、Summer IOS设置
-### ios新增如下节点
-参考文档：    
-[iOS 设置URL Scheme](https://blog.csdn.net/sevenquan/article/details/54342281)    
-[深入浅出话iOS URL Scheme（一）理论篇](https://www.jianshu.com/p/d3185c70cc44)         
-[IOS之URL Scheme的使用（可以在app之间调用传递数据）](https://blog.csdn.net/wbw1985/article/details/26264029)                 
-在config.xml中新增节点    
+`goodsId`:  代表传递的参数      
+ 注意：此时协议summer不支持！如有此种需求可使用summer的URL Scheme来实现      
 
+### summer框架下的URL Scheme协议格式： 
+    xxxapp://evaluateJavaScript?parameters=xxxxxxxxxxxxx 
+    `注意：在网页中打开summer应用xxx, 约定此值必须全小写英文 `    
+     
+`xxxapp`: 开发者自己指定的Scheme协议名称，建议使用appid等有意义含义的名字，同时避免与其他app发生冲突            
+`evaluateJavaScript`:  执行js逻辑。具体是什么js逻辑，由？后面的parameter来定义     
+
+   
+# 二、Summer Scheme IOS配置
+### 在config.xml下新增如下节点         
     <urlScheme>myApp</urlScheme>
     
-`注意：urlSchema的值可以自定义，建议使用appid，以避免与其他app发生urlSchema冲突`   
+`注意：urlScheme是关键字，不允许修改！     
+      urlSchema的值可以自定义，建议使用appid，以避免与其他app发生urlSchema冲突（仅IOS可用）`   
  
- ？？？？      
+扩展知识：      
+     
     <queriesSchemes>wechat,qq</queriesSchemes>
     
 `注意：本App可以打开的白名单App，即白名单中的应用可以被本应用打开，多个值用，隔开（仅IOS可用） ` 
     
   
-# 三、Summer Andriod设置
-在config.xml中新增节点    
-     <androidScheme>xxx</androidScheme>    
-     改为（同ios一致）：    
-     <urlScheme>myApp</urlScheme>     
-    
-    `注意：在网页中打开Summer应用需要配置的xxx，主要此值必须全小写英文（仅Android可用） `       
+# 三、Summer Scheme Andriod配置
+### 在config.xml中新增节点  
+      
+     <androidScheme>xxxapp</androidScheme>    
+         
+    `注意：androidScheme是关键字，不允许修改    
+          xxxapp，是开发者自己指定的协议名，建议起一个有具体业务含义的名字，同时避免与手机其他app发生冲突，此值必须全小写英文（仅Android可用） `       
 
-# summer URLSchema支持的调用方式：    
-网页中新增如下跳转协议：即xxx://evaluateJavaScript?parameters=xxxxxxxxxxxxx    
+# Summer URLScheme的定义方式    
+通常在网页的一个链接来实现跳转，形式如：
+    
+    xxxapp://evaluateJavaScript?parameters=xxxxxxxxxxxxx    
+    
 注意：parameters参数需要使用url编码    
 如参数：     
     
