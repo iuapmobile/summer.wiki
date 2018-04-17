@@ -1,16 +1,20 @@
 # URL Schema
 ### URL Scheme协议格式：    
-   先来个完整的URL Scheme协议格式：    
+   先来个完整的URL Scheme协议格式：  
+       
 `xl://goods:8888/goodsDetail?goodsId=10011002`    
-通过上面的路径 Scheme、Host、port、path、query全部包含，基本上平时使用路径就是这样子的。    
-xl代表该Scheme 协议名称    
-goods代表Scheme作用于哪个地址域    
-goodsDetail代表Scheme指定的页面    
-goodsId代表传递的参数    
-8888代表该路径的端口号    
+    
+通过上面的路径 Scheme、Host、port、path、query全部包含，基本上平时使用路径就是这样子的。     
+      
+`xl`:    代表该Scheme 协议名称        
+`8888`:  代表该路径的端口号     
+`goods`: 代表Scheme作用于哪个地址域        
+`goodsDetail`: 代表Scheme指定的页面        
+`goodsId`:  代表传递的参数     
+   
     
 
-# IOS设置
+# Summer IOS设置
 ### ios新增如下节点
 参考文档：    
 [iOS 设置URL Scheme](https://blog.csdn.net/sevenquan/article/details/54342281)    
@@ -26,7 +30,7 @@ goodsId代表传递的参数
 `注意：本App可以打开的白名单App，即白名单中的应用可以被本应用打开，多个值用，隔开（仅IOS可用） ` 
     
   
-# Andriod设置
+# Summer Andriod设置
 在config.xml中新增节点    
      <androidScheme>xxx</androidScheme>
     `注意：在网页中打开Summer应用需要配置的xxx，主要此值必须全小写英文（仅Android可用） `       
