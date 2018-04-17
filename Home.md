@@ -9,7 +9,7 @@
 
 1. ### [培训视频](https://github.com/iuapmobile/summer/wiki/trainingVideo)
 
-1. ### [开发规范定义](https://github.com/iuapmobile/summer/wiki/Specification)
+1. ### [内部开发规范与设计](https://github.com/iuapmobile/summer/wiki/Specification)
 
 1. ### [h5前端相关技术](https://github.com/gcht/Arsenal/wiki)
 
