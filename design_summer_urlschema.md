@@ -48,7 +48,7 @@ parameters：function中传递的参数
 
 # urlSchema的几种场景总结：
 我们以要启动app，并打开一个指定页面后，指定一个叫myfunc的js方法为例，来加以说明：    
-1. 打开app的`首页`，并执行某一个指定的js方法         
+### （1）打开app的`首页`，并执行某一个指定的js方法         
 因为每一个app的默认首页的winId是root，因此url后的parameter的值为：     
       
      
@@ -57,18 +57,15 @@ parameters：function中传递的参数
             "parameters":{"aa":"vv"}       
         }     
        
-    
-或  
+    或  
 
         { 
             "winId": "root",     
             "function": "myfunc()",     
             "parameters": {"aa":"vv"}    
         }     
-       
-             
-     
-1. 打开app某一个`指定window`，并执行某一个指定的js方法    
+          
+### （2）打开app某一个`指定window`，并执行某一个指定的js方法    
     url后的parameter的值为：   
                  
         {    
@@ -78,7 +75,7 @@ parameters：function中传递的参数
             "parameters":{"aa":"vv"}    
         }   
      
-1. 打开app某一个`指定frame`，并执行某一个指定的js方法    
+### （3）打开app某一个`指定frame`，并执行某一个指定的js方法    
 url后的parameter的值为：
            
     
