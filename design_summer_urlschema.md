@@ -18,8 +18,8 @@
 ### ios新增如下节点
 参考文档：    
 [iOS 设置URL Scheme](https://blog.csdn.net/sevenquan/article/details/54342281)    
-[深入浅出话iOS URL Scheme（一）理论篇](https://www.jianshu.com/p/d3185c70cc44)  
-[IOS之URL Scheme的使用（可以在app之间调用传递数据）]（https://blog.csdn.net/wbw1985/article/details/26264029）  
+[深入浅出话iOS URL Scheme（一）理论篇](https://www.jianshu.com/p/d3185c70cc44)         
+[IOS之URL Scheme的使用（可以在app之间调用传递数据）](https://blog.csdn.net/wbw1985/article/details/26264029)                 
 在config.xml中新增节点    
 
     <urlScheme>testapp</urlScheme>
