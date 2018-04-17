@@ -9,3 +9,5 @@
 ### [summer api 定义](https://github.com/iuapmobile/summer/wiki/design_summerapi)
 
 ### [summer emm client 开发需求](https://github.com/iuapmobile/summer/wiki/design_summer_emmclient)
+
+### [summer URL Schema方案](https://github.com/iuapmobile/summer/wiki/design_summer_urlschema)
