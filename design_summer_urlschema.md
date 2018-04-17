@@ -1,4 +1,15 @@
-在config.xml中新增节点
+# URL Schema
+### URL Scheme协议格式：    
+   先来个完整的URL Scheme协议格式：    
+`xl://goods:8888/goodsDetail?goodsId=10011002`    
+通过上面的路径 Scheme、Host、port、path、query全部包含，基本上平时使用路径就是这样子的。    
+xl代表该Scheme 协议名称    
+goods代表Scheme作用于哪个地址域    
+goodsDetail代表Scheme指定的页面    
+goodsId代表传递的参数    
+8888代表该路径的端口号    
+    
+
 # IOS设置
 ### ios新增如下节点
 参考文档：    
@@ -15,20 +26,21 @@
 `注意：本App可以打开的白名单App，即白名单中的应用可以被本应用打开，多个值用，隔开（仅IOS可用） ` 
     
   
-### 安卓新增如下节点
+# Andriod设置
 在config.xml中新增节点    
-     <androidScheme>summerdemo</androidScheme>：
-    注意：在网页中打开Summer应用需要配置的androidScheme，主要此值必须全小写英文（仅Android可用）        
+     <androidScheme>xxx</androidScheme>
+    `注意：在网页中打开Summer应用需要配置的xxx，主要此值必须全小写英文（仅Android可用） `       
+
 支持的调用方式：    
-网页中新增如下跳转协议：即xxx://evaluateJavaScript?parameters=
-注意：parameters参数需要使用url编码
-如参数：    
+网页中新增如下跳转协议：即xxx://evaluateJavaScript?parameters=xxxxxxxxxxxxx    
+注意：parameters参数需要使用url编码    
+如参数：     
     
-    {"function":"open()","frameId":"newHome","winId":"homePage","parameters":{"aa":"vv"}}    
+    {"function":"open()","winId":"homePage","frameId":"newHome","parameters":{"aa":"vv"}}    
      
-编码完成后是     
+xxxxxxxxxxxxxx需要使用URIComponent编码完成后是     
     
- `%7B%22function%22:%22open()%22,%22frameId%22:%22newHome%22,%22winId%22:%22homePage%22,%22parameters%22:%7B%22aa%22:%22vv%22%7D%7D`
+ `%7B%22function%22:%22open()%22,%22winId%22:%22homePage%22,%22frameId%22:%22newHome%22,%22parameters%22:%7B%22aa%22:%22vv%22%7D%7D`
     
 则页面跳转写入如下代码即可实现跳转    
     
