@@ -77,7 +77,7 @@ parameters：function中传递的参数
      
         {       
             "function":"myfunc()",        
-            "parameters":{"aa":"vv"}       
+            "parameters":{"aa":"vv", "mywinId":"aa", "myFrameId":"bb"}       
         }     
        
     或  
