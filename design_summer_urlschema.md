@@ -52,39 +52,41 @@ parameters：function中传递的参数
 因为每一个app的默认首页的winId是root，因此url后的parameter的值为：     
       
      
-    {       
-        "function":"myfunc()",        
-        "parameters":{"aa":"vv"}       
-    }     
+        {       
+            "function":"myfunc()",        
+            "parameters":{"aa":"vv"}       
+        }     
        
     
 或  
 
-     { 
-         "winId": "root",     
-         "function": "myfunc()",     
-         "parameters": {"aa":"vv"}    
-    }     
+        { 
+            "winId": "root",     
+            "function": "myfunc()",     
+            "parameters": {"aa":"vv"}    
+        }     
        
              
      
 1. 打开app某一个`指定window`，并执行某一个指定的js方法    
-url后的parameter的值为： 
-        
-    {
-        "function":"myfunc()",    
-         "winId":"homePage",    
-         "frameId":"newHome",     
-         "parameters":{"aa":"vv"}    
-    }   
-
+    url后的parameter的值为：   
+                 
+        {    
+            "function":"myfunc()",    
+            "winId":"homePage",    
+            "frameId":"newHome",     
+            "parameters":{"aa":"vv"}    
+        }   
+     
 1. 打开app某一个`指定frame`，并执行某一个指定的js方法    
-url后的parameter的值为：        
+url后的parameter的值为：
+           
     
-     {    
-         "function":"myfunc()",    
-         "winId":"homePage",       
-         "frameId":"newHome",              
-         "parameters":{"aa":"vv"}     
-    }     
+         {    
+             "function":"myfunc()",    
+             "winId":"homePage",       
+             "frameId":"newHome",              
+             "parameters":{"aa":"vv"}     
+         }     
        
+    
